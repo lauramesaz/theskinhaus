@@ -704,7 +704,9 @@ const CATALOGO = [
   { id: "deportologia",  n: "Deportología", u: 200000, e: "🏃‍♀️", t: "Deportología", d: "Ejercicio seguro y a tu medida" },
   { id: "interna",       n: "Medicina interna (vascular)", u: 200000, e: "🩺", t: "Medicina interna", d: "Valoración con el especialista vascular" },
   { id: "general",       n: "Medicina general / seguimiento semanal", u: 25000, e: "📋", t: "Seguimiento semanal", d: "Medicina general, semana a semana" },
-  { id: "tirzepatida",   n: "Medicamento: Tirzepatida 2,5 mg semanal", u: 400000, e: "💉", t: "Medicamento", d: "Tirzepatida 2,5 mg, una vez por semana" },
+  /* 28-nov Laura: cada ampolla de tirzepatida cuesta 300.000 (antes 400.000; lipedema 370.000) y la paciente paga menos con el MISMO margen (igual que en Seravena).
+     costoReal corrige el costo del correo en los links viejos (sin v), que abren con su costo y precio de antes. */
+  { id: "tirzepatida",   n: "Medicamento: Tirzepatida 2,5 mg semanal", u: 300000, costoReal: 300000, e: "💉", t: "Medicamento", d: "Tirzepatida 2,5 mg, una vez por semana" },
   { id: "enfermeria",    n: "Acompañamiento de enfermería", u: 50000, e: "👩‍⚕️", t: "Enfermería", d: "Acompañamiento cuando lo necesites" },
   { id: "medias",        n: "Medias de compresión", u: 370000, e: "🧦", t: "Medias de compresión", d: "Para el día a día" },
   { id: "aparatologia",  n: "Aparatología: Dermatens, onda de choque y presoterapia (según recomendación médica semana a semana)", u: COSTO_APARATOLOGIA, e: "⚡", t: "Aparatología", d: "Dermatens, onda de choque y presoterapia" },
@@ -750,13 +752,13 @@ const CATALOGO = [
 const PROGRAMAS = {
   lipedema: {
     foto: "assets/fotos/vascular-720.webp", frase: "Manejo integral · 3 meses",
-    esp: VASCULAR, nombre: "Lipedema", titulo: "Programa de manejo de lipedema", precio: 8952381, duracion: "3 meses",
+    esp: VASCULAR, nombre: "Lipedema", titulo: "Programa de manejo de lipedema", precio: 8952381 * 5120000 / 5470000, /* 28-nov: antes 8.952.381 → 8.379.560, ampolla a 300.000 con el mismo margen */ duracion: "3 meses",
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, deportologia: 2, nutricionista: 2, interna: 2, general: 12,
-            tirzepatida: [5, 370000], enfermeria: ["A demanda", 60000], medias: 1, aparatologia: 20, drenaje: 6 },
+            tirzepatida: 5, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: 20, drenaje: 6 },
   },
   obesidad: {
     foto: "assets/fotos/consulta.webp", frase: "Manejo médico del peso · 3 meses",
-    esp: VASCULAR, nombre: "Obesidad", titulo: "Paquete de manejo de obesidad", precio: 7883333, duracion: "3 meses",
+    esp: VASCULAR, nombre: "Obesidad", titulo: "Paquete de manejo de obesidad", precio: 7883333 * 3840000 / 4440000, /* 28-nov: antes 7.883.333 → 6.818.018, ampolla a 300.000 con el mismo margen */ duracion: "3 meses",
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, nutricionista: 2, deportologia: 2, interna: 2, general: 12,
             tirzepatida: 6, enfermeria: 1 },
   },
@@ -1340,6 +1342,9 @@ async function hacerPDF(s){
 /* copia por correo de cada PDF descargado */
 async function enviarCopia(s, r, tipo = "descarga"){
   const ini = anticipoDe(s.precio), resto = s.precio - ini;
+  /* costo real cuando un servicio cuesta distinto a su "peso" en el precio (links viejos: ampolla a 400.000/370.000, hoy 300.000) */
+  const ahorro = s.items.reduce((t, x) => { const c = CATALOGO.find(k => k.n === x.n) || {}; return c.costoReal != null ? t + x.costo - c.costoReal * mult(x.q) : t; }, 0);
+  const costoReal = s.costo - ahorro;
   const datos = {
     tipo, numero: r.numero, fecha: fecha(r.hoy), vence: fecha(r.vence), modo: MODO,
     programa: s.programa, paciente: s.nombre, tipoId: s.tipoId, documento: s.numId, celular: s.contacto,
@@ -1347,7 +1352,7 @@ async function enviarCopia(s, r, tipo = "descarga"){
     servicios: s.items.filter(x => !x.interno && x.n).map(x => { const c = CATALOGO.find(k => k.n === x.n); return { n: c ? c.t : x.n, q: x.q, nota: x.nota, lock: x.el.classList.contains("bloqueado") }; }),
     lista: s.lista, pct: String(s.pct).replace(".", ","), descuento: s.manual ? 0 : s.descuento, total: s.precio, manual: s.manual,
     inicial: ini, cuotas: CUOTAS, valorCuota: CUOTAS ? s.precio / CUOTAS : 0, planTexto: CUOTAS ? textoPlan(s.precio) : "",
-    costo: P().sinCostos ? null : s.costo, queda: P().sinCostos ? null : s.queda,
+    costo: P().sinCostos ? null : costoReal, queda: P().sinCostos ? null : s.precio - costoReal,
     link: SITIO + "#c=" + empacar(),
   };
   if (r.doc){ datos.archivo = r.archivo; datos.pdf = r.doc.output("datauristring").split(",")[1]; }
@@ -1381,9 +1386,12 @@ $("#compartir-pdf").onclick = async () => {
 };
 
 /* ---- la cotización viaja guardada dentro del link ---- */
+const TIRZ_HOY = 300000, TIRZ_ANTES = { obesidad: 400000, lipedema: 370000 };
+const tirzEl = () => [...document.querySelectorAll(".item")].find(x => (CATALOGO.find(k => k.n === x.dataset.n) || {}).id === "tirzepatida");
 function empacar(){
+  const t = tirzEl(), tu = t ? Number(t.dataset.u) : 0;
   const d = {
-    p: PROG, i: [...document.querySelectorAll(".item")].map(x => [x.querySelector(".it-q").value, x.querySelector(".check").checked ? 1 : 0, x.classList.contains("bloqueado") ? 1 : 0, x.classList.contains("precio-libre") ? Number(x.dataset.u) || 0 : 0]),
+    v: 3, p: PROG, tu: tu && tu !== TIRZ_HOY ? tu : undefined, i: [...document.querySelectorAll(".item")].map(x => [x.querySelector(".it-q").value, x.querySelector(".check").checked ? 1 : 0, x.classList.contains("bloqueado") ? 1 : 0, x.classList.contains("precio-libre") ? Number(x.dataset.u) || 0 : 0]),
     cu: CUOTAS, ini: INICIAL, pm: $("#manual-v").value, pmn: $("#manual-nota").value,
     n: $("#nombre").value, c: $("#contacto").value, t: $("#tipo-id").value, id: $("#num-id").value,
     e: $("#esp").value, es: $("#espec").value, du: $("#duracion").value, de: $("#descuento").value,
@@ -1397,6 +1405,9 @@ function desempacar(txt){
 function cargar(d){
   ponerPrograma(d.p in PROGRAMAS ? d.p : "celulitis");
   const items = document.querySelectorAll(".item");
+  /* 28-nov: las cotizaciones mandadas antes de bajar la ampolla conservan su precio (400.000 en obesidad, 370.000 en lipedema) */
+  const tuViejo = d.tu || ((d.v || 0) < 3 ? TIRZ_ANTES[PROG] : 0), tz = tirzEl();
+  if (tuViejo && tz) tz.dataset.u = tuViejo;
   (d.i || []).forEach(([q, on, lock, pu], k) => { const x = items[k]; if (!x) return;
     if (pu && x.classList.contains("precio-libre")){ x.dataset.u = pu; x.querySelector(".it-precio").value = Number(pu).toLocaleString("es-CO"); }
     x.querySelector(".it-q").value = q; x.querySelector(".check").checked = !!on; x.classList.toggle("apagado", !on); x.classList.toggle("bloqueado", !!lock); });
