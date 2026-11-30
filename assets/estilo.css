@@ -569,3 +569,14 @@ h1.ceja{font:700 12px/1.45 var(--sans);letter-spacing:.2em;text-transform:upperc
   .nota-cita .btn{justify-content:center;text-align:center;line-height:1.45;letter-spacing:.14em;padding:17px 22px}
   .nota-cita .acciones{gap:14px 30px}
 }
+
+/* 30-nov-2026 (ronda 2 SEO): tablas de las comparativas del blog. Mismo lenguaje que .dato (isla marfil redondeada),
+   sin rejilla de líneas: solo una raya suave entre filas. En celular la tabla se desplaza dentro de su isla. */
+.lectura .tabla{margin:34px 0;background:var(--marfil) var(--tex-marfil) 0 0/640px;border-radius:24px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lectura table{width:100%;min-width:520px;border-collapse:collapse;font:15px/1.5 var(--sans)}
+.lectura th,.lectura td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid rgba(17,17,17,.08)}
+.lectura tr:last-child th,.lectura tr:last-child td{border-bottom:0}
+.lectura thead th{font-family:var(--serif);font-weight:400;font-size:clamp(18px,1.6vw,21px);line-height:1.2}
+.lectura tbody th{font:700 11px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#8a6f58;width:24%}
+.lectura .tabla-nota{font:13px/1.6 var(--sans);opacity:.65;margin:-22px 0 30px}
+@media (max-width:560px){.lectura th,.lectura td{padding:13px 14px;font-size:14px}}

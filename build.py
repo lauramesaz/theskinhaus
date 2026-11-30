@@ -1279,7 +1279,11 @@ def extras():
     lin += ["", "## Preguntas frecuentes", "Todas en %s/preguntas-frecuentes" % DOMINIO, ""]
     for q, a in PREGUNTAS_LOCALES + PREGUNTAS_GENERALES[1:] + PREGUNTAS_SEGURIDAD[:2]:
         lin += ["### %s" % q, plano(a), ""]
-    lin += ["## Blog"] + ["- [%s](%s/blog/%s): %s" % (a["title"], DOMINIO, a["slug"], a["descripcion"]) for a in blog.cargar()]
+    # 30-nov-2026 (ronda 2 SEO): el blog agrupado por página madre (la página que vende en Pereira)
+    lin += ["## Blog (por tema; cada tema enlaza a su página en Pereira)"]
+    for k, lista in blog.grupos(blog.cargar()):
+        lin += ["", "### %s · %s/%s" % (blog.nombre_madre(k), DOMINIO, k)]
+        lin += ["- [%s](%s/blog/%s): %s" % (a["title"], DOMINIO, a["slug"], a["descripcion"]) for a in lista]
     lin += ["", "## La clínica", "- [Nosotros](%s/nosotros)" % DOMINIO, "- [Agenda tu valoración](%s/valoracion)" % DOMINIO,
             "- [Preguntas frecuentes](%s/preguntas-frecuentes)" % DOMINIO,
             "- [Calculadora: ¿cuándo me toca repetir mi bótox o mi relleno?](%s/%s)" % (DOMINIO, calculadora.SLUG)]
