@@ -9,6 +9,54 @@ Aquí se copian los datos cada lunes (la nube no puede abrir Search Console):
 página · impresiones · clics · posición · consultas principales (solo medicina estética).
 Todavía sin datos: la web es nueva y Google tarda unos días en mostrar impresiones.
 
+## Foto del 30-nov-2026 (últimos 28 días: 1 a 28-nov)
+
+Totales: **14 clics · 1.185 apariciones · CTR 1,2 % · posición media 16,7**.
+Sin marca: **13 clics · 1.176 apariciones**. Con marca: **1 clic · 9 apariciones**.
+
+**Top 10 búsquedas sin marca:**
+| Consulta | Clics | Apar. | Puesto |
+|---|---|---|---|
+| botox y acido hialuronico | 0 | 23 | 57,1 |
+| escleroterapia en pereira (vascular) | 0 | 22 | 67,0 |
+| acido hialuronico botox | 0 | 13 | 14,8 |
+| acido hialuronico y botox | 0 | 13 | 11,5 |
+| cuanto dura el botox | 0 | 11 | 85,6 |
+| manchas post acne | 0 | 11 | 19,0 |
+| 1 ml de acido hialuronico | 0 | 9 | 9,4 |
+| 1 ml de ácido hialurónico para que alcanza | 0 | 9 | 7,4 |
+| botox y ácido hialurónico | 0 | 8 | 9,5 |
+| hidratación de labios sin pinchar | 0 | 8 | 68,9 |
+
+**Top 10 páginas:**
+| Página | Clics | Apar. | Puesto |
+|---|---|---|---|
+| / | 3 | 20 | 6,6 |
+| /microagujas | 3 | 19 | 8,9 |
+| /limpieza-facial-medica | 2 | 23 | 19,3 |
+| /blog/morados-e-inflamacion-despues-del-acido-hialuronico | 1 | 140 | 8,9 |
+| /blog/cuanto-rinde-1-ml-de-acido-hialuronico | 1 | 136 | 9,8 |
+| /dra-valeria-enciso | 1 | 9 | 2,2 |
+| /cicatrices-de-acne | 1 | 6 | 9,7 |
+| /tratamiento-de-ojeras | 1 | 5 | 6,0 |
+| /peelings-medicos | 1 | 4 | 8,2 |
+| /blog/botox-y-acido-hialuronico-el-mismo-dia | 0 | 274 | 12,2 |
+
+**Las 15 búsquedas fijas en Colombia (por la API):** en primera página: **0 de 15** (2 con datos).
+| Búsqueda | Apar. | Clics | Puesto | Página |
+|---|---|---|---|---|
+| botox pereira | 2 | 0 | 13,5 | /toxina-botulinica |
+| armonización facial pereira | 7 | 0 | 11,0 | /armonizacion-facial |
+| las otras 13 (medicina estética, bótox en, toxina botulínica, ácido hialurónico, relleno de labios, ojeras, bioestimuladores, skinbooster, peeling químico, dermapen, manchas, clínica estética, médico estético, todas con "pereira") | 0 | 0 | sin datos | — |
+
+Búsquedas con 2 o más páginas propias: solo vasculares ("escleroterapia en pereira" y "venas y piel", repartidas entre /varices, /medicina-vascular, /eco-doppler-venoso y /aranitas-vasculares, todas muy atrás). En medicina estética, ninguna.
+
+**Indexación:** 62 de 64 páginas del sitemap están en Google. Faltan 2: /blog/cuanto-valen-los-bioestimuladores-en-pereira (Google no reconoce la URL; publicada hoy) y /blog/botox-para-hombres (descubierta, sin indexar; sigue igual desde el 16-nov). /blog/cada-cuanto-hacerse-una-limpieza-facial ya está en Google.
+
+**Aparte (vascular):** /eco-doppler-venoso 59 apariciones, 0 clics, puesto 16,6; /varices 37 (puesto 67,9); /medicina-vascular 32 (puesto 75,7); /aranitas-vasculares 6 (puesto 25,2). "Escleroterapia en Pereira": 22 apariciones, puesto 67,0.
+
+**Lectura:** frente a la foto del 23-nov (ventana distinta, 1 a 28-nov), los clics sin marca quedan en 13 (igual) y las apariciones sin marca suben de 1.034 a 1.176; las páginas en Google de 59 a 62 (de 61 a 64 en el sitemap). Las fijas en primera página siguen en 0 de 15 (las mismas 2 con datos; "botox pereira" mejora un poco, de 13,8 a 13,5). Búsqueda nueva de medicina estética: "manchas post acne" (11 apariciones, puesto 19,0; la cubre /blog/manchas-que-deja-el-acne, 39 apariciones, y el tema 55 del blog). Sigue sin clics lo que más aparece: botox y ácido hialurónico el mismo día (274 apariciones) y los dos artículos de ácido hialurónico (140 y 136).
+
 ## Foto del 23-nov-2026 (últimos 28 días: 25-oct a 21-nov)
 
 Totales: **14 clics · 1.046 apariciones · CTR 1,3 % · posición media 12,3**.
