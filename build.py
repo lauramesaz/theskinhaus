@@ -7,6 +7,7 @@ from datos import *
 from ampliacion import NOSOTROS_TEXTO, VALORACION_TEXTO   # 27-oct-2026: páginas más completas
 import blog
 import calculadora   # /cuando-repetir (9-nov-2026): calculadora permanente, armada desde tu-fecha.html
+from respuestas_ia import EN_CORTO, EN_CORTO_FECHA, PREGUNTA_DE, FAQ_NUEVAS, FAQ_H2   # 29-nov-2026: bloques "En corto" para la IA
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 V = int(time.time())
@@ -380,12 +381,18 @@ def camino(en_isla=True):
 
 CLINICA_LD = {
     "@context": "https://schema.org", "@type": "MedicalClinic", "@id": DOMINIO + "/#clinica", "name": MARCA,
-    "alternateName": "The Skin Haus Pereira",
+    "alternateName": ["The Skin Haus Pereira", "Skin Haus Pereira"],
+    # 29-nov-2026 (noche IA): la IA confundía la marca con "The Skin House" (cosmética coreana) y negocios de EE. UU.
+    "disambiguatingDescription": "Clínica médica de medicina estética en la Torre Médica Oval de Pereira (Risaralda, Colombia), con una sola sede. Se escribe «Haus»: no es la marca coreana de cosméticos The Skin House ni otros negocios de nombre parecido.",
+    "slogan": "Belleza que se acompaña, no que se impone.",
+    "logo": DOMINIO + "/assets/favicon.svg",
     "description": "Clínica de medicina estética en Pereira: toxina botulínica (bótox), ácido hialurónico, bioestimuladores, skinboosters, peelings, microagujas y manejo de manchas. También medicina vascular.",
     "url": DOMINIO, "telephone": TELEFONO_VISIBLE, "image": DOMINIO + "/" + foto_jpg("recepcion"),
     "address": {"@type": "PostalAddress", "streetAddress": "Av. Juan B. Gutiérrez #18-60, Edificio Oval Médica, consultorio 904", "addressLocality": "Pereira", "addressRegion": "Risaralda", "addressCountry": "CO"},
     "geo": {"@type": "GeoCoordinates", "latitude": COORDENADAS[0], "longitude": COORDENADAS[1]},
     "hasMap": "https://www.google.com/maps?q=%s,%s" % COORDENADAS,
+    "containedInPlace": {"@type": "Place", "name": "Torre Médica Oval (Oval Médica)", "address": {"@type": "PostalAddress", "streetAddress": "Av. Juan B. Gutiérrez #18-60, Pinares", "addressLocality": "Pereira", "addressRegion": "Risaralda", "addressCountry": "CO"}},
+    "employee": [{"@id": DOMINIO + "/" + MEDICA_ESTETICA["slug"] + "#medica"}],
     "areaServed": [{"@type": "City", "name": c} for c in AREA],
     # 7-nov-2026: fuera "Dermatology" (aquí no hay dermatólogos). schema.org no tiene un valor para medicina estética;
     # el de la medicina vascular ("Cardiovascular") va en el bloque del Dr. Puerta. Las dos áreas van en texto.
@@ -396,7 +403,10 @@ CLINICA_LD = {
 
 def medica_ld():
     return {"@context": "https://schema.org", "@type": "Physician", "@id": DOMINIO + "/" + MEDICA_ESTETICA["slug"] + "#medica",
-            "name": MEDICA_ESTETICA["nombre"], "description": MEDICA_ESTETICA["titulo"], "jobTitle": MEDICA_ESTETICA["titulo"],
+            "name": MEDICA_ESTETICA["nombre"], "alternateName": "Valeria Enciso",
+            "description": "Médica estética de The Skin Haus, en la Torre Médica Oval de Pereira.", "jobTitle": MEDICA_ESTETICA["titulo"],
+            "address": CLINICA_LD["address"], "telephone": TELEFONO_VISIBLE, "areaServed": CLINICA_LD["areaServed"],
+            "sameAs": ["https://www.instagram.com/dra.valeriaenciso/"],   # 29-nov-2026: su Instagram real (el que atiende los DM de Pereira)
             "image": DOMINIO + "/" + MEDICA_ESTETICA["foto"] + ".jpg", "url": DOMINIO + "/" + MEDICA_ESTETICA["slug"],
             "knowsAbout": ["Medicina estética"] + [t["nombre"] for t in ESTETICA + BUSQUEDAS],   # sin medicalSpecialty: no es dermatóloga y schema.org no tiene "medicina estética"
             "worksFor": {"@id": DOMINIO + "/#clinica"}}
@@ -493,6 +503,27 @@ def donde_estamos(msg, origen="donde"):
 </div></div></section>''' % (nombre, consultorio, calle, ciudad, MAPS_URL, wa(msg), origen, TELEFONO_VISIBLE, CIRC)
 
 
+def en_corto(clave, primero=True):
+    """29-nov-2026: bloque visible "En corto" (respuesta directa para la IA) + fecha de actualización. Vacío si la página no tiene."""
+    if clave not in EN_CORTO:
+        return ""
+    a, m, d = EN_CORTO_FECHA.split("-")
+    meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+    return '''<section class="bloque" style="padding-top:clamp(40px,5vw,70px)%s"><div class="caja" style="max-width:900px">
+  <p class="ceja rev centro">En corto</p>
+  <p class="sub rev centro" style="margin:22px auto 0">%s</p>
+  <p class="aviso rev centro">Actualizado el <time datetime="%s">%d de %s de %s</time></p>
+</div></section>''' % ("" if primero else ";padding-bottom:0", EN_CORTO[clave], EN_CORTO_FECHA, int(d), meses[int(m) - 1], a)
+
+
+def web_ld(clave, nombre, tipo="WebPage", sobre=None):
+    """WebPage con dateModified para las páginas con bloque "En corto" (29-nov-2026)."""
+    url = DOMINIO + "/" + ("" if clave == "index" else clave)
+    return {"@context": "https://schema.org", "@type": tipo, "@id": url + "#pagina", "url": url, "name": nombre, "inLanguage": "es-CO",
+            "dateModified": EN_CORTO_FECHA, "isPartOf": {"@id": DOMINIO + "/#web"}, "about": sobre or {"@id": DOMINIO + "/#clinica"},
+            "abstract": re.sub("<[^>]+>", "", EN_CORTO[clave])}
+
+
 def migas_ld(pasos):
     """pasos = [(nombre, ruta), ...] desde el inicio."""
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -574,7 +605,7 @@ def inicio():
 
     cuerpo = hero("Medicina estética y vascular en %s" % CIUDAD, "Tu piel también <em>tiene planes.</em>",
                   "Bótox, labios, ojeras y piel, con valoración médica de la %s. Te decimos qué sí, qué no y cuánto, antes de empezar." % MEDICA_ESTETICA["nombre"],
-                  "retrato", "manos", acciones, alt="Mujer con piel natural y luz suave", h1_ceja=True) + '''
+                  "retrato", "manos", acciones, alt="Mujer con piel natural y luz suave", h1_ceja=True) + en_corto("index", primero=False) + '''
 
 <section class="bloque" id="especialidades"><div class="caja">
   <div class="centro"><p class="ceja rev">Dos especialidades, una mirada</p><h2 class="rev" style="margin-top:22px">Piel y circulación, <em>cuidadas juntas.</em></h2>
@@ -625,9 +656,12 @@ def inicio():
          enlace_calculadora("¿Ya te aplicaste bótox o relleno? Calcula cuándo te toca repetir", "margin-top:22px"), foto("consulta"),
          tarjeta_medica(), camino(en_isla=False), blog.del_blog(), manifiesto("Cuidamos la piel con ciencia, sensibilidad y una mirada profundamente personal. Belleza que se acompaña, no que se impone."),
          donde_estamos(MSG_INICIO), cierre(msg=MSG_INICIO))
-    pagina("index", "The Skin Haus · Medicina estética en Pereira, Oval Médica",
+    # 29-nov-2026: título con la búsqueda adelante (pendiente del plan orgánico del 13-nov, libre desde el 24-nov)
+    pagina("index", "Medicina estética en Pereira · The Skin Haus, Oval Médica",
            "Clínica de medicina estética en Pereira: bótox, ácido hialurónico, bioestimuladores, manchas y calidad de piel, con criterio médico. También medicina vascular.",
-           cuerpo, jsonld=[CLINICA_LD, {"@context": "https://schema.org", "@type": "WebSite", "name": MARCA, "url": DOMINIO + "/"}],
+           cuerpo, jsonld=[CLINICA_LD, {"@context": "https://schema.org", "@type": "WebSite", "@id": DOMINIO + "/#web", "name": MARCA, "url": DOMINIO + "/",
+                                         "inLanguage": "es-CO", "publisher": {"@id": DOMINIO + "/#clinica"}},
+                           web_ld("index", "Medicina estética en Pereira · The Skin Haus")],
            wa_msg=MSG_INICIO, pie_msg=MSG_INICIO)
 
 
@@ -645,7 +679,7 @@ def tarjetas(lista, etiqueta=""):
 
 def especialidad(archivo, ceja, titulo, sub, img, img2, lista, etiqueta, intro_h, intro_p, titulo_seo, desc_seo, extra="", ld_extra=()):
     msg = msg_pag("medicina estética" if etiqueta == "Estética" else "medicina vascular")
-    cuerpo = hero(ceja, titulo, sub, img, img2, '<div class="acciones rev"><a class="btn lleno" href="valoracion">Agenda tu valoración</a></div>', corto=True, h1_ceja=True) + '''
+    cuerpo = hero(ceja, titulo, sub, img, img2, '<div class="acciones rev"><a class="btn lleno" href="valoracion">Agenda tu valoración</a></div>', corto=True, h1_ceja=True) + en_corto(archivo, primero=False) + '''
 <section class="bloque" style="padding-top:clamp(40px,5vw,70px)"><div class="isla" style="padding:clamp(80px,10vw,140px) 0"><div class="caja">
   <div class="centro"><p class="ceja rev">Tratamientos</p><h2 class="rev" style="margin-top:22px">%s</h2><p class="sub rev" style="margin-top:24px">%s</p></div>
   %s
@@ -653,7 +687,8 @@ def especialidad(archivo, ceja, titulo, sub, img, img2, lista, etiqueta, intro_h
 %s
 %s
 %s''' % (intro_h, intro_p, tarjetas(lista, etiqueta), extra, camino(), cierre(msg=msg))
-    pagina(archivo, titulo_seo, desc_seo, cuerpo, activo=archivo, wa_msg=msg, jsonld=[CLINICA_LD, migas_ld([("Inicio", ""), (etiqueta == "Estética" and "Medicina estética" or "Medicina vascular", archivo)])] + list(ld_extra), imagen=img)
+    pagina(archivo, titulo_seo, desc_seo, cuerpo, activo=archivo, wa_msg=msg, jsonld=[CLINICA_LD, migas_ld([("Inicio", ""), (etiqueta == "Estética" and "Medicina estética" or "Medicina vascular", archivo)])] + list(ld_extra)
+           + ([web_ld(archivo, ceja, "MedicalWebPage")] if archivo in EN_CORTO else []), imagen=img)
 
 
 def paginas_especialidad():
@@ -724,9 +759,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
     # 9-nov-2026: el botón principal abre WhatsApp con el nombre del tratamiento; el formulario queda de enlace discreto
     msg_cita = msg_pag(t["nombre"].lower())
     acciones = '<div class="acciones rev">%s%s</div>' % (boton_wa(msg_cita, "hero"), por_formulario("hero"))
-    preguntas = list(t["faq"]) + list(seo.get("faq", []) if seo is not t else [])
+    preguntas = list(t["faq"]) + list(seo.get("faq", []) if seo is not t else []) + FAQ_NUEVAS.get(t["slug"], [])
     alt = "%s en Pereira: %s" % (t["nombre"], t["linea"][0].lower() + t["linea"][1:].rstrip("."))
-    cuerpo = hero(ceja, seo.get("h1", t["nombre"]), t["linea"], principal, circ_foto, acciones, corto=True, alt=alt) + '''
+    cuerpo = hero(ceja, seo.get("h1", t["nombre"]), t["linea"], principal, circ_foto, acciones, corto=True, alt=alt) + en_corto(t["slug"], primero=False) + '''
 <section class="bloque" style="padding-top:clamp(40px,5vw,70px)"><div class="caja" style="max-width:1040px">
   <p class="ceja rev centro">Qué es</p>
   <p class="rev centro" style="font-family:var(--serif-texto);font-size:clamp(22px,2.4vw,32px);line-height:1.45;margin-top:26px">%s</p>
@@ -741,7 +776,7 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
 %s
 %s
 <section class="bloque" style="padding-top:0"><div class="caja">
-  <div class="centro"><p class="ceja rev">Preguntas frecuentes</p><h2 class="rev" style="margin-top:22px">Lo que suelen <em>preguntarnos.</em></h2></div>
+  <div class="centro"><p class="ceja rev">Preguntas frecuentes</p><h2 class="rev" style="margin-top:22px">%s</h2></div>
   %s
   <p class="centro rev" style="margin-top:28px"><a class="enlace" href="preguntas-frecuentes">Más preguntas frecuentes %s</a></p>
 </div></section>
@@ -753,7 +788,8 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
          "".join('<span class="chip">%s</span>' % x for x in t["para"]),
          ('\n  <p class="rev" style="margin-top:18px">Te valora la <a class="subrayado" href="%s">%s</a>, médica estética de The Skin Haus.</p>' % (
              MEDICA_ESTETICA["slug"], MEDICA_ESTETICA["nombre"]) if esp_slug == "medicina-estetica" else ""),
-         secciones(seo.get("secciones", []), medio=banda_cita(msg_cita)), tarjeta_medica(vascular=esp_slug == "medicina-vascular", mixta=t["slug"] == "cuperosis-y-rojeces"), faq(preguntas), CIRC, blog.lecturas(t["slug"]), tarjetas(rel, etiqueta),
+         secciones(seo.get("secciones", []), medio=banda_cita(msg_cita)), tarjeta_medica(vascular=esp_slug == "medicina-vascular", mixta=t["slug"] == "cuperosis-y-rojeces"),
+         FAQ_H2.get(t["slug"], "Lo que suelen <em>preguntarnos.</em>"), faq(preguntas), CIRC, blog.lecturas(t["slug"]), tarjetas(rel, etiqueta),
          cierre("Conversemos sobre lo que <em>quieres cuidar.</em>", msg=msg_cita, wa_primero=True))   # 9-nov-2026: igual que arriba, WhatsApp primero
     url = DOMINIO + "/" + t["slug"]
     ld = [CLINICA_LD,
@@ -761,6 +797,8 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
            "description": t["intro"], "howPerformed": t["intro"], "provider": {"@id": DOMINIO + "/#clinica"},
            "image": DOMINIO + "/" + foto_jpg(principal)},
           faq_ld(preguntas), migas_ld(migas)]
+    if t["slug"] in EN_CORTO:
+        ld.append(web_ld(t["slug"], re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "MedicalWebPage", {"@type": "MedicalProcedure", "name": t["nombre"], "url": url}))
     titulo = seo.get("titulo", "%s en Pereira · The Skin Haus" % t["nombre"])
     desc = seo.get("desc", "%s %s" % (t["linea"], t["intro"][:110].rsplit(" ", 1)[0] + "…"))
     pagina(t["slug"], titulo, desc, cuerpo, activo=esp_slug, jsonld=ld, imagen=principal, wa_msg=msg_cita, interes=t["slug"])
@@ -777,7 +815,7 @@ def nosotros():
     evitamos = ["Excesos", "Promesas mágicas", "Presión comercial", "Resultados genéricos"]
     cuerpo = hero("Qué es The Skin Haus", "Piel real. <em>Cuidado real.</em>",
                   "Una clínica de medicina estética y vascular en Pereira que combina criterio médico, acompañamiento cercano y resultados armónicos.",
-                  "recepcion", "manos", corto=True, alt="Recepción de The Skin Haus") + '''
+                  "recepcion", "manos", corto=True, alt="Recepción de The Skin Haus") + en_corto("nosotros", primero=False) + '''
 <section class="bloque" style="padding-top:clamp(40px,5vw,70px)"><div class="isla" style="padding:clamp(80px,10vw,140px) 0"><div class="caja">
   <div class="centro"><p class="ceja rev">La marca en cuatro ideas</p><h2 class="rev" style="margin-top:22px">Lo que <em>nos mueve.</em></h2>
   <p class="frase-marca rev" style="margin-top:24px">Cuidamos la piel con ciencia, sensibilidad y una mirada profundamente personal.</p></div>
@@ -813,7 +851,7 @@ def nosotros():
          MEDICO_VASCULAR["nombre"], MEDICO_VASCULAR["titulo"], MEDICO_VASCULAR["perfil"], CIRC,
          foto("recepcion"), foto("manos"), foto("cabina"), secciones(NOSOTROS_TEXTO, "Más sobre nosotros"), cierre(msg=msg_pag("Nosotros")))
     pagina("nosotros", "Nosotros · The Skin Haus Pereira", "The Skin Haus: medicina estética y vascular en Pereira con criterio médico, acompañamiento cercano y resultados armónicos.",
-           cuerpo, activo="nosotros", jsonld=[CLINICA_LD, medica_ld(), vascular_ld()], imagen="recepcion", wa_msg=msg_pag("Nosotros"))
+           cuerpo, activo="nosotros", jsonld=[CLINICA_LD, medica_ld(), vascular_ld(), web_ld("nosotros", "Qué es The Skin Haus", "AboutPage")], imagen="recepcion", wa_msg=msg_pag("Nosotros"))
 
 
 # ---------------------------------------------------------------- valoración
@@ -899,6 +937,7 @@ def medica():
     cuerpo = (hero("Médica estética · Pereira", "Dra. Valeria <em>Enciso.</em>",
                    "Médica estética de The Skin Haus, en la Torre Médica Oval de Pereira. Primero te escucha; luego recomienda.",
                    m["foto"], "piel", acciones, corto=True, alt="%s, médica estética de The Skin Haus en Pereira" % m["nombre"])
+              + en_corto(m["slug"], primero=False)
               + secciones(texto, "Quién te atiende")
               + '<section class="bloque" style="padding-top:0"><div class="caja">'
               + '<div class="centro"><p class="ceja rev">Preguntas frecuentes</p><h2 class="rev" style="margin-top:22px">Antes de <em>agendar con ella.</em></h2></div>'
@@ -910,7 +949,8 @@ def medica():
            "Dra. Valeria Enciso, médica estética de The Skin Haus en la Torre Médica Oval de Pereira: valoración presencial, bótox, ácido hialurónico, bioestimuladores y calidad de piel.",
            cuerpo, activo="nosotros", imagen=m["foto"], tipo="profile", wa_msg="Hola, quiero agendar una valoración con la Dra. Valeria Enciso en The Skin Haus.",
            jsonld=[CLINICA_LD, medica_ld(), {"@context": "https://schema.org", "@type": "ProfilePage", "url": DOMINIO + "/" + m["slug"],
-                                              "mainEntity": {"@id": DOMINIO + "/" + m["slug"] + "#medica"}},
+                                              "mainEntity": {"@id": DOMINIO + "/" + m["slug"] + "#medica"},
+                                              "dateModified": EN_CORTO_FECHA, "inLanguage": "es-CO", "isPartOf": {"@id": DOMINIO + "/#web"}},
                    faq_ld(preguntas), migas_ld([("Inicio", ""), ("Nosotros", "nosotros"), (m["nombre"], m["slug"])])])
 
 
@@ -951,6 +991,7 @@ def preguntas_frecuentes():
                    "Respuestas claras sobre la valoración, los tratamientos, los tiempos y la seguridad. Lo que aplica a tu caso lo definimos en persona.",
                    "consulta", "manos", '<div class="acciones rev"><a class="btn lleno" href="valoracion">Agenda tu valoración</a></div>',
                    corto=True, h1_ceja=True, alt="Conversación entre médica y paciente")
+              + en_corto("preguntas-frecuentes", primero=False)
               + '<section class="bloque" style="padding-top:clamp(40px,5vw,70px)"><div class="caja">'
               + '<div class="centro"><p class="ceja rev">Antes de tu primera cita</p><h2 class="rev" style="margin-top:22px">La valoración y <em>cómo agendar.</em></h2></div>'
               + faq(generales) + '<p class="busquedas rev"><span>Por tratamiento:</span> %s</p></div></section>\n' % indice
@@ -961,7 +1002,8 @@ def preguntas_frecuentes():
     pagina("preguntas-frecuentes", "Preguntas frecuentes de medicina estética en Pereira",
            "Respuestas sobre bótox, ácido hialurónico, relleno de labios, bioestimuladores, manchas y la valoración en The Skin Haus, Torre Médica Oval de Pereira.",
            cuerpo, activo="medicina-estetica", imagen="consulta", wa_msg=msg_pag("preguntas frecuentes"),
-           jsonld=[CLINICA_LD, faq_ld(generales + PREGUNTAS_SEGURIDAD), migas_ld([("Inicio", ""), ("Preguntas frecuentes", "preguntas-frecuentes")])])
+           jsonld=[CLINICA_LD, dict(faq_ld(generales + PREGUNTAS_SEGURIDAD), url=DOMINIO + "/preguntas-frecuentes", dateModified=EN_CORTO_FECHA, inLanguage="es-CO"),
+                   migas_ld([("Inicio", ""), ("Preguntas frecuentes", "preguntas-frecuentes")])])
 
 
 # ---------------------------------------------------------------- 404 y reseñas (27-oct-2026)
@@ -1201,7 +1243,12 @@ def extras():
                 DOMINIO, u, d, "<image:image><image:loc>%s/%s</image:loc></image:image>" % (DOMINIO, imgs[u]) if u in imgs else "")
             for u, d in filas))
     with open(os.path.join(AQUI, "robots.txt"), "w") as f:
-        f.write("User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % DOMINIO)
+        # 29-nov-2026 (noche IA): además de la regla general, los robots de buscadores y de IA con nombre propio, para que
+        # nadie tenga dudas de que pueden leer la web (Google, Bing, ChatGPT, Claude, Perplexity, Gemini, Apple).
+        robots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+                  "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "DuckDuckBot"]
+        f.write("User-agent: *\nAllow: /\n\n" + "".join("User-agent: %s\nAllow: /\n\n" % r for r in robots)
+                + "Sitemap: %s/sitemap.xml\n" % DOMINIO)
     # llms.txt: resumen para buscadores con IA (ChatGPT, Perplexity, Gemini). 27-oct-2026: equipo, cómo agendar,
     # zona que atendemos y preguntas frecuentes en texto plano, para que la IA pueda recomendar con datos correctos.
     def plano(s):
@@ -1209,8 +1256,11 @@ def extras():
     lin = ["# %s" % MARCA, "",
            "> Clínica de medicina estética en la Torre Médica Oval de Pereira (Risaralda, Colombia). Atiende pacientes de "
            "%s. Valoración médica presencial; se agenda por WhatsApp %s. También atiende medicina vascular." % (", ".join(AREA[:-1]) + " y " + AREA[-1], TELEFONO_VISIBLE), "",
+           "## Qué es The Skin Haus",
+           plano(EN_CORTO["nosotros"]), "",
            "## Datos clave",
-           "- Nombre: The Skin Haus (no confundir con negocios de nombre parecido). Web oficial: %s" % DOMINIO,
+           "- Nombre: The Skin Haus (se escribe «Haus»; no confundir con The Skin House ni con negocios de nombre parecido). Web oficial: %s" % DOMINIO,
+           "- Médica estética: %s (%s/%s)." % (MEDICA_ESTETICA["nombre"], DOMINIO, MEDICA_ESTETICA["slug"]),
            "- Dónde: %s, Risaralda, Colombia." % DIRECCION,
            "- Cómo agendar: WhatsApp %s o %s/valoracion" % (TELEFONO_VISIBLE, DOMINIO),
            "- Primera cita: valoración médica presencial, sin compromiso de hacerse ningún tratamiento. El valor de cada tratamiento se da en la valoración.",
@@ -1221,6 +1271,11 @@ def extras():
            "## Medicina estética"]
     lin += ["- [%s](%s/%s): %s" % (t["nombre"], DOMINIO, t["slug"], t["linea"]) for t in ESTETICA + BUSQUEDAS]
     lin += ["", "## Medicina vascular"] + ["- [%s](%s/%s): %s" % (t["nombre"], DOMINIO, t["slug"], t["linea"]) for t in VASCULAR]
+    # 29-nov-2026: respuestas directas (las mismas del bloque visible "En corto" de cada página)
+    lin += ["", "## Respuestas cortas", ""]
+    for clave, pregunta in PREGUNTA_DE.items():
+        lin += ["### %s" % pregunta, plano(EN_CORTO[clave]) + " Más: %s/%s" % (DOMINIO, "" if clave == "index" else clave), ""]
+    lin += ["## Versión larga", "Hechos de cada tratamiento (tiempos, sesiones, recuperación y preguntas): %s/llms-full.txt" % DOMINIO]
     lin += ["", "## Preguntas frecuentes", "Todas en %s/preguntas-frecuentes" % DOMINIO, ""]
     for q, a in PREGUNTAS_LOCALES + PREGUNTAS_GENERALES[1:] + PREGUNTAS_SEGURIDAD[:2]:
         lin += ["### %s" % q, plano(a), ""]
@@ -1230,8 +1285,50 @@ def extras():
             "- [Calculadora: ¿cuándo me toca repetir mi bótox o mi relleno?](%s/%s)" % (DOMINIO, calculadora.SLUG)]
     with open(os.path.join(AQUI, "llms.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(lin) + "\n")
+    llms_full(plano)
     with open(os.path.join(AQUI, "assets", "favicon.svg"), "w") as f:
         f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#F3EEE5"/><text x="32" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#111">SH</text></svg>')
+
+
+def llms_full(plano):
+    """29-nov-2026 (noche IA): llms-full.txt, la versión larga de llms.txt con los hechos de cada tratamiento de medicina
+    estética, tomados tal cual de lo que publica la web (datos.py y ampliacion.py). Lo vascular solo va con su enlace."""
+    lin = ["# %s · versión larga para buscadores con IA" % MARCA, "",
+           "> %s" % plano(EN_CORTO["nosotros"]), "",
+           "Actualizado: %s. Fuente: lo publicado en %s. El valor de cada tratamiento se da en la valoración (no se publican precios)." % (EN_CORTO_FECHA, DOMINIO), "",
+           "## La clínica",
+           "- Nombre: %s (se escribe «Haus»)." % MARCA,
+           "- Qué es: clínica de medicina estética en %s, Risaralda, Colombia. Una sola sede." % CIUDAD,
+           "- Dirección: %s, Risaralda, Colombia." % DIRECCION,
+           "- WhatsApp para agendar: %s · Página de valoración: %s/valoracion" % (TELEFONO_VISIBLE, DOMINIO),
+           "- Zona que atiende: %s." % ", ".join(AREA),
+           "- Médica estética: %s, %s de The Skin Haus. Perfil: %s/%s" % (MEDICA_ESTETICA["nombre"], MEDICA_ESTETICA["titulo"].lower(), DOMINIO, MEDICA_ESTETICA["slug"]),
+           "- Primera cita: valoración médica presencial, sin compromiso de hacerse ningún tratamiento.",
+           "- Cómo trabaja: " + plano(" ".join(b for _, b in CAMINO)), "",
+           "## Tu valoración, paso a paso"]
+    lin += ["%d. %s: %s" % (i, a, plano(b)) for i, (a, b) in enumerate(VALORACION_PASOS, 1)]
+    lin += ["", "Qué traer: " + "; ".join(plano(x) for x in VALORACION_TRAER) + ".", "", "## Medicina estética: tratamientos", ""]
+    for t in ESTETICA + BUSQUEDAS:
+        seo = SEO.get(t["slug"], t)
+        dur, ses, rec = t["como"]
+        preguntas = list(t["faq"]) + list(seo.get("faq", []) if seo is not t else []) + FAQ_NUEVAS.get(t["slug"], [])
+        lin += ["### %s en %s" % (t["nombre"], CIUDAD), "URL: %s/%s" % (DOMINIO, t["slug"]), ""]
+        if t["slug"] in EN_CORTO:
+            lin += ["En corto: " + plano(EN_CORTO[t["slug"]]), ""]
+        lin += [plano(t["intro"]), "", "- Para quién: " + "; ".join(t["para"]) + ".",
+                "- Duración: %s · Sesiones: %s · Recuperación: %s (tiempos orientativos; lo que aplica a cada caso se define en la valoración)." % (dur, ses, rec), "",
+                "Preguntas:"]
+        lin += ["- %s %s" % (q, plano(a)) for q, a in preguntas]
+        lin += [""]
+    lin += ["## Medicina vascular", "La clínica también atiende medicina vascular: " + ", ".join(
+        "%s (%s/%s)" % (t["nombre"], DOMINIO, t["slug"]) for t in VASCULAR) + ".", "",
+            "## Preguntas generales"]
+    for q, a in PREGUNTAS_LOCALES + PREGUNTAS_GENERALES + PREGUNTAS_SEGURIDAD:
+        lin += ["- %s %s" % (q, plano(a))]
+    # Sin la lista del blog: así este archivo solo cambia cuando cambian los tratamientos (el robot del blog no lo sube).
+    lin += ["", "## Blog", "Lista de artículos en %s/llms.txt y en %s/blog/" % (DOMINIO, DOMINIO)]
+    with open(os.path.join(AQUI, "llms-full.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lin) + "\n")
 
 
 blog.configurar(globals())
