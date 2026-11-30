@@ -1,7 +1,7 @@
 # Mejoras · The Skin Haus
 
 La escribe la revisión de los lunes (rutina de la nube, 9:50) con lo que sale de `gsc.py`. La leen la rutina diaria
-los martes, jueves y sábados (día de mejora) y la tarea del navegador de los lunes (lista "Pedir indexación").
+los martes, miércoles y viernes (día de mejora, desde el 30-nov-2026; ver `RUTINA.md`) y la tarea del navegador de los lunes (lista "Pedir indexación").
 
 Estados: `[pendiente]` → `[mejorada AAAA-MM-DD · qué cambió]` o `[saltada AAAA-MM-DD · motivo]`.
 "Libre desde" = última vez que cambió su title, descripción o texto + 21 días. Antes de esa fecha no se toca.
@@ -21,6 +21,21 @@ Revisión del 30-nov-2026 con Search Console del 1 al 28-nov (la siguiente la re
 Hoy están libres las 1, 2 y 3. Si una se cae por regla (bótox), pasa a la siguiente; si ninguna está libre, día de enlaces (sección siguiente).
 
 Salen sin clics pero ya cambiaron hace poco o no entran en la lista: /relleno-de-labios (33 apar., puesto 6,9; servicio, libre desde 2026-11-30), /blog/bioestimuladores-cuando-se-ven-los-resultados (30; 7,0), /blog/peeling-antes-de-un-viaje-a-la-playa (20; 6,2), /armonizacion-facial (19; 9,0; no tocar antes del 2026-12-20), /blog/precio-del-botox-en-pereira (19; 6,1), /blog/cuanto-se-pela-la-piel-despues-de-un-peeling (17; 8,6), /blog/profhilo-o-skinbooster (16; 13,9) y /toxina-botulinica (11; 14,0).
+
+## Fusiones pendientes (las agrega Claude; la revisión de los lunes conserva esta sección)
+
+Cómo fusionar: `RUTINA.md` → "Cómo fusionar". Se hacen en un día de mejora (martes, miércoles o viernes).
+
+- [fusionar] /blog/cuando-volver-a-ponerse-botox y /blog/cuanto-dura-el-botox · se pisan: los dos responden "cuánto dura el
+  bótox y cuándo repetir" (el Policía lo anotó el 14-nov: la sección "Qué pasa cuando se acaba el efecto" calca a
+  cuando-volver). Search Console del 30-nov no muestra todavía una búsqueda compartida. **Libre desde 2026-12-04**
+  (cuanto-dura-el-botox está congelado hasta esa fecha). Ese día: si search-console.md muestra a los dos en la misma
+  búsqueda, fusiona el de menos apariciones en el otro; si no, anota [saltada · sin canibalización en Search Console] y
+  vuelve a mirarlo en la foto siguiente.
+- [vigilar] /blog/botox-o-acido-hialuronico (nuevo, 30-nov) y /blog/botox-y-acido-hialuronico-el-mismo-dia · el segundo
+  aparece hoy para "botox y acido hialuronico" (sin "mismo día"), que es búsqueda de diferencias. Se separaron a propósito
+  (comparativa = "cuál necesito"; el otro = "juntos el mismo día") y se enlazan entre sí. **Revisar desde 2026-12-19**:
+  si Search Console los muestra a los dos en la misma búsqueda y ninguno gana, fusionar según `RUTINA.md`.
 
 ## Plan orgánico del 13-nov-2026 (sesión de Claude; detalle en search-console.md)
 

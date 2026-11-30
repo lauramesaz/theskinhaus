@@ -1,3 +1,6 @@
+> **30-nov-2026: este archivo quedó como HISTÓRICO.** El encargo vigente de la nube es `_agencia/RUTINA.md` (ritmo nuevo:
+> lunes y jueves artículo con dato propio; martes, miércoles y viernes mejora; fin de semana nada). Si no coinciden, manda RUTINA.md.
+
 # Rutina diaria (encargo de la automatización)
 
 Copia exacta del encargo de la rutina de la nube "The Skin Haus · Agencia SEO" (trig_018vLCK8eXqfF7SCFMjaqkso,

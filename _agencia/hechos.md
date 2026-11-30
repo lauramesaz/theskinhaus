@@ -262,3 +262,74 @@ Si no se puede confirmar, no se usa.
 - Radiesse en Pereira: qué es y a quién le sirve (investigación 2026-11-27, 3 WebSearch: "Radiesse Pereira hidroxiapatita de calcio qué es para quién", "Radiesse qué es, dónde se aplica y quién no debe ponérselo", "FDA Radiesse calcium hydroxylapatite dermal filler approved uses risks"; solo resúmenes de búsqueda; fuentes: Doctoralia, Healthline, resúmenes de PubMed, sitio del fabricante, páginas de la FDA que no se abrieron; usar solo de forma general): Radiesse es una marca de relleno inyectable de microesferas de hidroxiapatita de calcio suspendidas en un gel; las fuentes coinciden en que da un efecto de volumen inmediato (por el gel) y luego estimula al cuerpo a fabricar colágeno. Contraindicaciones citadas por la ficha: alergias graves con antecedente de anafilaxia y trastornos de sangrado (ya en C3 2026-10-21); otras fuentes comerciales suman infección activa en la zona y embarazo o lactancia (NO usarlas como dato firme; decir "se revisan en la valoración"). Riesgo que la FDA cita para los rellenos: inyección accidental en un vaso sanguíneo (FDA, Dermal Fillers, C3). Hueco: en Pereira el directorio solo muestra listados de precios sin explicar qué es ni cuándo tiene sentido (NO usar precios). NO usar: fechas ni indicaciones FDA por zona, zonas por marca, "no se recomienda en labios" (una sola fuente), duraciones por marca, hallazgos de imagen mamaria. Preguntas reales: "¿qué es Radiesse?", "¿Radiesse es un relleno o un bioestimulador?", "¿para qué sirve Radiesse?". · consultado 2026-11-27.
 
 - Cuánto valen los bioestimuladores en Pereira (investigación 2026-11-30, 3 WebSearch: "cuánto valen los bioestimuladores de colágeno en Pereira qué incluye", "qué define el precio de los bioestimuladores de colágeno sesiones producto cantidad", "bioestimuladores precio por vial o por sesión qué preguntar antes de pagar cotización" + WebFetch de la FDA; solo resúmenes; fuentes secundarias: directorios, blogs de formación médica, clínicas; usar solo de forma general): para Pereira no sale ninguna tarifa; los directorios de Bogotá, Medellín y Cali muestran "desde" sin decir qué incluye (producto, sesiones, valoración, retoques). NO USAR ninguna cifra de dinero ni de otros países. Las fuentes coinciden en que el valor cambia con el producto, la zona, la cantidad de producto y el número de sesiones; que unas clínicas cotizan por vial o por ciclo y otras por sesión (por eso el total real es un múltiplo del valor de lista); y que conviene pedir por escrito cuántas sesiones en total, qué producto y su registro, qué incluye (consulta, retoques, control), si hay mantenimiento y quién lo aplica. Una fuente dice que el resultado pleno se aprecia unos 3 meses después de la última sesión: NO USAR (datos.py: cambios desde la semana 6–8). Para sesiones y tiempos solo datos.py (1 a 3 sesiones cada 4–8 semanas; 40–60 min; 12 a 24 meses). FDA (fuente oficial, https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers, abierta 2026-11-30): es "a medical procedure, not a cosmetic treatment" (procedimiento médico, no tratamiento cosmético); preguntar qué producto específico se va a usar y leer su información para el paciente; no comprar rellenos por internet (pueden ser falsificados); decir antes del tratamiento si hay inflamación o infección activa, trastornos de sangrado o alergias. La FDA recomienda un profesional de dermatología o cirugía plástica: NO repetirlo para la clínica. Hueco: ninguna página explica cómo comparar dos cotizaciones de bioestimuladores (por vial vs por plan) ni ata el valor al número de sesiones. · consultado 2026-11-30.
+
+## E. Ronda 2 SEO (30-nov-2026, sesión de Claude) · cifras, alertas y comparativas
+
+> Cada dato abierto con WebFetch el 30-nov-2026. Sirven para las comparativas y la página de cifras del blog.
+
+### E1. ISAPS · encuesta mundial 2024 (cifras de cirujanos plásticos)
+- Informe: "ISAPS International Survey on Aesthetic/Cosmetic Procedures performed in 2024", publicado el
+  19-jun-2025 · página: https://www.isaps.org/discover/about-isaps/global-statistics/global-survey-2024-full-report-and-press-releases/
+  · PDF: https://www.isaps.org/media/30xldsyf/isaps-global-survey-2024.pdf · consultado 2026-11-30.
+- MÉTODO (decirlo siempre): encuesta a cirujanos plásticos certificados; 2.975 respondieron en 2024 (1.600 en 2023);
+  las cifras de cada país son ESTIMADAS a partir de la muestra y del número de cirujanos plásticos del país. No
+  incluyen a médicos que no son cirujanos plásticos (p. ej. médicos estéticos): no son el total del país.
+- COLOMBIA 2024 (página 27 del PDF): total 490.944; quirúrgicos 321.408; no quirúrgicos 169.536. Toxina botulínica
+  65.472 (38,6 % de los no quirúrgicos); ácido hialurónico 44.448 (26,2 %); depilación 18.432 (10,9 %); ácido
+  poli-L-láctico 8.928 (5,3 %); reducción de grasa no quirúrgica 7.584 (4,5 %); ablativo de cara completa 6.240;
+  hidroxiapatita de calcio 6.048; peeling químico 5.760; tensado de piel no quirúrgico 4.512; retiro de tatuajes 2.112.
+  (Los % de los puestos 6–10 no vienen en el informe: si se usan, decir que son cálculo propio sobre 169.536.)
+  Confirmado también en Portafolio (26-jun-2025): https://www.portafolio.co/negocios/industrias/colombia-registro-casi-medio-millon-de-procedimientos-esteticos-en-2024-segun-isaps-633973
+- MUNDO 2024 (página 10): no quirúrgicos 20.535.686; toxina botulínica 7.887.955 (−17,4 % vs 2023); ácido hialurónico
+  6.338.184 (+5,2 %); peeling químico 820.225 (+33,3 %); ácido poli-L-láctico 642.566 (+430,7 % vs 2020; sin dato
+  2023); hidroxiapatita de calcio 418.173 (+13,7 %). Toxina en mujeres 6.622.473 y en hombres 1.265.482 (página 6).
+  Grupo de edad con más toxina: 35–50 años, 3.715.227 (página 7). ISAPS advierte que el aumento de encuestados
+  afecta la comparación entre años.
+
+### E2. INVIMA · alertas de toxina botulínica y ácido hialurónico (no nombrar la marca en los artículos)
+- Alerta 323-2024: lote falsificado de una toxina botulínica con registro vigente, detectado en "varias ciudades de
+  Colombia" · https://www.invima.gov.co/biblioteca/alerta-sanitaria-neuronox-100ui-lote-tfaa21050-2024 · 2026-11-30.
+- Alerta 019-2025 (enero 2025; la página dice publicada el 16-01-2025): ver C2 · consultado otra vez 2026-11-30.
+- Comunicado 18-jul-2025 (relleno de ácido hialurónico falsificado): ver C2 · consultado otra vez 2026-11-30.
+- Alerta 161-2026 (publicada 04-06-2026), producto fraudulento: lotes de una toxina botulínica con registro vigente que,
+  según el titular, no fueron importados ni comercializados oficialmente en Colombia; empaque con artes no autorizadas;
+  ofrecida en un perfil de Instagram, un sitio web y en visitas médicas no autorizadas. Pide verificar el registro
+  sanitario · https://www.invima.gov.co/alertas-sanitarias/dysport · 2026-11-30.
+- Alerta especial 208-2026 (09-07-2026, "en seguimiento"): comercialización ilegal de diferentes ácidos hialurónicos en
+  plataformas de comercio digital y redes sociales · https://www.invima.gov.co/alertas-sanitarias/comercializacion-ilegal-de-diferentes-acidos-hialuronicos-en-plataformas-de-comercio-digitales-y-redes-sociales · 2026-11-30.
+- Ninguna de estas alertas nombra Pereira ni Risaralda. No hay cifras públicas de medicina estética por ciudad
+  (búsqueda del 30-nov-2026): no inventarlas.
+
+### E3. Ley 2316 de 2023 (biopolímeros)
+- 17-ago-2023. Crea el delito de lesiones con sustancias modelantes no permitidas (biopolímeros): prisión de 32 a 120
+  meses y multa de 150 a 250 SMMLV; si lo hace un profesional de la salud, 96 a 180 meses, multa de 200 a 300 SMMLV
+  e inhabilidad de 60 meses. Art. 7: el Ministerio de Salud debe publicar un listado gratuito y en línea de las
+  instituciones y profesionales habilitados para procedimientos estéticos ·
+  https://normograma.invima.gov.co/normograma/compilacion/docs/ley_2316_2023.htm · 2026-11-30.
+
+### E4. Rellenos y bioestimuladores
+- FDA (página "Content current as of 07/06/2023", formato EE. UU. = 6-jul-2023): los rellenos absorbibles (temporales) están aprobados para arrugas y pliegues
+  faciales moderados a severos; "it may be difficult or impossible to remove the filler material", sobre todo en los
+  permanentes o en los que no están hechos de materiales como el ácido hialurónico ·
+  https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers · 2026-11-30.
+  OJO: esa página dice que en EE. UU. los rellenos no están aprobados para glabela, nariz, zona periocular, frente o
+  cuello. No usar ese dato en artículos de ojeras sin revisarlo con Claude (la web ofrece tratamiento de ojeras).
+- Corduff N, Goldie K. "The Immunologic Spectrum of Biostimulators and Its Clinical Importance". Plast Reconstr Surg
+  Glob Open 2025;13(8):e7001 · https://pmc.ncbi.nlm.nih.gov/articles/PMC12323983/ · 2026-11-30: el ácido poli-L-láctico
+  se metaboliza (ácido láctico) y el colágeno nuevo reemplaza el volumen; la hidroxiapatita de calcio se fragmenta y
+  termina en iones de calcio y fosfato; ambos estimulan colágeno. Revisión narrativa; las autoras declaran relación
+  con un fabricante (Merz): usar solo para el mecanismo, nunca para decir que uno es mejor.
+- Hialuronidasa: es la enzima para disolver rellenos de ácido hialurónico (C3, Hong 2025). Decir que "no disuelve" los
+  bioestimuladores es correcto (actúa sobre el ácido hialurónico); NO afirmar que no exista ninguna forma de retirarlos.
+
+### E5. Escleroterapia y láser (arañitas) · solo para el artículo de medicina vascular hecho por Claude
+- Revisión Cochrane CD012723 (publicada 12-oct-2021; búsqueda hasta 16-mar-2021): 35 estudios, 3.632 participantes;
+  5 estudios (593) compararon láser con esclerosantes: sin diferencias claras en resolución (certeza moderada); el
+  láser quizás produce menos hiperpigmentación (RR 0,57; certeza moderada); el dolor no se pudo combinar (resultados
+  inconsistentes, certeza baja). Láser + polidocanol frente a escleroterapia sola: quizás más resolución (certeza baja)
+  y más dolor (RR 2,44; certeza baja). Los autores no confían mucho en los resultados ·
+  https://cochrane.org/es/CD012723/PVD_tratamiento-de-las-telangiectasias-y-las-venas-reticulares · 2026-11-30.
+- Manual MSD (versión hogar, revisión ene-2026, Dr. James D. Douketis): escleroterapia = se inyecta una solución que
+  irrita el vaso y lo bloquea; la piel puede oscurecerse y suele desaparecer; el láser "también es eficaz, pero si la
+  zona es grande, serán necesarios varios tratamientos"; las arañitas pueden persistir o reaparecer ·
+  https://www.msdmanuals.com/es/hogar/trastornos-del-coraz%C3%B3n-y-los-vasos-sangu%C3%ADneos/trastornos-venosos/ara%C3%B1as-vasculares · 2026-11-30.

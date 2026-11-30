@@ -17,9 +17,9 @@ Lector: mujeres y hombres de Pereira y su área (Dosquebradas, Santa Rosa de Cab
 Cartago) que están averiguando un tratamiento, casi siempre desde el celular, y que se preguntan
 cuánto vale, cuánto dura, si se va a notar, si duele y en quién confiar.
 
-**Ritmo desde el 9-nov-2026** (plan de 90 días): lunes, miércoles y viernes, 1 artículo nuevo en el orden de
-`temas.md` (máximo 1 de bótox cada 2 semanas); martes, jueves y sábado, día de mejora sobre `mejoras.md`; domingo,
-solo la limpieza del Policía humanizador. El detalle está en `estrategia.md` §5 y el encargo en `rutina-diaria.md`.
+**Ritmo desde el 30-nov-2026** (decisión de Laura, ronda 2 SEO): lunes y jueves, 1 artículo nuevo SOLO si trae un dato
+propio (si no, ese día es de mejora); martes, miércoles y viernes, mejora de 1 artículo existente; sábado y domingo, nada.
+El encargo completo está en `RUTINA.md` (manda sobre `rutina-diaria.md` y sobre `estrategia.md` §5).
 
 ## 1. Marca (tono)
 
@@ -110,7 +110,10 @@ control"), y honestidad sobre límites ("el melasma no se cura: se controla").
 
 Un archivo por artículo en `_agencia/articulos/<slug>.html`. Ver `plantilla-articulo.html`.
 Cabecera JSON dentro de `<!-- -->` + cuerpo HTML (solo `<p>`, `<h2>`, `<h3>`, `<ul>`, `<ol>`,
-`<li>`, `<strong>`, `<em>`, `<a>`, `<blockquote>` y el bloque `<div class="dato">`). Nada de
+`<li>`, `<strong>`, `<em>`, `<a>`, `<blockquote>` y el bloque `<div class="dato">`). Desde el 30-nov-2026 también
+una tabla de comparación dentro de `<div class="tabla"><table>…</table></div>` (con `<thead>`, `<th scope="row">` en la
+primera columna) seguida de `<p class="tabla-nota">` con la fuente y la fecha; ver `blog/botox-o-acido-hialuronico`.
+Cada artículo lleva en la cabecera `"madre": "<slug de la página que vende>"` (ver `RUTINA.md`). Nada de
 estilos, clases inventadas ni scripts. Primer párrafo con `class="entrada"`. Largo: 700–1.200
 palabras. `"estado": "publicado"` para que salga; `"borrador"` no se publica.
 
