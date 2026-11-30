@@ -29,6 +29,12 @@ No tocar antes del 2026-12-04: /bioestimuladores (título nuevo), /peelings-medi
 /manchas-y-melasma, /tratamiento-de-ojeras, /eco-doppler-venoso y /blog/cuanto-dura-el-botox (texto y preguntas nuevas).
 Pendiente para Claude desde el 2026-11-24: /armonizacion-facial (pregunta "¿cuánto dura el efecto?"), inicio (título con
 "Medicina estética en Pereira" adelante) y /toxina-botulinica (solo si "botox pereira" sigue en el puesto 11 a 15).
+**[hecho 2026-11-29 · noche SEO + IA de Claude]** armonización con la pregunta "¿Cuánto dura el efecto…?"; inicio con
+título "Medicina estética en Pereira · The Skin Haus, Oval Médica"; bótox con el subtítulo "Preguntas sobre el bótox en
+Pereira" (bruxismo no: falta que la Dra. diga si lo hace). Además, bloque visible "En corto" (respuesta directa para la
+IA, fuente `respuestas_ia.py`) en inicio, /medicina-estetica, /toxina-botulinica, /acido-hialuronico,
+/armonizacion-facial, /nosotros, /dra-valeria-enciso y /preguntas-frecuentes. **No tocar antes del 2026-12-20**
+el título, la descripción ni el texto de esas 8 páginas (para medir).
 
 ## Si ninguna está libre: día de enlaces
 

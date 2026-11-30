@@ -45,21 +45,33 @@ debe enlazar en el primer tercio (y al que NO le puede robar la keyword).
 | 52 | precio del peeling químico en Pereira | qué define el valor de una serie (tipo de peeling, número de sesiones 3 a 6, preparación en casa) y por qué desconfiar del peeling profundo barato; sin cifras. Google muestra precios de directorios para "peeling químico pereira" (13-nov): aquí se explica qué hay detrás | peelings-medicos | publicado 2026-11-25 |
 | 46 | radiesse en Pereira: qué es y a quién le sirve | búsqueda "radiesse" ya aparece en Search Console (pos. 140); explicar la hidroxiapatita de calcio sin afirmar que la clínica usa la marca | bioestimuladores | publicado 2026-11-27 |
 | 53 | cuánto valen los bioestimuladores en Pereira | producto, zona y sesiones (1 a 3) como lo que define el valor; pedir el plan completo y no la primera sesión; el resultado se ve desde la semana 6 a 8; sin cifras. Búsqueda real 13-nov: "SCULPTRA en Pereira" en "También se buscó" (no afirmar marca) | bioestimuladores | pendiente |
-| 44 | cuántos ml de ácido hialurónico para labios | por qué no hay una cifra única, qué dice la revisión de 16 estudios (solo como dato de aumento) y cómo se decide la cantidad en la valoración; sin precios | relleno-de-labios | pendiente |
+| 55 | cuánto cuesta tratar las manchas de la cara en Pereira | qué define el valor de un plan de manchas: el tipo de mancha (sol, melasma, marcas del acné), el diagnóstico antes de elegir, el plan por etapas con peelings o tecnologías y el mantenimiento (el melasma se controla, no se cura); por qué una sesión suelta no se compara con un plan; sin cifras. Pregunta real: "¿Dónde tratan manchas y melasma en Pereira?" (registro-ia-mensual.md 2026-11-01: la IA no nombra a nadie de Pereira) y la pregunta "¿Cuánto cuesta un tratamiento de manchas en la cara en Pereira?" (plan del 13-nov). El title lleva "cuánto cuesta" o "precio"; no repite melasma-tratamiento-mas-efectivo ni manchas-que-deja-el-acne | manchas-y-melasma | pendiente |
 | 54 | cuánto vale 1 ml de ácido hialurónico en Pereira | por qué no conviene comparar solo por ml: producto con registro INVIMA, quién lo aplica, control y posibilidad de revertir; sin cifras. Búsqueda real 13-nov: "¿Cuánto vale 1 ml de ácido hialurónico en Colombia?". OJO: enlaza en el primer párrafo a cuanto-rinde-1-ml-de-acido-hialuronico y NO repite para qué alcanza (esa búsqueda es de ese artículo) | acido-hialuronico | pendiente |
+| 28 | medicina estética o dermatología | a quién consultar según lo que quieres tratar; cuándo conviene el dermatólogo y te lo decimos. Dejar claro que The Skin Haus hace medicina estética y que la Dra. Enciso es médica estética: nunca llamarlas dermatología ni dermatóloga | valoracion | pendiente |
+| 44 | cuántos ml de ácido hialurónico para labios | por qué no hay una cifra única, qué dice la revisión de 16 estudios (solo como dato de aumento) y cómo se decide la cantidad en la valoración; sin precios | relleno-de-labios | pendiente |
 | 33 | cada cuánto repetir los tratamientos estéticos | qué se repite en el año y cada cuánto, para planear 12 meses sin sorpresas; el valor exacto se da en la valoración | armonizacion-facial | pendiente |
 | 29 | relleno de mentón y mandíbula | perfilar el tercio inferior, qué se puede lograr, qué no y cómo se ve de perfil | acido-hialuronico | pendiente |
 | 36 | relleno de pómulos y sienes | soporte y no volumen, cómo se elige la cantidad y por qué se puede revertir | acido-hialuronico | pendiente |
 | 30 | bioestimuladores: a qué edad empezar | por señales en el espejo (flacidez leve a moderada) y no por un número; cuándo todavía no hace falta | bioestimuladores | pendiente |
 | 37 | flacidez del cuello: qué sirve | bioestimuladores y skinboosters, y cuándo ningún inyectable reemplaza una cirugía | bioestimuladores | pendiente |
 | 32 | quién no debería hacerse bótox ni rellenos | embarazo, lactancia y otras razones para esperar o decir que no; por qué la valoración las pregunta (con fuente oficial) | valoracion | pendiente |
-| 28 | medicina estética o dermatología | a quién consultar según lo que quieres tratar; cuándo conviene el dermatólogo y te lo decimos. Dejar claro que The Skin Haus hace medicina estética y que la Dra. Enciso es médica estética: nunca llamarlas dermatología ni dermatóloga | valoracion | pendiente |
 | 27 | hialuronidasa: disolver un relleno | cuándo se usa, por qué el ácido hialurónico es reversible y qué preguntar antes de elegir un relleno | acido-hialuronico | pendiente |
 | 31 | skinbooster o hidratación facial de cabina | qué cambia entre una hidratación de superficie y una microinyección, y para quién es cada una | skinboosters | pendiente |
 | 39 | skinbooster en cuello y escote | líneas finas y piel opaca en cuello y escote, hidratación y cuidado del sol | skinboosters | pendiente |
 | 43 | cara de Ozempic | pérdida de volumen al bajar de peso, qué ayuda y qué no se puede prometer | bioestimuladores | pendiente |
 | 42 | ¿qué pasa si dejo de ponerme bótox? | el efecto es temporal: qué ocurre con el paso de los meses, sin mitos de dependencia | toxina-botulinica | pendiente |
 | 34 | retoque de bótox | el control a las dos semanas: cuándo se completa y cuándo no hace falta | toxina-botulinica | en pausa (se une a cuando-volver-a-ponerse-botox según SH-14; no se escribe aparte) |
+
+## Orden del 29-nov-2026 (noche SEO + IA, sesión de Claude)
+
+- **Por qué:** la línea base de IA del 29-nov (8 preguntas de compra, ver `~/seo-noche-2026-11-29/skin-haus.md` y
+  `registro-ia-mensual.md`) dio 0 de 8: la IA responde con Doctoralia y AgendaPro, y en "¿dónde me pongo bótox en
+  Pereira?" lista dermatólogos. Las preguntas de manchas, bioestimuladores y relleno en Pereira siguen "libres".
+- **Qué subió:** después de la 53 (bioestimuladores, ya primera) va la **55 nueva** (cuánto cuesta tratar las manchas
+  en Pereira), luego la **54** (cuánto vale 1 ml en Pereira: apoya a la búsqueda que más aparece en Search Console) y
+  la **28** (médico estético o dermatólogo: aclara que la Dra. Enciso es médica estética, nunca dermatóloga).
+- **Lo que no cambia:** frecuencia de la rutina, bótox en pausa hasta el 19-dic aprox., la cadena completa de agentes,
+  sin cifras y sin quitarle la búsqueda a la página dueña.
 
 ## Orden de prioridad del 13-nov-2026 (plan orgánico)
 

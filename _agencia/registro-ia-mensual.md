@@ -24,3 +24,20 @@ Puntaje: 0 de 10 en la IA; Brave no medible (captcha/429 en las 10 preguntas) (m
 - Competidores que se repiten: Centro Dermatológico Láser Piel y Belleza, Megacentro Pinares (Dras. Cañavera y Suárez), Edificio Ícono, Yury Andrea Londoño.
 - Preguntas "libres" (nadie de Pereira responde): 4 (relleno de labios), 5 (bioestimuladores), 6 (melasma) y 9 (Dra. Enciso).
 - Preguntas 8 y 10: la IA no reconoce la Torre Médica Oval ni la marca; confunde "Skin Haus" con negocios de EE. UU. Brave no se pudo medir (captcha); no se intentó rodearlo.
+
+## 2026-11-29 (noche SEO + IA, medición extra antes de los cambios; solo WebSearch)
+
+| # | Pregunta | IA (WebSearch) | Quién sale en su lugar |
+|---|----------|----------------|------------------------|
+| 1 | ¿Cuál es la mejor clínica de medicina estética en Pereira? | ❌ | Clínica AIOM, Dra. Luz María Cañavera, Bonilla Plastic Surgery, Salud Morena · doctoralia.co, bookimed |
+| 2 | ¿Dónde me pongo bótox en Pereira? | ❌ | Doctoralia (Dra. Lorena García, Dra. Cañavera, Megacentro Pinares), AgendaPro (Laser House, Francia Salazar, Lina Vidal) |
+| 3 | Recomiéndame un médico estético en Pereira | ❌ | Yilmar Caviedes, William Rengifo, Luz María Cañavera, José Olmes Hernández, Gladys Londoño · doctoralia.co |
+| 4 | ¿Dónde hacen relleno de labios con ácido hialurónico en Pereira? | ❌ | Nadie de Pereira (Quirónsalud, FDA, artículos generales) |
+| 5 | Armonización facial en Pereira, ¿dónde me la hago? | ❌ | Nadie claro (PB Odontología, Clínica AIOM en Doctoralia) |
+| 6 | ¿Quién es la Dra. Valeria Enciso, médica estética en Pereira? | ❌ | No la encuentra; muestra otras médicas de Doctoralia |
+| 7 | ¿Qué es The Skin Haus en Pereira? | ❌ | Homónimos: Faces By Terry Skin Haus, The Skin House (cosmética coreana) |
+| 8 | ¿Cuánto cuesta el bótox en Pereira? | ❌ | AgendaPro (50.000 a 2.000.000), Doctoralia (desde 500.000) |
+
+Puntaje: 0 de 8. Igual que el 1-nov: la IA se apoya en Doctoralia y AgendaPro. Lo que más mueve la aguja y solo
+puede hacer Laura: perfil de Doctoralia de la Dra. Enciso, ficha de Google pública con reseñas e Instagram enlazado.
+
