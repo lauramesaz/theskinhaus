@@ -513,6 +513,47 @@ body.comercial #enviar,body.paciente #enviar{background:var(--marfil);color:var(
 #pdf .hoja.apretado2 .it.es-inc small{display:none}
 #pdf .hoja.apretado2 .tl .paso{padding-bottom:10px}
 #pdf .hoja.apretado3 .it small{display:none}
+/* ====== 1-dic (Laura: "haz lo mismo que en Seravena"): usabilidad + toques verdes sutiles, mismo diseño ======
+   verde = algo cambió / está listo. Suave, corto, nada chillón. */
+:root{--verde:#3E7A55;--verde-suave:#E7F0E9;--verde-claro:#BFDCC8;--spring:cubic-bezier(.2,1.35,.35,1)}
+/* botones + / − más grandes (fáciles de tocar en consulta y en el celular) */
+.paso-q button{width:30px;height:30px;font-size:17px}
+.paso-q button[data-d="1"]:hover{background:var(--verde);color:#fff}
+@media (max-width:640px){.paso-q button{width:32px;height:32px}}
+/* casilla marcada, tarjeta y pasos listos en verde */
+.item:not(.apagado) .caja-check{background:var(--verde);border-color:var(--verde)}
+.prog-card.activa::after{background-color:var(--verde)}
+.prog-card.activa{box-shadow:0 0 0 2px var(--verde),0 24px 40px -24px rgba(62,122,85,.45)}
+.prog-card:hover:not(.activa){box-shadow:0 0 0 1px #b9cfbf}
+.pasos button.hecho span{background:var(--verde);border-color:var(--verde);color:#fff}
+.agregar{transition:.25s}
+.item.apagado:hover .agregar{border-color:var(--verde);color:var(--verde);box-shadow:0 4px 14px -6px rgba(62,122,85,.45)}
+/* al tocar: el renglón se ilumina verde un instante y el número late */
+.item.pop{animation:filaVerde .9s ease}
+@keyframes filaVerde{25%{background-color:rgba(231,240,233,.95)}}
+.item.pop .it-q,.sub-t.late{display:inline-block;animation:numVerde .8s var(--spring)}
+@keyframes numVerde{30%{color:var(--verde);transform:scale(1.18)}}
+/* valor del renglón (venas y medicina estética, que tienen precio público) */
+.sub-t{grid-column:4;grid-row:2;justify-self:center;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;margin-top:2px}
+.sub-t:empty{display:none}
+.leyenda{grid-column:3!important}
+body.paciente .sub-t{grid-column:3}
+/* puntito verde que respira junto al total y en la técnica elegida */
+aside .total>span::before,.pie-total>span::before,.variantes button.activa b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#6FB088;margin-right:9px;vertical-align:2px;animation:respira 2.6s ease-in-out infinite}
+@keyframes respira{0%,100%{box-shadow:0 0 0 0 rgba(111,176,136,.45)}50%{box-shadow:0 0 0 5px rgba(111,176,136,0)}}
+/* el total brilla verde cuando cambia (panel negro y barra del celular) */
+aside .total b.cambia,.barra b.cambia{color:var(--verde-claro)}
+aside .total b,.barra b{transition:color .35s}
+/* el total también debajo de los servicios, junto a los + / − */
+.pie-total{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding:16px 20px;border-radius:20px;background:var(--marfil)}
+.pie-total>span{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--camel-osc);font-weight:600}
+.pie-total b{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:30px;letter-spacing:-.01em;line-height:1;font-variant-numeric:tabular-nums;border-radius:10px;padding:4px 8px;margin-right:-8px}
+.pie-total b.late{animation:pieLate .8s ease}
+@keyframes pieLate{30%{background:var(--verde-suave);color:var(--verde);box-shadow:0 0 0 6px rgba(231,240,233,.6)}}
+@media (max-width:640px){.pie-total{padding:14px 16px}.pie-total b{font-size:25px}}
+/* "Escleroterapia" ya no se corta en la tarjeta de técnica */
+.variantes b{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;font-size:clamp(15.5px,1.45vw,18.5px)}
+@media (prefers-reduced-motion:reduce){.item.pop,.item.pop .it-q,.sub-t.late,.pie-total b.late,aside .total>span::before,.pie-total>span::before,.variantes button.activa b::before{animation:none!important}}
 </style>
 </head>
 <body>
