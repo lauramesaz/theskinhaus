@@ -443,114 +443,76 @@ body.comercial #enviar,body.paciente #enviar{background:var(--marfil);color:var(
   .barra button{border:0;background:var(--marfil);color:var(--choco);border-radius:999px;padding:12px 18px;font-weight:700;font-size:15.5px}
 }
 
-/* ---------- PDF: 1 hoja carta exacta (816 × 1056 px) ---------- */
-@media (max-width:640px){ /* 20-nov: letra más grande, pero en celular los renglones necesitan aire */
-  .item .titulo{font-size:15.5px;line-height:1.25}
-  .item .desc{font-size:13px}
-  .agregar{padding:4px 10px;font-size:13px}
-  .paso-q button{width:26px;height:26px}
-  .item .paso-q input[type=text]{width:30px}
-}
+/* ---------- PDF · 1 hoja carta exacta (816 × 1056 px) ----------
+   1-dic-2026: el mismo diseño que eligió Laura para Seravena ("Recibo y camino", fondo blanco), con la marca The Skin Haus:
+   Libre Caslon Display en títulos y cifras, Arial en el texto, nude y taupe del manual. html2canvas: sin máscaras ni filtros. */
 #pdf-caja{position:absolute;left:-10000px;top:0}
-#pdf{width:816px;background:#fff;color:#111111;font:12px/1.45 Arial,"Helvetica Neue",Helvetica,sans-serif}
-#pdf .hoja{width:816px;height:1056px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
-#pdf .cab{background:#111111;color:#E4DBCF;padding:24px 48px 20px;display:flex;justify-content:space-between;align-items:flex-end;position:relative;overflow:hidden;flex:none}
-#pdf .cab::after{content:"";position:absolute;width:320px;height:320px;right:-110px;top:-190px;border-radius:50%;background:radial-gradient(circle,rgba(198,168,143,.35),transparent 65%)}
-#pdf .cab img{height:24px;position:relative;z-index:1}
-#pdf .cab .der{text-align:right;position:relative;z-index:1}
-#pdf .cab .eti{font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:#C6A88F;font-weight:600}
-#pdf .cab .tit{font-size:23px;font-weight:600;letter-spacing:-.02em;color:#fff;line-height:1.15;margin:3px 0}
-#pdf .cab .num{font-size:11px;color:#cfc4b6}
-#pdf .cuerpo{flex:1;min-height:0;padding:18px 48px 0;display:flex;flex-direction:column}
-#pdf .sec{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:#7a6b5d;font-weight:700;margin:0 0 7px}
-#pdf .datos{display:grid;grid-template-columns:1.2fr .9fr .8fr 1.3fr;gap:10px 18px;background:#F3EEE5;border-radius:12px;padding:12px 18px}
-#pdf .datos span{display:block;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:#6b625a}
-#pdf .datos b{display:block;font-size:12.5px;font-weight:600;margin-top:1px;line-height:1.25}
-#pdf .datos small{display:block;font-size:10px;color:#6b625a;line-height:1.3}
-#pdf .wow{margin-top:12px;background:#111111;border-radius:14px;padding:11px 18px;display:flex;align-items:center;gap:18px;color:#E4DBCF}
-#pdf .wow .g{font-size:26px;font-weight:700;letter-spacing:-.04em;color:#fff;line-height:1;white-space:nowrap}
-#pdf .wow .g small{display:block;font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#C6A88F;font-weight:600;margin-top:4px}
-#pdf .wow .st{border-left:1px solid rgba(243,238,229,.22);padding-left:14px}
-#pdf .wow .st b{display:block;font-size:16px;font-weight:700;color:#fff;line-height:1.1}
-#pdf .wow .st span{font-size:9.5px;color:#cfc4b6;line-height:1.2;display:block}
-#pdf .cols{margin-top:16px;display:grid;grid-template-columns:1.12fr .88fr;gap:24px;flex:1;min-height:0}
-#pdf .fila{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid #E4DBCF}
-#pdf .lista .fila:first-of-type{border-top:1px solid #111111}
-#pdf .fila .ic{width:24px;height:24px;border-radius:7px;background:#F3EEE5;display:grid;place-items:center;color:#111111}
-#pdf .fila .ic svg{width:13px;height:13px}
-#pdf .fila b{display:block;font-size:12px;font-weight:600;line-height:1.25}
-#pdf .fila small{display:block;font-size:9.5px;color:#6b625a;line-height:1.3}
-#pdf .fila .nota{margin-top:2px;background:#F3EEE5;border-radius:5px;padding:2px 7px;color:#7a6b5d;font-size:9.5px}
-#pdf .fila .q{font-size:12px;font-weight:700;color:#111111;white-space:nowrap}
-#pdf .total{background:#9B8978;color:#fff;border-radius:14px;padding:14px 18px}
-#pdf .total span{display:block;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
-#pdf .total b{display:block;font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-top:2px}
-#pdf .desc{display:flex;justify-content:space-between;font-size:10.5px;color:#6b625a;padding:6px 2px 0}
-#pdf .inicial{margin-top:10px;display:flex;justify-content:space-between;align-items:center;border:1.5px solid #111111;border-radius:12px;padding:9px 14px}
-#pdf .inicial span{font-size:10.5px;color:#111111;line-height:1.3}
-#pdf .inicial b{font-size:17px;font-weight:700;color:#111111;white-space:nowrap}
-#pdf .cal{margin-top:8px;border-radius:10px;overflow:hidden;border:1px solid #E4DBCF}
-#pdf .cal div{display:flex;justify-content:space-between;padding:4px 12px;font-size:10.5px;border-bottom:1px solid #E4DBCF}
-#pdf .cal div:last-child{border-bottom:0}
-#pdf .cal div:nth-child(odd){background:#FAF8F3}
-#pdf .cal b{font-weight:700}
-#pdf .plan-txt{margin-top:8px;font-size:10.5px;color:#111111;background:#F3EEE5;border-radius:10px;padding:8px 12px;line-height:1.4}
-#pdf .caja{margin-top:12px;background:#F3EEE5;border-radius:12px;padding:11px 14px}
-#pdf ul{list-style:none}
-#pdf li{padding-left:12px;position:relative;margin-bottom:2px;font-size:10.5px;line-height:1.4}
-#pdf li::before{content:"";position:absolute;left:0;top:7px;width:5px;height:1.5px;background:#9B8978}
-#pdf .vence{font-size:10px;color:#6b625a;margin-top:6px;text-align:right}
-#pdf .frase{flex:none;margin:12px 0 14px;text-align:center;font-size:13.5px;font-weight:600;letter-spacing:-.01em;color:#111111}
-#pdf .pie{flex:none;display:flex;justify-content:space-between;align-items:center;padding:11px 48px;background:#E4DBCF;font-size:10px;color:#6b625a;letter-spacing:.04em}
-#pdf .pie b{color:#111111}
-/* si no cabe, se compacta solo */
-#pdf .hoja.apretado .fila{padding:4px 0}
-#pdf .hoja.apretado .fila small{display:none}
-#pdf .hoja.apretado .wow{padding:8px 16px}
-#pdf .hoja.apretado .caja{padding:8px 12px;margin-top:8px}
-#pdf .hoja.apretado .frase{margin:8px 0 10px;font-size:12px}
-
-/* ====== 1-dic (Laura: "haz lo mismo que en Seravena"): usabilidad + toques verdes sutiles, mismo diseño ======
-   verde = algo cambió / está listo. Suave, corto, nada chillón. */
-:root{--verde:#3E7A55;--verde-suave:#E7F0E9;--verde-claro:#BFDCC8;--spring:cubic-bezier(.2,1.35,.35,1)}
-/* botones + / − más grandes (fáciles de tocar en consulta y en el celular) */
-.paso-q button{width:30px;height:30px;font-size:17px}
-.paso-q button[data-d="1"]:hover{background:var(--verde);color:#fff}
-@media (max-width:640px){.paso-q button{width:32px;height:32px}}
-/* casilla marcada, tarjeta y pasos listos en verde */
-.item:not(.apagado) .caja-check{background:var(--verde);border-color:var(--verde)}
-.prog-card.activa::after{background-color:var(--verde)}
-.prog-card.activa{box-shadow:0 0 0 2px var(--verde),0 24px 40px -24px rgba(62,122,85,.45)}
-.prog-card:hover:not(.activa){box-shadow:0 0 0 1px #b9cfbf}
-.pasos button.hecho span{background:var(--verde);border-color:var(--verde);color:#fff}
-.agregar{transition:.25s}
-.item.apagado:hover .agregar{border-color:var(--verde);color:var(--verde);box-shadow:0 4px 14px -6px rgba(62,122,85,.45)}
-/* al tocar: el renglón se ilumina verde un instante y el número late */
-.item.pop{animation:filaVerde .9s ease}
-@keyframes filaVerde{25%{background-color:rgba(231,240,233,.95)}}
-.item.pop .it-q,.sub-t.late{display:inline-block;animation:numVerde .8s var(--spring)}
-@keyframes numVerde{30%{color:var(--verde);transform:scale(1.18)}}
-/* valor del renglón (venas y medicina estética, que tienen precio público) */
-.sub-t{grid-column:4;grid-row:2;justify-self:center;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;margin-top:2px}
-.sub-t:empty{display:none}
-.leyenda{grid-column:3!important}
-body.paciente .sub-t{grid-column:3}
-/* puntito verde que respira junto al total y en la técnica elegida */
-aside .total>span::before,.pie-total>span::before,.variantes button.activa b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#6FB088;margin-right:9px;vertical-align:2px;animation:respira 2.6s ease-in-out infinite}
-@keyframes respira{0%,100%{box-shadow:0 0 0 0 rgba(111,176,136,.45)}50%{box-shadow:0 0 0 5px rgba(111,176,136,0)}}
-/* el total brilla verde cuando cambia (panel negro y barra del celular) */
-aside .total b.cambia,.barra b.cambia{color:var(--verde-claro)}
-aside .total b,.barra b{transition:color .35s}
-/* el total también debajo de los servicios, junto a los + / − */
-.pie-total{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding:16px 20px;border-radius:20px;background:var(--marfil)}
-.pie-total>span{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--camel-osc);font-weight:600}
-.pie-total b{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:30px;letter-spacing:-.01em;line-height:1;font-variant-numeric:tabular-nums;border-radius:10px;padding:4px 8px;margin-right:-8px}
-.pie-total b.late{animation:pieLate .8s ease}
-@keyframes pieLate{30%{background:var(--verde-suave);color:var(--verde);box-shadow:0 0 0 6px rgba(231,240,233,.6)}}
-@media (max-width:640px){.pie-total{padding:14px 16px}.pie-total b{font-size:25px}}
-/* "Escleroterapia" ya no se corta en la tarjeta de técnica */
-.variantes b{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;font-size:clamp(15.5px,1.45vw,18.5px)}
-@media (prefers-reduced-motion:reduce){.item.pop,.item.pop .it-q,.sub-t.late,.pie-total b.late,aside .total>span::before,.pie-total>span::before,.variantes button.activa b::before{animation:none!important}}
+#pdf{width:816px;background:#fff;color:#111;font:12px/1.45 Arial,"Helvetica Neue",Helvetica,sans-serif}
+#pdf *{box-sizing:border-box}
+#pdf .hoja{width:816px;height:1056px;position:relative;overflow:hidden;background:#fff}
+#pdf .p-top{position:absolute;left:48px;right:48px;top:30px;display:flex;justify-content:space-between;align-items:center}
+#pdf .p-top .logo-sh{font-size:19px;color:#111}
+#pdf .p-top>span:last-child{font-size:10px;color:#6b625a}
+#pdf .ranura{position:absolute;left:36px;top:84px;width:420px;height:8px;border-radius:6px;background:#111}
+#pdf .recibo{position:absolute;left:48px;top:88px;width:396px;max-height:862px;overflow:hidden;background:#F7F3EC;padding:28px 30px 34px;box-shadow:0 18px 30px -18px rgba(17,17,17,.32),0 1px 3px rgba(17,17,17,.1)}
+#pdf .dientes{position:absolute;left:-3px;right:-3px;bottom:-6px;height:12px;display:flex;justify-content:space-between}
+#pdf .dientes i{display:block;width:12px;height:12px;border-radius:50%;background:#fff;flex:none}
+#pdf .hola{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:40px;line-height:1.02;letter-spacing:-.01em;margin:0}
+#pdf .sub{font-size:12px;color:#6b625a;margin-top:10px;line-height:1.5}
+#pdf .sub b{color:#111;font-weight:700}
+#pdf .eb{display:flex;align-items:center;gap:10px;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:#6b625a;font-weight:700;margin:0}
+#pdf .eb i{display:block;flex:1;height:1px;background:#E4DBCF}
+#pdf .lis{margin-top:18px}
+#pdf .it{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-bottom:1px dashed #D7CABB}
+#pdf .it.ult{border-bottom:0}
+#pdf .bul{display:block;width:6px;height:6px;border-radius:50%;background:#C6A88F;margin-top:6px;flex:none}
+#pdf .it .tx{flex:1;min-width:0}
+#pdf .it b{display:block;font-size:12.5px;font-weight:700;line-height:1.3}
+#pdf .it small{display:block;font-size:10px;color:#6b625a;line-height:1.35}
+#pdf .it .q{font-size:11px;font-weight:700;white-space:nowrap;line-height:1.5}
+#pdf .it .q.inc{font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:#ECE5DA;line-height:1.6}
+#pdf .it .p-nota{font-size:10px;margin-top:3px;color:#2a2724}
+#pdf .lado{position:absolute;left:480px;right:48px;top:96px}
+#pdf .tl{position:relative;padding-left:24px;margin-top:14px}
+#pdf .tl .linea{position:absolute;left:5px;top:6px;bottom:8px;width:1.5px;background:#D7CABB}
+#pdf .tl .paso{position:relative;padding:0 0 15px}
+#pdf .tl .paso.fin{padding-bottom:0}
+#pdf .tl .p-pt{position:absolute;left:-24px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff;border:1.5px solid #9B8978}
+#pdf .tl .fin .p-pt{background:#9B8978}
+#pdf .tl .w{display:block;font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a7867;font-weight:700}
+#pdf .tl b{display:block;font-size:12px;font-weight:700;margin-top:1px}
+#pdf .tl small{display:block;font-size:10px;color:#6b625a;line-height:1.35}
+#pdf .card{margin-top:22px;background:#fff;border:1px solid #E4DBCF;border-radius:22px;padding:20px 20px 16px;box-shadow:0 18px 30px -22px rgba(17,17,17,.35)}
+#pdf .card .lab{font-size:12px}
+#pdf .card .t{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:40px;letter-spacing:-.01em;line-height:1;margin-top:4px}
+#pdf .card .antes{font-size:10px;color:#6b625a;margin-top:6px}
+#pdf .p-ini{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding:9px 14px;border-radius:999px;background:#ECE5DA}
+#pdf .p-ini span{font-size:11px}
+#pdf .p-ini b{font-size:15px;font-weight:700}
+#pdf .saldo{display:flex;justify-content:space-between;font-size:11px;color:#6b625a;margin-top:8px;padding:0 14px}
+#pdf .saldo b{color:#111;font-weight:700}
+#pdf .cuo{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6b625a;font-weight:700;margin-top:14px}
+#pdf .p-cal{display:flex;gap:5px;margin-top:8px}
+#pdf .p-cal .m{flex:1;border-radius:12px;border:1px solid #D7CABB;overflow:hidden;text-align:center;background:#fff}
+#pdf .p-cal .mh{background:#111;color:#fff;font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:4px 0;font-weight:700}
+#pdf .p-cal .m.hoy .mh{background:#9B8978}
+#pdf .p-cal .d{font-family:"Libre Caslon Display",Georgia,serif;font-size:19px;line-height:1.15;padding-top:4px}
+#pdf .p-cal .l{font-size:8px;color:#6b625a}
+#pdf .p-cal .v{font-size:9px;font-weight:700;padding:1px 2px 7px}
+#pdf .p-cal .m.cero .v{font-weight:400;color:#6b625a}
+#pdf .plan-txt{margin-top:8px;font-size:10px;color:#2a2724;line-height:1.45}
+#pdf .p-nota-c{font-size:9.5px;color:#6b625a;margin-top:6px}
+#pdf .pie{position:absolute;left:48px;right:48px;bottom:26px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+#pdf .pie .fr{font-family:"Libre Caslon Display",Georgia,serif;font-size:15px;max-width:330px;line-height:1.3}
+#pdf .pie .pago{text-align:right;max-width:400px;font-size:9.5px;color:#6b625a;line-height:1.55}
+#pdf .pie .pago b{color:#111;font-weight:700}
+/* si no cabe, se compacta solo (tres niveles) */
+#pdf .hoja.apretado .it{padding:6px 0}
+#pdf .hoja.apretado .hola{font-size:34px}
+#pdf .hoja.apretado .lis{margin-top:12px}
+#pdf .hoja.apretado2 .it.es-inc small{display:none}
+#pdf .hoja.apretado2 .tl .paso{padding-bottom:10px}
+#pdf .hoja.apretado3 .it small{display:none}
 </style>
 </head>
 <body>
@@ -1324,54 +1286,70 @@ const dos = n => String(n).padStart(2, "0");
 /* en el PDF el ícono va con tamaño y color fijos: html2canvas no pinta "currentColor" ni el tamaño por CSS */
 const icoPDF = k => ico(k).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" ').replace(/currentColor/g, "#4B412D");
 function armarPDF(s, numero, hoy, vence){
-  const filas = s.items.filter(x => !x.interno && x.n);
+  /* 1-dic-2026: diseño "Recibo y camino" con fondo blanco (el que eligió Laura para Seravena), con la marca The Skin Haus */
+  const listaY = a => a.length > 1 ? a.slice(0, -1).join(", ") + " y " + a[a.length - 1] : (a[0] || "");
+  const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
+  const MESES_C = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+  /* "Medias de compresión" existe en lipedema y en venas: se elige la del grupo del programa */
+  const grupoDe = id => (GRUPOS.find(g => g.ids.includes(id)) || {}).id;
+  const catDe = x => { const cs = CATALOGO.filter(k => k.n === x.n), solo = [].concat(P().solo || []);
+    return cs.find(k => solo.length ? solo.includes(grupoDe(k.id)) : !["vn", "hf", "me", "mi"].includes(grupoDe(k.id))) || cs[0] || {}; };
+  const incluido = (c, f) => c.incluido || !/^\d/.test(f.q) && /incluid/i.test(f.q);
+  const filas = s.items.filter(x => !x.interno && x.n).sort((a, b) => incluido(catDe(a), a) - incluido(catDe(b), b));
   const pagos = P().pagos || PAGOS_BASE;
-  const catDe = x => CATALOGO.find(k => k.n === x.n) || {};
   const cant = q => /^\d/.test(q) ? "× " + q : q;
-  const stats = [
-    [cantDe(s, ["general"]), "semanas de seguimiento"], [cantDe(s, ESPECIALISTAS), "citas con especialistas"],
-    [cantDe(s, ["aparatologia"]), "sesiones de aparatología"], [cantDe(s, ["drenaje"]), "drenajes linfáticos"],
-  ].filter(x => x[0]);
+  const prog = !!P().duracion, palabra = prog ? "programa" : "tratamiento";
   const ini = anticipoDe(s.precio), plan = CUOTAS ? repartir(s.precio, ini, CUOTAS) : null;
-  const calendario = !plan ? "" : CUOTAS <= 6
-    ? `<div class="cal">${ini ? `<div><span>Hoy · valor inicial</span><b>${fmt(ini)}</b></div>` : ""}${plan.cuotas.map((v, i) => `<div><span>Cuota ${i + 1}${Math.round(v) < Math.round(plan.base) ? " (con abono)" : ""}</span><b>${Math.round(v) ? fmt(v) : "Cubierta"}</b></div>`).join("")}</div>`
-    : `<div class="plan-txt">${esc(textoPlan(s.precio))}</div>`;
+  const nom1 = (s.nombre.split(/\s+/)[0] || ""), nombre = nom1 ? nom1.charAt(0).toUpperCase() + nom1.slice(1) : "";
+  const DOC = { "Cédula de ciudadanía": "C.C.", "Cédula de extranjería": "C.E.", "Tarjeta de identidad": "T.I." };
+  const quien = [s.duracion ? `${s.duracion} con ${s.esp}` : `Con ${s.esp}`, s.numId ? `${DOC[s.tipoId] || s.tipoId} ${s.numId}` : "", s.contacto ? `Cel. ${s.contacto}` : ""].filter(Boolean).map(esc).join(" · ");
+  const DPDF = { escleroterapia: "Por sesión", endolaser: "Procedimiento con láser" }; // en pantalla son ayudas ("Dale + …"), no van en el PDF
+  const lis = filas.map((f, i) => { const c = catDe(f), inc = incluido(c, f), ult = i === filas.length - 1 ? " ult" : "", d = DPDF[c.id] || String(c.d || "").replace(/^\$[\d.]+\s·\s/, "");
+    return `<div class="it${ult}${inc ? " es-inc" : ""}"><span class="bul"></span><div class="tx"><b>${esc(c.t || f.n)}</b>${d ? `<small>${esc(d)}</small>` : ""}${f.nota ? `<div class="p-nota">Nota: ${esc(f.nota)}</div>` : ""}</div><span class="q${inc ? " inc" : ""}">${esc(inc ? (/^\d/.test(f.q) ? "Incluido" : f.q) : cant(f.q))}</span></div>`; }).join("");
+  const q = id => cantDe(s, [id]), nomEsp = { psicologia: "psicología", nutriologa: "nutrióloga", nutricionista: "nutricionista", deportologia: "deportología", interna: "medicina interna" };
+  const espHay = ESPECIALISTAS.filter(id => q(id) > 0), espDos = ESPECIALISTAS.some(id => q(id) >= 2);
+  const tirz = CATALOGO.find(k => k.id === "tirzepatida") || {};
+  const pasos = prog ? [
+    espHay.length && ["Semana 1", "Arrancamos", "Valoración con " + listaY(["interna", "nutriologa", "psicologia", "deportologia", "nutricionista"].filter(id => espHay.includes(id)).map(id => nomEsp[id]))],
+    q("general") && [`Semanas 1 a ${q("general")}`, "Te vemos cada semana", plural(q("general"), "control", "controles") + " de medicina general"],
+    q("tirzepatida") && ["Cada semana", "Tu medicamento", (tirz.d || "Tirzepatida") + " · " + plural(q("tirzepatida"), "dosis", "dosis")],
+    (q("aparatologia") || q("drenaje")) && ["Durante el programa", "Sesiones para tu cuerpo", listaY([q("aparatologia") && plural(q("aparatologia"), "sesión", "sesiones") + " de aparatología", q("drenaje") && plural(q("drenaje"), "drenaje linfático", "drenajes linfáticos")].filter(Boolean))],
+    espDos && ["Mitad del programa", "Segunda cita con especialistas", "Revisamos cómo vas y ajustamos el plan"],
+    [`Semana ${Math.max(q("general"), 12)}`, "Cierre", `Terminamos tus ${s.duracion || "3 meses"} y medimos resultados`],
+  ].filter(Boolean) : [
+    ["Hoy", "Tu plan a la medida", `Lo armamos contigo en consulta con ${s.esp}`],
+    ["Al pagar el valor inicial", "Agendamos tu tratamiento", "Te confirmamos la fecha y la hora"],
+    ["El día del tratamiento", "Tu tratamiento", listaY(filas.filter(f => !incluido(catDe(f), f)).map(f => catDe(f).t || f.n)) || "Con todo el cuidado de tu especialista"],
+    ["Después", "Te acompañamos", "Seguimos pendientes de tu evolución"],
+  ];
+  const camino = `<div class="tl"><span class="linea"></span>${pasos.map((p, i) => `<div class="paso${i === pasos.length - 1 ? " fin" : ""}"><span class="p-pt"></span><span class="w">${esc(p[0])}</span><b>${esc(p[1])}</b><small>${esc(p[2])}</small></div>`).join("")}</div>`;
+  let cal = "";
+  if (plan && CUOTAS <= 5){
+    const celdas = [ini ? ["Hoy", hoy.getDate(), "Valor inicial", fmt(ini), "hoy"] : null].concat(plan.cuotas.map((v, i) => { const m = new Date(hoy.getFullYear(), hoy.getMonth() + i + 1, Math.min(hoy.getDate(), 28));
+      return [MESES_C[m.getMonth()], m.getDate(), "Cuota " + (i + 1), Math.round(v) ? fmt(v) : "Cubierta", Math.round(v) ? "" : "cero"]; })).filter(Boolean);
+    cal = `<p class="cuo">${CUOTAS} ${CUOTAS === 1 ? "cuota" : "cuotas mensuales"} de ${fmt(plan.base)}</p><div class="p-cal">${celdas.map(([m, d, l, v, c]) => `<div class="m ${c}"><div class="mh">${m}</div><div class="d">${d}</div><div class="l">${l}</div><div class="v">${v}</div></div>`).join("")}</div>${ini ? `<p class="p-nota-c">Lo que pagas hoy se descuenta de la primera cuota.</p>` : ""}`;
+  } else if (plan) cal = `<p class="plan-txt">${esc(textoPlan(s.precio))}</p>`;
+  const card = `<div class="card"><div class="lab">Total</div><div class="t">${fmt(s.precio)}</div>
+    ${s.descuento && !s.manual ? `<div class="antes">Antes ${fmt(s.lista)} · descuento ${String(s.pct).replace(".", ",")} % (−${fmt(s.descuento)})</div>` : ""}
+    <div class="p-ini"><span>Valor inicial${INICIAL != null ? "" : " (50 %)"}</span><b>${fmt(ini)}</b></div>
+    ${plan ? cal : s.precio - ini > 0 ? `<div class="saldo"><span>Saldo</span><b>${fmt(s.precio - ini)}</b></div>` : ""}</div>`;
   $("#pdf").innerHTML = `
   <section class="hoja">
-    <div class="cab"><span class="logo-sh blanco" aria-label="The Skin Haus"><span class="the">THE</span><span class="sh">SKIN</span><span class="sh">HAUS</span></span>
-      <div class="der"><div class="eti">Cotización</div><div class="tit">${esc(s.programa)}</div><div class="num">N.º ${numero} · ${fecha(hoy)}</div></div></div>
-    <div class="cuerpo">
-      <div class="datos">
-        <div><span>Paciente</span><b>${esc(s.nombre)}</b></div>
-        <div><span>${esc(s.tipoId)}</span><b>${esc(s.numId) || "—"}</b></div>
-        <div><span>Celular</span><b>${esc(s.contacto) || "—"}</b></div>
-        <div><span>Especialista</span><b>${esc(s.esp)}</b><small>${esc(s.espec)}</small></div>
-      </div>
-      ${s.duracion ? `<div class="wow"><div class="g">${esc(s.duracion)}<small>de acompañamiento</small></div>${stats.map(([v, t]) => `<div class="st"><b>${v}</b><span>${t}</span></div>`).join("")}</div>` : ""}
-      <div class="cols">
-        <div class="lista">
-          <p class="sec">Lo que incluye tu plan</p>
-          ${filas.map(f => { const c = catDe(f); return `<div class="fila"><span class="ic">${icoPDF(c.id)}</span><div><b>${esc(c.t || f.n)}</b>${c.d ? `<small>${esc(c.d)}</small>` : ""}${f.nota ? `<div class="nota">Nota: ${esc(f.nota)}</div>` : ""}</div><span class="q">${esc(cant(f.q))}</span></div>`; }).join("")}
-        </div>
-        <div>
-          <p class="sec">Tu inversión</p>
-          <div class="total"><span>Valor del tratamiento</span><b>${fmt(s.precio)}</b></div>
-          ${s.descuento && !s.manual ? `<div class="desc"><span>Antes ${fmt(s.lista)}</span><span>Descuento ${String(s.pct).replace(".", ",")}%: −${fmt(s.descuento)}</span></div>` : ""}
-          <div class="inicial"><span>Valor inicial para empezar${plan ? "<br>se descuenta de la primera cuota" : ""}</span><b>${fmt(ini)}</b></div>
-          ${plan ? `<p class="sec" style="margin-top:12px">${CUOTAS} ${CUOTAS === 1 ? "cuota" : "cuotas mensuales"} de ${fmt(plan.base)}</p>${calendario}` : ""}
-          <div class="caja"><p class="sec">Medios de pago</p><ul>${pagos.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>
-          <div class="caja"><p class="sec">Condiciones</p><ul><li>El tratamiento inicia con el pago del valor inicial.</li><li>Los valores pueden ajustarse según la evolución y la recomendación médica.</li></ul></div>
-          <p class="vence">Válida hasta el ${fecha(vence)}</p>
-        </div>
-      </div>
-      <p class="frase">${esc(FRASE)}</p>
-    </div>
-    <div class="pie"><span><b>The Skin Haus</b> · Medicina estética y vascular · Torre Médica Oval, consultorio 904 · Pereira</span><span>theskinhaus.com.co</span></div>
+    <div class="p-top"><span class="logo-sh" aria-label="The Skin Haus"><span class="the">THE</span><span class="sh">SKIN</span><span class="sh">HAUS</span></span><span>Cotización ${numero} · ${fecha(hoy)}</span></div>
+    <span class="ranura"></span>
+    <div class="recibo"><h1 class="hola">${nombre ? esc(nombre) + ", este es tu plan" : "Este es tu plan"}</h1>
+      <p class="sub"><b>${esc(s.programa)}</b><br>${quien}</p>
+      <div class="lis"><p class="eb">Lo que incluye<i></i></p>${lis}</div>
+      <div class="dientes">${"<i></i>".repeat(24)}</div></div>
+    <div class="lado"><p class="eb">${prog ? "Tu camino · " + esc(s.duracion || "3 meses") : "Cómo seguimos"}<i></i></p>${camino}${card}</div>
+    <div class="pie"><p class="fr">${esc(FRASE)}</p><p class="pago">${pagos.map(p => esc(p).replace(/^(Cuenta de ahorros |Cuenta corriente )?([^:]+):/, (m, a, b) => `<b>${b}</b>:`)).join(" · ")}<br>El ${palabra} inicia con el pago del valor inicial. Los valores pueden ajustarse según la evolución y la recomendación médica.<br>Válida hasta el ${fecha(vence)} · Torre Médica Oval, consultorio 904 · Pereira · theskinhaus.com.co</p></div>
   </section>`;
-  // si el contenido no cabe en la hoja, se compacta
-  const h = $("#pdf .hoja"), c = h.querySelector(".cuerpo");
-  const cols = h.querySelector(".cols"), sobra = () => c.scrollHeight > c.clientHeight + 1 || [...cols.children].some(x => x.scrollHeight > cols.clientHeight + 1);
+  // si no cabe, se compacta por niveles: menos aire → sin descripción en lo incluido → sin descripciones
+  const h = $("#pdf .hoja"), r = h.querySelector(".recibo"), l = h.querySelector(".lado"), pie = h.querySelector(".pie");
+  const sobra = () => r.scrollHeight > r.clientHeight + 8 || r.offsetTop + r.offsetHeight > pie.offsetTop - 8 || l.offsetTop + l.offsetHeight > pie.offsetTop - 8;
   if (sobra()) h.classList.add("apretado");
+  if (sobra()) h.classList.add("apretado2");
+  if (sobra()) h.classList.add("apretado3");
 }
 
 function aviso(t, mal){
