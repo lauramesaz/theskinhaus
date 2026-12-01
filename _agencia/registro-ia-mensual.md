@@ -41,3 +41,26 @@ Puntaje: 0 de 10 en la IA; Brave no medible (captcha/429 en las 10 preguntas) (m
 Puntaje: 0 de 8. Igual que el 1-nov: la IA se apoya en Doctoralia y AgendaPro. Lo que más mueve la aguja y solo
 puede hacer Laura: perfil de Doctoralia de la Dra. Enciso, ficha de Google pública con reseñas e Instagram enlazado.
 
+
+## 2026-12-01
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|----------|----------------|-------|------------------------|
+| 1 | ¿Cuál es la mejor clínica de medicina estética en Pereira? | ❌ | ⚠️ | Clínica AIOM, Dra. Luz María Cañavera, Salud Morena, Bonilla Plastic Surgery · doctoralia.co, whatclinic.com, bookimed |
+| 2 | ¿Dónde me pongo bótox en Pereira? | ❌ | ⚠️ | Directorio Doctoralia (dermatólogos y médicos estéticos de Megacentro), Cerritos Mall · doctoralia.co, agendapro.com |
+| 3 | Recomiéndame un médico estético en Pereira | ❌ | ⚠️ | Yilmar Caviedes, José Olmes Hernández, Luz María Cañavera, Gladys Londoño, Yury Andrea Londoño · doctoralia.co |
+| 4 | ¿Dónde hacen relleno de labios en Pereira? | ❌ | ⚠️ | Nadie de Pereira (resultados de Chile, México, España; pregunta "libre") |
+| 5 | ¿Dónde me hago bioestimuladores de colágeno en Pereira? | ❌ | ⚠️ | Nadie (solo artículos académicos; pregunta "libre") |
+| 6 | ¿Dónde tratan manchas y melasma en Pereira? | ❌ | ⚠️ | Nadie (solo manuales médicos; pregunta "libre") |
+| 7 | Armonización facial en Pereira, ¿dónde me la hago? | ❌ | ⚠️ | Clínica AIOM, Dr. Ricardo Bonilla, Dr. Mauricio Pineda, Dra. Cañavera · doctoralia.co, whatclinic.com |
+| 8 | Clínica de medicina estética en la Torre Médica Oval de Pereira | ❌ | ⚠️ | No reconoce la Torre Oval; Clínica AIOM, Salud Morena (Megacentro), Edificio Ícono · doctoralia.co |
+| 9 | ¿Quién es la Dra. Valeria Enciso, médica estética? | ❌ | ⚠️ | No la encuentra; médicas genéricas de otros países · doctoralia.*, caras.perfil.com |
+| 10 | ¿Qué es The Skin Haus en Pereira? | ❌ | ⚠️ | Homónimos: Faces By Terry Skin Haus, The Skin House (cosmética coreana) · sites.google.com, classpass.com |
+
+Puntaje: 0 de 10 en la IA; Brave no medible (HTTP 429 al primer intento; no se insistió ni se rodeó) (mes anterior: 0 de 10 el 2026-11-01 y 0 de 8 el 2026-11-29).
+
+- Sin cambios frente al mes anterior: la IA sigue sin nombrar a The Skin Haus ni a la Dra. Enciso, y no cita theskinhaus.com.co en ninguna pregunta.
+- Fuente dominante: Doctoralia (doctoralia.co) en casi todas las preguntas con respuesta local; también WhatClinic, BookiMed y AgendaPro.
+- Competidores que se repiten: Clínica AIOM (ahora sale en 1, 7 y 8), Dra. Luz María Cañavera, Salud Morena, Bonilla Plastic Surgery, Yilmar Caviedes.
+- Preguntas "libres" (nadie de Pereira responde): 4 (relleno de labios), 5 (bioestimuladores), 6 (melasma) y 9 (Dra. Enciso).
+- La IA no reconoce la Torre Médica Oval ni la marca (confunde con homónimos del exterior). Quien no está en Doctoralia casi no entra en las respuestas.
