@@ -13,7 +13,7 @@ Revisión del 30-nov-2026 con Search Console del 1 al 28-nov (la siguiente la re
 ## Para mejorar (en orden)
 
 1. [mejorada 2026-12-01 · descripción con "cuántas jeringas" (153 car.), FAQ nueva de jeringas, enlace a acido-hialuronico en la entrada y 2 enlaces a hermanos; title sin tocar] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 136 apariciones, 1 clic, puesto 9,8 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov; el 17-nov solo un enlace)
-2. [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 140 apariciones, 1 clic, puesto 8,9 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov)
+2. [mejorada 2026-12-02 · title nuevo 'Morados del relleno de ácido hialurónico: qué es normal' (55 car.), descripción de 147 car., lista 'para mirarte cada día' y FAQ nueva] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 140 apariciones, 1 clic, puesto 8,9 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov)
 3. [pendiente] /blog/cuando-volver-a-ponerse-botox · blog · 50 apariciones, 0 clics, puesto 15,0 · libre desde 2026-11-28 (descripción ajustada el 7-nov; es mejora de title y descripción, no artículo nuevo, así que la pausa de bótox no la frena)
 4. [pendiente] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne · blog · 43 apariciones, 0 clics, puesto 10,4 · libre desde 2026-12-15 (mejorada el 24-nov)
 5. [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 274 apariciones, 0 clics, puesto 12,2 · libre desde 2026-12-19 (mejorada el 28-nov)
