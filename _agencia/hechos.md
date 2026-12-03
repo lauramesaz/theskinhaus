@@ -333,3 +333,11 @@ Si no se puede confirmar, no se usa.
   irrita el vaso y lo bloquea; la piel puede oscurecerse y suele desaparecer; el láser "también es eficaz, pero si la
   zona es grande, serán necesarios varios tratamientos"; las arañitas pueden persistir o reaparecer ·
   https://www.msdmanuals.com/es/hogar/trastornos-del-coraz%C3%B3n-y-los-vasos-sangu%C3%ADneos/trastornos-venosos/ara%C3%B1as-vasculares · 2026-11-30.
+
+### E6. Manchas y melasma · AAD (abierta con WebFetch el 2026-12-03, para el artículo de cuánto cuesta tratar las manchas)
+- Fuente: AAD, "Melasma: diagnosis and treatment", https://www.aad.org/public/diseases/a-z/melasma-treatment (consultada 2026-12-03).
+- Diagnóstico: se suele hacer mirando de cerca la cara y el cuello; puede usarse una lámpara de Wood o un dermatoscopio para ver qué tan profundo está el pigmento; a veces una biopsia para descartar otras condiciones que se le parecen.
+- Protección solar: sombrero de ala ancha, sombra y un protector de amplio espectro con FPS 30 o más durante el día; la AAD nombra óxido de zinc, dióxido de titanio y óxido de hierro como ingredientes preferidos. "Sun protection can help fade melasma and prevent it from returning."
+- Tiempos: "When you follow your treatment plan, it usually takes between 3 to 12 months to see results." Puede durar años o toda la vida.
+- Costo: "most insurers will not cover the cost" (no se considera médicamente necesario); la AAD recomienda preguntar el costo antes de empezar.
+- Búsqueda real: "¿Cuánto cuesta un tratamiento de manchas en la cara en Pereira?" (plan del 13-nov) y "¿Dónde tratan manchas y melasma en Pereira?" (registro-ia-mensual.md 2026-11-01). En la búsqueda del 2026-12-03 solo aparecen precios de consulta de directorios; NO usar cifras. Elemento de dato propio (regla de RUTINA): lista de chequeo en pasos + resumen de la guía AAD con enlace.
