@@ -14,7 +14,7 @@ Revisión del 30-nov-2026 con Search Console del 1 al 28-nov (la siguiente la re
 
 1. [mejorada 2026-12-01 · descripción con "cuántas jeringas" (153 car.), FAQ nueva de jeringas, enlace a acido-hialuronico en la entrada y 2 enlaces a hermanos; title sin tocar] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 136 apariciones, 1 clic, puesto 9,8 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov; el 17-nov solo un enlace)
 2. [mejorada 2026-12-02 · title nuevo 'Morados del relleno de ácido hialurónico: qué es normal' (55 car.), descripción de 147 car., lista 'para mirarte cada día' y FAQ nueva] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 140 apariciones, 1 clic, puesto 8,9 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov)
-3. [pendiente] /blog/cuando-volver-a-ponerse-botox · blog · 50 apariciones, 0 clics, puesto 15,0 · libre desde 2026-11-28 (descripción ajustada el 7-nov; es mejora de title y descripción, no artículo nuevo, así que la pausa de bótox no la frena)
+3. [mejorada 2026-12-04 · title 'Cuándo volver a ponerse bótox: señales y fechas en Pereira' (58 car.), descripción 146 car., frase nueva con enlaces a skinboosters y microagujas] /blog/cuando-volver-a-ponerse-botox · blog · 50 apariciones, 0 clics, puesto 15,0 · libre desde 2026-11-28 (descripción ajustada el 7-nov; es mejora de title y descripción, no artículo nuevo, así que la pausa de bótox no la frena)
 4. [pendiente] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne · blog · 43 apariciones, 0 clics, puesto 10,4 · libre desde 2026-12-15 (mejorada el 24-nov)
 5. [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 274 apariciones, 0 clics, puesto 12,2 · libre desde 2026-12-19 (mejorada el 28-nov)
 
@@ -26,7 +26,7 @@ Salen sin clics pero ya cambiaron hace poco o no entran en la lista: /relleno-de
 
 Cómo fusionar: `RUTINA.md` → "Cómo fusionar". Se hacen en un día de mejora (martes, miércoles o viernes).
 
-- [fusionar] /blog/cuando-volver-a-ponerse-botox y /blog/cuanto-dura-el-botox · se pisan: los dos responden "cuánto dura el
+- [saltada 2026-12-04 · sin canibalización en Search Console; volver a mirar en la foto siguiente] [fusionar] /blog/cuando-volver-a-ponerse-botox y /blog/cuanto-dura-el-botox · se pisan: los dos responden "cuánto dura el
   bótox y cuándo repetir" (el Policía lo anotó el 14-nov: la sección "Qué pasa cuando se acaba el efecto" calca a
   cuando-volver). Search Console del 30-nov no muestra todavía una búsqueda compartida. **Libre desde 2026-12-04**
   (cuanto-dura-el-botox está congelado hasta esa fecha). Ese día: si search-console.md muestra a los dos en la misma
