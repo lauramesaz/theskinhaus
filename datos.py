@@ -584,6 +584,17 @@ VALORACION_PRECIO = "Tu valoración con la Dra. Valeria Enciso cuesta $150.000 y
 COSTO_VALORACION = ("¿La valoración tiene costo?", "Sí. La valoración de medicina estética con la Dra. Valeria Enciso cuesta $150.000 y ese valor se abona a tu tratamiento. En la cita revisamos tu caso y definimos un plan, sin compromiso de hacerte ningún tratamiento. Si tu consulta es de medicina vascular, te confirmamos el valor al agendar.")
 CON_PRECIO = ["bioestimuladores", "skinboosters", "peelings-medicos", "microagujas", "manchas-y-melasma",
               "relleno-de-labios", "tratamiento-de-ojeras", "hiperhidrosis", "cicatrices-de-acne"]
+# 7-dic-2026 · Laura: "en Skin Haus son los mismos precios de noon" → los de noon (capacitacion.py PRECIOS, piezas de Laura del 1-oct-2026).
+# Van en /precios y en la primera pantalla de cada página que NO está congelada (las de EN_CORTO esperan al 20-dic).
+PRECIOS_TRAT = {
+    "toxina-botulinica": [("Toxina botulínica", "$999.000")],
+    "relleno-de-labios": [("Ácido hialurónico en labios", "$990.000")],
+    "bioestimuladores": [("Sculptra", "$1.830.000"), ("Radiesse", "$1.830.000")],
+    "skinboosters": [("Mesoterapia facial NCTF", "$810.000")],
+    "tratamiento-de-ojeras": [("Mesoterapia de ojeras NCTF", "$540.000")],
+    "microagujas": [("Nanopore", "$490.000"), ("Nanopore con ADN de salmón", "$702.000")],
+    "peelings-medicos": [("Peeling Salipeel para poros abiertos", "$430.000")],
+}
 VALORACION_FAQ = [COSTO_VALORACION] + PREGUNTAS_GENERALES[1:] + [
     ("¿La valoración es presencial?", "Sí. Por WhatsApp te ayudamos a agendar y resolvemos dudas generales, pero el diagnóstico y el plan se hacen en persona, en la Torre Médica Oval de Pereira."),
     ("¿Cuánto dura la valoración?", "Lo suficiente para escucharte y examinarte sin afán. Si decides hacerte el tratamiento el mismo día, la cita se alarga lo que dure ese tratamiento."),

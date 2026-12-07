@@ -785,6 +785,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
     acciones = '<div class="acciones rev">%s%s</div>' % (boton_wa(msg_cita, "hero"), por_formulario("hero"))
     con_precio = t["slug"] in CON_PRECIO and t["slug"] not in EN_CORTO   # 7-dic-2026: las páginas congeladas no cambian
     if con_precio:
+        if t["slug"] in PRECIOS_TRAT:      # 7-dic-2026: precio del tratamiento (los mismos de noon) + enlace a /precios
+            acciones += '\n  <p class="aviso rev">%s. <a class="subrayado" href="precios">Ver todos los precios</a></p>' % " · ".join(
+                "%s: %s" % (n, p) for n, p in PRECIOS_TRAT[t["slug"]])
         acciones += aviso_precio()
     preguntas = list(t["faq"]) + list(seo.get("faq", []) if seo is not t else []) + FAQ_NUEVAS.get(t["slug"], [])
     alt = "%s en Pereira: %s" % (t["nombre"], t["linea"][0].lower() + t["linea"][1:].rstrip("."))
@@ -927,7 +930,7 @@ def valoracion():
   <div class="centro"><p class="ceja rev">Preguntas frecuentes</p><h2 class="rev" style="margin-top:22px">Antes de <em>agendar.</em></h2></div>
   %s
   <p class="centro rev" style="margin-top:28px"><a class="enlace" href="preguntas-frecuentes">Más preguntas frecuentes %s</a></p>
-</div></section>''' % (aviso_precio("margin-top:16px"), wa(msg), TELEFONO_VISIBLE, CIRC, DIRECCION, MAPS_URL, WHATSAPP, opciones, FL, json.dumps(origenes, ensure_ascii=False).replace("</", "<\\/"), donde_estamos(msg),
+</div></section>''' % (aviso_precio("margin-top:16px").replace("</p>", ' <a class="subrayado" href="precios">Ver precios de los tratamientos</a></p>'), wa(msg), TELEFONO_VISIBLE, CIRC, DIRECCION, MAPS_URL, WHATSAPP, opciones, FL, json.dumps(origenes, ensure_ascii=False).replace("</", "<\\/"), donde_estamos(msg),
          "".join('<div class="paso rev"><p class="num">%d</p><p class="ceja">%s</p><p>%s</p></div>' % (i, a, b) for i, (a, b) in enumerate(VALORACION_PASOS, 1)),
          "".join('<span class="chip">%s</span>' % x for x in VALORACION_TRAER), secciones(VALORACION_TEXTO, "Antes de tu cita"), faq(VALORACION_FAQ), CIRC)
     pagina("valoracion", "Agenda tu valoración · The Skin Haus Pereira", "Agenda tu valoración médica en The Skin Haus, en la Torre Médica Oval de Pereira. Te respondemos por WhatsApp para encontrar tu espacio, sin compromiso.",
@@ -1262,7 +1265,7 @@ def archivo_de(url):
 
 
 def extras():
-    fijas = ["", "medicina-estetica", "medicina-vascular", "nosotros", "valoracion", MEDICA_ESTETICA["slug"], "preguntas-frecuentes", calculadora.SLUG] + [t["slug"] for t in ESTETICA + BUSQUEDAS + VASCULAR]
+    fijas = ["", "medicina-estetica", "medicina-vascular", "nosotros", "valoracion", "precios", MEDICA_ESTETICA["slug"], "preguntas-frecuentes", calculadora.SLUG] + [t["slug"] for t in ESTETICA + BUSQUEDAS + VASCULAR]
     filas = [(u, ACTUALIZADO) for u in fijas] + blog.para_sitemap()
     try:   # la fecha que ya tenía cada URL: respaldo si no hay git o el clon no tiene historial
         previas = dict(re.findall(r"<loc>%s/(.*?)</loc><lastmod>([\d-]+)</lastmod>" % re.escape(DOMINIO),
@@ -1374,6 +1377,48 @@ def llms_full(plano):
 
 blog.configurar(globals())
 
+
+# ---------------------------------------------------------------- precios (7-dic-2026)
+# Laura: "en Skin Haus son los mismos precios de noon". Solo los valores dictados (PRECIOS_TRAT) y la valoración de Pereira.
+PRECIOS_FAQ = [
+    ("¿Cuánto cuesta la valoración?", VALORACION_PRECIO + " En la cita revisamos tu caso y te explicamos el plan antes de empezar."),
+    ("¿Por qué el valor final puede cambiar?", "Los valores de esta página son por tratamiento. Si tu caso necesita otra zona o más producto, la Dra. Valeria Enciso te lo explica y te dice el valor en la valoración, antes de hacer nada."),
+    ("¿Y los tratamientos que no tienen precio aquí?", "Ácido hialurónico en otras zonas, armonización facial, manchas y melasma, limpieza facial, hiperhidrosis y cicatrices de acné dependen de lo que encontremos en tu piel. Te damos el valor en la valoración."),
+    ("¿Cuánto cuesta la consulta de medicina vascular?", "Te confirmamos el valor al agendar por WhatsApp."),
+]
+GRUPOS_PRECIO = [("Inyectables", ["toxina-botulinica", "relleno-de-labios", "bioestimuladores"]),
+                 ("Calidad de piel", ["skinboosters", "tratamiento-de-ojeras", "microagujas", "peelings-medicos"])]
+
+
+def precios():
+    def lista(slugs):
+        filas = ""
+        for sl in slugs:
+            for n, p in PRECIOS_TRAT[sl]:
+                filas += '<li><a href="%s"><span>%s</span><b class="valor">%s</b></a></li>' % (sl, n, p)
+        return '<ul class="lista-trat">%s</ul>' % filas
+    columnas = "".join('<div class="rev"><p class="ceja">%s</p>%s</div>' % (g, lista(sl)) for g, sl in GRUPOS_PRECIO)
+    msg = msg_pag("Precios")
+    acciones = '<div class="acciones rev">%s%s</div>%s' % (boton_wa(msg, "hero"), por_formulario("hero"), aviso_precio())
+    cuerpo = hero("Precios · Pereira", "Lo que cuesta, <em>claro desde el inicio.</em>",
+                  "Valores de nuestros tratamientos de medicina estética en The Skin Haus, Torre Médica Oval de Pereira.",
+                  "manos", "piel", acciones, corto=True, alt="Tratamientos de medicina estética en The Skin Haus, Pereira") + '''
+<section class="bloque" style="padding-top:clamp(40px,5vw,70px)"><div class="caja">
+  <div class="centro"><p class="ceja rev">Tratamientos</p><h2 class="rev" style="margin-top:22px">Valores por <em>tratamiento.</em></h2></div>
+  <div class="listas lista-precios">%s</div>
+  <p class="aviso rev centro" style="margin-top:44px">Cada plan empieza con tu valoración. Si tu caso necesita otra zona o más producto, te lo decimos antes de empezar.</p>
+</div></section>
+<section class="bloque" style="padding-top:0"><div class="caja" style="max-width:860px">
+  <div class="centro"><p class="ceja rev">Preguntas</p><h2 class="rev" style="margin-top:22px">Sobre los <em>precios.</em></h2></div>
+  %s
+</div></section>
+%s''' % (columnas, faq(PRECIOS_FAQ), cierre(msg=msg))
+    pagina("precios", "Precios de medicina estética en Pereira · The Skin Haus",
+           "Precios en The Skin Haus, Pereira: toxina botulínica $999.000, labios $990.000, Sculptra y Radiesse $1.830.000, Nanopore $490.000. Valoración $150.000 abonable.",
+           cuerpo, activo="", jsonld=[CLINICA_LD, {"@context": "https://schema.org", "@type": "WebPage", "@id": DOMINIO + "/precios#pagina", "url": DOMINIO + "/precios", "name": "Precios de medicina estética en Pereira", "inLanguage": "es-CO", "isPartOf": {"@id": DOMINIO + "/#web"}, "about": {"@id": DOMINIO + "/#clinica"}}, faq_ld(PRECIOS_FAQ), servicio_valoracion_ld()],
+           imagen="manos", wa_msg=msg)
+
+
 if __name__ == "__main__":
     inicio()
     paginas_especialidad()
@@ -1385,6 +1430,7 @@ if __name__ == "__main__":
         tratamiento(t, VASCULAR, "medicina-vascular", "Medicina vascular", "Vascular")
     nosotros()
     valoracion()
+    precios()
     medica()
     preguntas_frecuentes()
     pagina_404()

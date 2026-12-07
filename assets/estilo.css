@@ -580,3 +580,7 @@ h1.ceja{font:700 12px/1.45 var(--sans);letter-spacing:.2em;text-transform:upperc
 .lectura tbody th{font:700 11px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#8a6f58;width:24%}
 .lectura .tabla-nota{font:13px/1.6 var(--sans);opacity:.65;margin:-22px 0 30px}
 @media (max-width:560px){.lectura th,.lectura td{padding:13px 14px;font-size:14px}}
+
+/* 7-dic-2026 · /precios: el valor a la derecha de cada tratamiento */
+.lista-precios .valor{font:500 16px/1.2 var(--sans);white-space:nowrap;letter-spacing:.01em}
+.lista-precios .lista-trat a{border-bottom:1px solid rgba(0,0,0,.08)}
