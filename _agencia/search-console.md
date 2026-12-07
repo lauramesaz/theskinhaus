@@ -9,6 +9,54 @@ Aquí se copian los datos cada lunes (la nube no puede abrir Search Console):
 página · impresiones · clics · posición · consultas principales (solo medicina estética).
 Todavía sin datos: la web es nueva y Google tarda unos días en mostrar impresiones.
 
+## Foto del 7-dic-2026 (últimos 28 días: 8-nov a 5-dic)
+
+Totales: **10 clics · 1.317 apariciones · CTR 0,8 % · posición media 22,2**.
+Sin marca: **9 clics · 1.308 apariciones**. Con marca: **1 clic · 9 apariciones**.
+
+**Top 10 búsquedas sin marca:**
+| Consulta | Clics | Apar. | Puesto |
+|---|---|---|---|
+| escleroterapia en pereira (vascular) | 0 | 44 | 63,3 |
+| botox y acido hialuronico | 0 | 31 | 55,3 |
+| acido hialuronico botox | 0 | 16 | 13,2 |
+| acido hialuronico y botox | 0 | 16 | 10,6 |
+| manchas post acne | 0 | 16 | 23,4 |
+| botox y ácido hialurónico | 0 | 14 | 13,2 |
+| cuanto dura el botox | 0 | 13 | 85,6 |
+| escleroterapia pereira precio (vascular) | 0 | 12 | 66,2 |
+| skinbooster bogota | 0 | 10 | 96,8 |
+| cuanto dura relleno acido hialuronico labios | 0 | 8 | 14,1 |
+
+**Top 10 páginas:**
+| Página | Clics | Apar. | Puesto |
+|---|---|---|---|
+| / | 3 | 20 | 13,6 |
+| /microagujas | 2 | 20 | 8,6 |
+| /dra-valeria-enciso | 2 | 13 | 2,4 |
+| /blog/cuanto-rinde-1-ml-de-acido-hialuronico | 1 | 99 | 12,0 |
+| /blog/morados-e-inflamacion-despues-del-acido-hialuronico | 1 | 99 | 8,2 |
+| /cicatrices-de-acne | 1 | 7 | 9,9 |
+| /blog/botox-y-acido-hialuronico-el-mismo-dia | 0 | 356 | 12,2 |
+| /blog/cuando-volver-a-ponerse-botox | 0 | 58 | 17,4 |
+| /blog/manchas-que-deja-el-acne | 0 | 53 | 30,6 |
+| /blog/cuanto-dura-el-botox | 0 | 45 | 74,2 |
+
+**Búsquedas fijas en Colombia (15):** en primera página: **0 de 15** (2 con datos, 13 sin datos).
+| Búsqueda | Apar. | Clics | Puesto | Página |
+|---|---|---|---|---|
+| botox pereira | 1 | 0 | 12,0 | /toxina-botulinica |
+| armonización facial pereira | 4 | 0 | 10,2 | /armonizacion-facial |
+| las otras 13 | 0 | 0 | sin datos | — |
+
+**Búsquedas con 2 o más páginas propias (sin marca):** "botox y acido hialuronico" / "acido hialuronico botox" / "acido hialuronico y botox": /blog/botox-y-acido-hialuronico-el-mismo-dia (puestos 10,6 a 13,2 en las tres) y /blog/botox-o-acido-hialuronico (1 a 2 apariciones, puesto 6 a 11); el primero gana, vigilar desde el 19-dic. Vascular: "escleroterapia en pereira" repartida entre /varices, /medicina-vascular, /eco-doppler-venoso y /aranitas-vasculares (puestos 54 a 73).
+
+**Indexación:** 70 páginas en el sitemap, **68 en Google**, 2 todavía no: /blog/cuanto-vale-1-ml-de-acido-hialuronico-en-pereira (Google no reconoce esta URL; publicada el 7-dic) y /blog/botox-para-hombres (descubierta, actualmente sin indexar; sigue igual desde el 16-nov).
+
+**Aparte (vascular):** /varices 77 apariciones (puesto 64,9), /eco-doppler-venoso 71 (23,2), /medicina-vascular 71 (72,4), /aranitas-vasculares 8 (40,0); 0 clics.
+
+**Lectura:** los clics sin marca bajan de 13 a 9 aunque las apariciones suben de 1.185 a 1.317; casi todo el aire está en artículos con puesto 8 a 17 que nadie abre (el de bótox + ácido el mismo día tiene 356 apariciones y 0 clics). Las fijas de Pereira siguen en 0 de 15 en primera página. Búsquedas nuevas de medicina estética: "skinbooster bogota" (10 apar., puesto 96,8; es otra ciudad, no se persigue), "radiesse o sculptra" (7 apar., puesto 47,9; la cubre /blog/sculptra-o-radiesse) y "1 ml de ácido hialurónico" (puesto 9,8; la cubre el artículo de rendimiento).
+
 ## Foto del 30-nov-2026 (últimos 28 días: 1 a 28-nov)
 
 Totales: **14 clics · 1.185 apariciones · CTR 1,2 % · posición media 16,7**.

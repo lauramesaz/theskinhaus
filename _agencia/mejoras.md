@@ -8,19 +8,19 @@ Estados: `[pendiente]` → `[mejorada AAAA-MM-DD · qué cambió]` o `[saltada A
 Tipo: **blog** (se edita `_agencia/articulos/<slug>.html`) o **servicio** (en `datos.py` solo `titulo=` y `desc=` de
 esa página; nada más).
 
-Revisión del 30-nov-2026 con Search Console del 1 al 28-nov (la siguiente la reemplaza).
+Revisión del 7-dic-2026 con Search Console del 8-nov al 5-dic (la siguiente la reemplaza).
 
 ## Para mejorar (en orden)
 
-1. [mejorada 2026-12-01 · descripción con "cuántas jeringas" (153 car.), FAQ nueva de jeringas, enlace a acido-hialuronico en la entrada y 2 enlaces a hermanos; title sin tocar] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 136 apariciones, 1 clic, puesto 9,8 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov; el 17-nov solo un enlace)
-2. [mejorada 2026-12-02 · title nuevo 'Morados del relleno de ácido hialurónico: qué es normal' (55 car.), descripción de 147 car., lista 'para mirarte cada día' y FAQ nueva] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 140 apariciones, 1 clic, puesto 8,9 · libre desde 2026-11-30 (title y descripción cambiados el 9-nov)
-3. [mejorada 2026-12-04 · title 'Cuándo volver a ponerse bótox: señales y fechas en Pereira' (58 car.), descripción 146 car., frase nueva con enlaces a skinboosters y microagujas] /blog/cuando-volver-a-ponerse-botox · blog · 50 apariciones, 0 clics, puesto 15,0 · libre desde 2026-11-28 (descripción ajustada el 7-nov; es mejora de title y descripción, no artículo nuevo, así que la pausa de bótox no la frena)
-4. [pendiente] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne · blog · 43 apariciones, 0 clics, puesto 10,4 · libre desde 2026-12-15 (mejorada el 24-nov)
-5. [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 274 apariciones, 0 clics, puesto 12,2 · libre desde 2026-12-19 (mejorada el 28-nov)
+1. [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 356 apariciones, 0 clics, puesto 12,2 · libre desde 2026-12-19 (mejorada el 28-nov)
+2. [pendiente] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 99 apariciones, 1 clic, puesto 12,0 · libre desde 2026-12-22 (mejorada el 1-dic)
+3. [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 99 apariciones, 1 clic, puesto 8,2 · libre desde 2026-12-23 (mejorada el 2-dic)
+4. [pendiente] /blog/cuando-volver-a-ponerse-botox · blog · 58 apariciones, 0 clics, puesto 17,4 · libre desde 2026-12-25 (mejorada el 4-dic)
+5. [pendiente] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne · blog · 37 apariciones, 0 clics, puesto 11,3 · libre desde 2026-12-15 (mejorada el 24-nov; el 30-nov solo enlaces)
 
-Hoy están libres las 1, 2 y 3. Si una se cae por regla (bótox), pasa a la siguiente; si ninguna está libre, día de enlaces (sección siguiente).
+Hoy no está libre ninguna (la primera libre es la 5, el 15-dic): día de enlaces (sección siguiente) hasta entonces.
 
-Salen sin clics pero ya cambiaron hace poco o no entran en la lista: /relleno-de-labios (33 apar., puesto 6,9; servicio, libre desde 2026-11-30), /blog/bioestimuladores-cuando-se-ven-los-resultados (30; 7,0), /blog/peeling-antes-de-un-viaje-a-la-playa (20; 6,2), /armonizacion-facial (19; 9,0; no tocar antes del 2026-12-20), /blog/precio-del-botox-en-pereira (19; 6,1), /blog/cuanto-se-pela-la-piel-despues-de-un-peeling (17; 8,6), /blog/profhilo-o-skinbooster (16; 13,9) y /toxina-botulinica (11; 14,0).
+Salen sin clics pero no entran en la lista o están recién cambiadas: /blog/bioestimuladores-cuando-se-ven-los-resultados (33 apar., puesto 7,2), /blog/peeling-antes-de-un-viaje-a-la-playa (20; 6,0), /blog/cuanto-se-pela-la-piel-despues-de-un-peeling (19; 8,9), /blog/precio-del-botox-en-pereira (17; 12,7), /relleno-de-labios (17; 6,6; servicio), /blog/profhilo-o-skinbooster (16; 11,9), /limpieza-facial-medica (16; 19,5; servicio) y /blog/dermapen-o-peeling-cual-elegir (11; 6,0).
 
 ## Fusiones pendientes (las agrega Claude; la revisión de los lunes conserva esta sección)
 
@@ -70,28 +70,31 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 
 ## Pedir indexación (máximo 10; la tarea del navegador las pide y las marca)
 
-- [pendiente] /blog/cuanto-valen-los-bioestimuladores-en-pereira (Google no reconoce esta URL; publicada el 30-nov)
+- [pendiente] /blog/cuanto-vale-1-ml-de-acido-hialuronico-en-pereira (Google no reconoce esta URL; publicada el 7-dic)
 - [pendiente] /blog/botox-para-hombres (Descubierta: actualmente sin indexar; sigue igual desde el 16-nov)
-- [pendiente] /valoracion (cambió el 30-nov)
-- [pendiente] /blog/ (índice del blog, cambió el 30-nov)
-- [pendiente] /blog/radiesse-en-pereira-que-es-y-a-quien-le-sirve (artículo nuevo, 27-nov)
-- [pendiente] /blog/precio-del-peeling-quimico-en-pereira (artículo nuevo, 25-nov)
-- [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia (cambió el 28-nov: title, descripción y enlaces)
-- [pendiente] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne (cambió el 24-nov)
-- [pendiente] / (título nuevo y bloque "En corto", 29-nov)
-- [pendiente] /armonizacion-facial (pregunta nueva y bloque "En corto", 29-nov)
+- [pendiente] /blog/cuanto-cuesta-tratar-las-manchas-de-la-cara-en-pereira (artículo nuevo, 3-dic)
+- [pendiente] /blog/cuando-volver-a-ponerse-botox (cambió el 4-dic: title, descripción y enlaces)
+- [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico (cambió el 2-dic: title, descripción y FAQ)
+- [pendiente] /blog/cuanto-rinde-1-ml-de-acido-hialuronico (cambió el 1-dic: descripción y FAQ)
+- [pendiente] /valoracion (cambió el 7-dic: valor visible y enlaces)
+- [pendiente] /bioestimuladores (cambió el 7-dic: preguntas y enlaces)
+- [pendiente] /dra-valeria-enciso (cambió el 7-dic: ficha para Google)
+- [pendiente] /blog/ (índice del blog, cambió el 7-dic)
 
 ## Aparte: lo vascular (la agencia no lo toca; queda anotado para Claude y Laura)
 
-- /eco-doppler-venoso · 59 apariciones, 0 clics, puesto 16,6 (antes 74 apariciones, puesto 8,1)
-- /varices · 37 apariciones, puesto 67,9 · /medicina-vascular · 32, puesto 75,7 · /aranitas-vasculares · 6, puesto 25,2
-- "escleroterapia en pereira": 22 apariciones, puesto 67,0, repartida entre 4 páginas vasculares (sin dueña clara; decide Claude)
+- /varices · 77 apariciones, 0 clics, puesto 64,9 · /eco-doppler-venoso · 71, puesto 23,2 · /medicina-vascular · 71, puesto 72,4 · /aranitas-vasculares · 8, puesto 40,0
+- "escleroterapia en pereira": 44 apariciones, puesto 63,3, y "escleroterapia pereira precio": 12, puesto 66,2, repartidas entre 4 páginas vasculares (sin dueña clara; decide Claude)
 
 ## Búsquedas sin dueña (solo se anotan; las decide Claude en una sesión de trabajo)
 
-- ninguna de medicina estética. Ojo: "manchas post acne" (11 apariciones, puesto 19,0) la cubre /blog/manchas-que-deja-el-acne y el tema 55; "hidratación de labios sin pinchar" (8 apariciones, puesto 68,9) la cubre /blog/como-hidratar-los-labios-sin-agrandarlos pero sale muy atrás; "cuánto dura el aumento de labios" (puesto 42,0) y "cuánto dura relleno ácido hialurónico labios" (puesto 13,7) las cubre /blog/cuanto-dura-el-relleno-de-labios.
+- ninguna nueva de medicina estética. Ojo: "skinbooster bogota" (10 apariciones, puesto 96,8) es otra ciudad y no se persigue; "manchas post acne" (16, puesto 23,4) la cubre /blog/manchas-que-deja-el-acne; "hidratación de labios sin pinchar" (7, puesto 64,7) la cubre /blog/como-hidratar-los-labios-sin-agrandarlos; "radiesse o sculptra" (7, puesto 47,9) la cubre /blog/sculptra-o-radiesse; "cuánto dura relleno ácido hialurónico labios" (8, puesto 14,1) la cubre /blog/cuanto-dura-el-relleno-de-labios.
 
 ## Hecho (últimas 4 semanas)
+
+- [mejorada 2026-12-01 · descripción con "cuántas jeringas", FAQ nueva y enlaces] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · libre desde 2026-12-22
+- [mejorada 2026-12-02 · title nuevo, descripción, lista y FAQ] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · libre desde 2026-12-23
+- [mejorada 2026-12-04 · title, descripción y enlaces a skinboosters y microagujas] /blog/cuando-volver-a-ponerse-botox · libre desde 2026-12-25
 
 - [mejorada 2026-11-24 · title nuevo con 'en Pereira', descripción con el dato 3 a 5 sesiones cada 4 semanas y una frase de folleto cambiada] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne · libre desde 2026-12-15
 - [mejorada 2026-11-28 · title nuevo con 'en Pereira' (59 car.), descripción de 141 car. con el consenso de especialistas, frase nueva con enlaces a manchas-y-melasma y tratamiento-de-ojeras] /blog/botox-y-acido-hialuronico-el-mismo-dia · libre desde 2026-12-19
