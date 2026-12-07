@@ -1,6 +1,6 @@
 # The Skin Haus · Agencia SEO · RUTINA (encargo de la nube)
 
-> Versión del 30-nov-2026 (ronda 2 de SEO innovador, aprobada por Laura: menos artículos, cada uno con un dato propio,
+> Versión del 30-nov-2026, con la RECETA COPILOT del 7-dic-2026 (ronda 2 de SEO innovador, aprobada por Laura: menos artículos, cada uno con un dato propio,
 > y más mejora de lo que ya existe). Rutina en la nube: trig_018vLCK8eXqfF7SCFMjaqkso, cron 0 14 * * * UTC (9:00 a. m. de
 > Colombia). La nube solo debe decir: "lee `_agencia/RUTINA.md` y síguelo". **Este archivo manda**: si
 > `_agencia/rutina-diaria.md`, `estrategia.md` §5 o `pipeline.md` dicen otra cosa sobre el ritmo, sigue este.
@@ -21,7 +21,9 @@ puede contradecirlo).
 Mira el día con `TZ=America/Bogota date +%u` (1 = lunes ... 7 = domingo).
 
 ### Lunes y jueves (1, 4) · (A) UN ARTÍCULO NUEVO, solo si pasa la REGLA DEL DATO PROPIO
-- De 800 a 1.200 palabras: el primer tema 'pendiente' de _agencia/temas.md, de arriba hacia abajo.
+- De 800 a 1.200 palabras (un ARTÍCULO QUE EXPLICA puede llegar a 1.500): el primer tema 'pendiente' de
+  _agencia/temas.md, de arriba hacia abajo. **Desde el 7-dic-2026 va PRIMERO la sección "Artículos que explican"** de
+  temas.md (filas marcadas `explica`), con la receta de abajo; cuando se acaben, sigue la tabla de siempre.
 - Máximo 1 artículo de bótox cada 2 semanas: si la página dueña del tema es toxina-botulinica y en registro.md hay un
   artículo de bótox de hace menos de 14 días, deja ese tema 'pendiente' y toma el siguiente.
 - **Temas:** solo búsquedas reales de Colombia (Search Console en search-console.md, "También se buscó" y preguntas de
@@ -85,6 +87,36 @@ Termina sin tocar el repositorio y di en el mensaje final: "Hoy es fin de semana
 - Lista de madres válidas: toxina-botulinica, acido-hialuronico, bioestimuladores, skinboosters, peelings-medicos,
   microagujas, manchas-y-melasma, limpieza-facial-medica, relleno-de-labios, tratamiento-de-ojeras, armonizacion-facial,
   hiperhidrosis, cicatrices-de-acne y medicina-estetica.
+
+## RECETA COPILOT: EL ARTÍCULO QUE EXPLICA (desde el 7-dic-2026, aprobada por Laura)
+**Por qué:** en Bing, la IA de Copilot citó 125 veces en 6 días a Seravena (la web hermana de medicina vascular) y 0 veces
+a The Skin Haus. Lo que Copilot cita no son artículos de precio: son los que EXPLICAN algo con fuentes ("qué es el eco
+doppler venoso", "manchas en los tobillos: causas", "cómo leer el informe"). The Skin Haus casi solo tiene artículos de
+precio y de decisión. Desde hoy los días (A) escriben primero los temas `explica` de temas.md, así:
+1. **Forma de la pregunta.** El H1 es la pregunta que la gente escribe ("Qué es el melasma y por qué aparece", "Qué es
+   la hialuronidasa y para qué sirve"). Cada H2 también es una pregunta corta (qué es, por qué pasa, cómo se reconoce,
+   qué lo empeora, cómo se trata, cuándo consultar, en qué se diferencia de…).
+2. **Respuesta directa arriba.** Justo debajo del H1, un párrafo de 2 o 3 líneas que responde la pregunta completa, sin
+   rodeos ni saludo: es el párrafo que la IA copia. Cada H2 empieza igual: primero la respuesta en una frase, luego el
+   detalle.
+3. **Fuentes de verdad.** Mínimo 3 fuentes abiertas y serias (MedlinePlus/NIH, StatPearls, FDA, INVIMA, Minsalud,
+   sociedades médicas, revisiones o guías con enlace), todas antes en hechos.md. Van enlazadas en el texto donde se usa el
+   dato y además en una sección final `<h2>Fuentes</h2>` con la lista (nombre de la fuente, título y año). Esta lista ES
+   el dato propio del artículo (elemento 2 de la REGLA DEL DATO PROPIO). Nada de blogs de otras clínicas como fuente.
+4. **Una tabla o lista que ordene.** Al menos una: tipos, causas, señales de alarma, "es / no es", o una comparación.
+   Tablas como dice INSTRUCCIONES §5, con su `tabla-nota` (fuente y fecha).
+5. **Preguntas frecuentes** al final: 3 a 5 preguntas reales (las de "otras preguntas de los usuarios" que el Redactor
+   vio en su investigación), con respuesta de 2 a 3 frases.
+6. **Del explicar al vender, sin empujar.** En el primer tercio, el enlace a la página madre (como siempre). Al final, un
+   párrafo corto: cuándo conviene una valoración presencial en The Skin Haus (Pereira) y enlace a `valoracion`. Sin
+   precios, sin promesas, sin "lo que vemos en consulta".
+7. **Lo que NO cambia:** todas las REGLAS DURAS, la cadena completa de agentes (Redactor, Policía, Verificador que abre las
+   fuentes con WebFetch, Juez, Policía final), la madre en la cabecera y el máximo de 1 artículo de bótox cada 2 semanas.
+   El Juez SEO suma un punto de revisión: respuesta directa arriba, H2 en pregunta, sección Fuentes con 3 o más enlaces
+   que abren; si falta uno, el artículo no llega a 85.
+8. **Si el tema ya lo responde una página propia** (otro artículo o la página de servicio, aunque sea en una pregunta), no
+   se escribe otro: se MEJORA esa página en un día (B) agregándole la respuesta directa y las fuentes, y el tema queda
+   'en pausa (ya tiene dueña: <slug>)'.
 
 ## CÓMO FUSIONAR (cuando dos artículos compiten por la misma búsqueda)
 1. El fuerte es el que tiene más apariciones en search-console.md (si empatan, el más viejo). Nunca fusiones una página

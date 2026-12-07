@@ -4,6 +4,26 @@ Estados: `pendiente` · `en curso` · `publicado AAAA-MM-DD` · `en pausa (motiv
 Orden: de arriba hacia abajo. La columna "Página dueña" es el tratamiento al que el artículo
 debe enlazar en el primer tercio (y al que NO le puede robar la keyword).
 
+## Artículos que explican (desde el 7-dic-2026, van PRIMERO · receta en RUTINA.md "RECETA COPILOT")
+
+Por qué: Copilot (la IA de Bing) citó 125 veces en 6 días los artículos que EXPLICAN de Seravena y 0 veces a The Skin Haus,
+que casi solo tiene artículos de precio. Búsqueda real de cada fila: autocompletado de Google Colombia del 7-dic-2026
+(lo que la gente escribe). `explica` = se escribe con la receta. Antes de escribir, el Redactor revisa que ningún artículo
+propio ya lo responda (si lo responde, se mejora ese y la fila pasa a 'en pausa (ya tiene dueña: <slug>)').
+
+| # | Keyword principal | Ángulo | Página dueña | Tipo | Estado |
+|---|---|---|---|---|---|
+| 60 | qué es el melasma y por qué aparece | qué es, por qué sale (sol, hormonas, embarazo, anticonceptivos, piel morena), cómo se distingue de otras manchas y por qué se controla y no se cura; fuentes: MedlinePlus/AAD/StatPearls. NO repite melasma-tratamiento-mas-efectivo (ese es el tratamiento: enlázalo). Búsqueda real: "que es el melasma y porque se produce", "que es el melasma en la cara" | manchas-y-melasma | explica | pendiente |
+| 27 | qué es la hialuronidasa y para qué sirve | la enzima que disuelve el ácido hialurónico: cuándo se usa (resultado que no gusta, urgencia vascular), por qué hace reversible el relleno y qué preguntar antes de elegir uno; fuentes: StatPearls, FDA. Búsqueda real: "que es la hialuronidasa y para que sirve" | acido-hialuronico | explica | pendiente |
+| 61 | qué es la hiperhidrosis axilar | qué es (sudor que pasa lo normal), primaria o secundaria, cómo se mide en la vida diaria, cuándo hay que descartar otra causa con el médico y qué opciones hay; fuentes: MedlinePlus, International Hyperhidrosis Society, StatPearls. NO repite cuanto-dura-el-botox-en-las-axilas (enlázalo). Búsqueda real: "que es la hiperhidrosis axilar", "que es la hiperhidrosis en las manos" | hiperhidrosis | explica | pendiente |
+| 62 | qué son los bioestimuladores de colágeno y cómo actúan | qué hacen en la piel (estimulan colágeno propio), qué tipos existen por sustancia (ácido poliláctico, hidroxiapatita de calcio) sin afirmar marcas, por qué el resultado es lento y para quién es; fuentes: revisiones con enlace, FDA. NO repite sculptra-o-radiesse ni cuanto-valen-los-bioestimuladores (enlázalos). Búsqueda real: "que son los bioestimuladores y para que sirven", "que son los bioestimuladores faciales" | bioestimuladores | explica | pendiente |
+| 63 | diferencia entre peeling y limpieza facial | qué hace cada uno (limpiar poros frente a renovar capas de piel), para qué problema sirve cada uno, cuál va primero y cada cuánto; tabla "es / no es". NO repite limpieza-facial-medica-o-de-spa ni dermapen-o-peeling (enlázalos). Búsqueda real: "diferencia entre peeling y limpieza facial" (primera sugerencia de Google) | peelings-medicos | explica | pendiente |
+| 64 | qué es un skinbooster y para qué sirve | qué es (microinyecciones de ácido hialurónico para hidratar, no para dar volumen), qué mejora y qué no, sesiones; fuentes: revisiones con enlace. NO repite profhilo-o-skinbooster (enlázalo). Búsqueda real: "que es un skinbooster y para que sirve", "que es un skin booster en español" | skinboosters | explica | pendiente |
+| 65 | qué es el ácido hialurónico reticulado | por qué el que se inyecta es "reticulado" (dura meses) y el de las cremas no, qué cambia en duración y en firmeza, y por qué se puede disolver; fuentes: StatPearls, FDA, INVIMA (registro sanitario). NO repite cuanto-rinde-1-ml ni cuanto-vale-1-ml (enlázalos). Búsqueda real: "que es el acido hialuronico reticulado", "que es el acido hialuronico para la cara" | acido-hialuronico | explica | pendiente |
+| 66 | cómo actúa el bótox en la cara | qué hace en el músculo, cuánto tarda en notarse y por qué se pasa el efecto, explicado con fuentes (FDA, StatPearls). OJO: es de bótox → respeta el máximo de 1 artículo de bótox cada 2 semanas y la pausa de bótox hasta el 19-dic aprox. NO repite cuanto-dura-el-botox ni botox-o-toxina-botulinica (enlázalos). Búsqueda real: "como actua el botox en la cara", "como actua el botox en las arrugas" | toxina-botulinica | explica | pendiente (no antes del 19-dic) |
+
+## Tabla de siempre (después de "Artículos que explican")
+
 | # | Keyword principal | Ángulo | Página dueña | Estado |
 |---|---|---|---|---|
 | 1 | precio del bótox en Pereira | qué define el valor, qué debe incluir, alertas de lo muy barato | toxina-botulinica | publicado 2026-10-19 |
@@ -59,7 +79,7 @@ debe enlazar en el primer tercio (y al que NO le puede robar la keyword).
 | 30 | bioestimuladores: a qué edad empezar | por señales en el espejo (flacidez leve a moderada) y no por un número; cuándo todavía no hace falta | bioestimuladores | pendiente |
 | 37 | flacidez del cuello: qué sirve | bioestimuladores y skinboosters, y cuándo ningún inyectable reemplaza una cirugía | bioestimuladores | pendiente |
 | 32 | quién no debería hacerse bótox ni rellenos | embarazo, lactancia y otras razones para esperar o decir que no; por qué la valoración las pregunta (con fuente oficial) | valoracion | pendiente |
-| 27 | hialuronidasa: disolver un relleno | cuándo se usa, por qué el ácido hialurónico es reversible y qué preguntar antes de elegir un relleno | acido-hialuronico | pendiente |
+| 27 | hialuronidasa: disolver un relleno | cuándo se usa, por qué el ácido hialurónico es reversible y qué preguntar antes de elegir un relleno | acido-hialuronico | en pausa (pasó a "Artículos que explican", fila 27, el 7-dic-2026) |
 | 31 | skinbooster o hidratación facial de cabina | qué cambia entre una hidratación de superficie y una microinyección, y para quién es cada una | skinboosters | pendiente |
 | 39 | skinbooster en cuello y escote | líneas finas y piel opaca en cuello y escote, hidratación y cuidado del sol | skinboosters | pendiente |
 | 43 | cara de Ozempic | pérdida de volumen al bajar de peso, qué ayuda y qué no se puede prometer | bioestimuladores | pendiente |
