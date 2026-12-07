@@ -64,3 +64,12 @@ Puntaje: 0 de 10 en la IA; Brave no medible (HTTP 429 al primer intento; no se i
 - Competidores que se repiten: Clínica AIOM (ahora sale en 1, 7 y 8), Dra. Luz María Cañavera, Salud Morena, Bonilla Plastic Surgery, Yilmar Caviedes.
 - Preguntas "libres" (nadie de Pereira responde): 4 (relleno de labios), 5 (bioestimuladores), 6 (melasma) y 9 (Dra. Enciso).
 - La IA no reconoce la Torre Médica Oval ni la marca (confunde con homónimos del exterior). Quien no está en Doctoralia casi no entra en las respuestas.
+
+## 7-dic-2026 · Copilot (Bing AI Performance)
+
+Fuente: Bing Webmaster Tools (cuenta lauramesazuluaga), revisado a mano el 7-dic-2026. La prueba mensual solo mide la IA con WebSearch; Copilot (Bing) se mide aquí. Bing es el índice que usa ChatGPT para buscar.
+
+- Copilot: **0 citas** (30-nov a 5-dic).
+- Bing: **19 páginas indexadas de 70** (Google tiene 68), **1 enlace externo**, 2 apariciones en 6 meses.
+- Hallazgo técnico arreglado el 7-dic (commit 88fc365): cada build cambiaba app.js?v=(hora) en TODAS las páginas. El sitemap ponía la fecha de hoy en las 70 y el robot de IndexNow le avisaba a Bing 70 páginas "nuevas" cada día. Ahora la versión es la huella del contenido y solo se avisa lo que cambia de verdad.
+- **Lectura:** la web casi no existe para Bing (y por eso para ChatGPT y Copilot). Lo que más pesa: enlaces y perfiles externos (Doctoralia de la Dra. Enciso, ficha de Google verificada, directorios de Pereira). Seravena, con 203 páginas en Bing, recibe 125 citas de Copilot en 6 días con artículos de explicación con fuente.
