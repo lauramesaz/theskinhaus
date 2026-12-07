@@ -50,6 +50,14 @@ IA, fuente `respuestas_ia.py`) en inicio, /medicina-estetica, /toxina-botulinica
 /armonizacion-facial, /nosotros, /dra-valeria-enciso y /preguntas-frecuentes. **No tocar antes del 2026-12-20**
 el título, la descripción ni el texto de esas 8 páginas (para medir).
 
+**Tarea para el 2026-12-20 o después (puesta por Claude el 2026-12-07, aprobada por Laura con "ejecuta todo"):**
+1. Antes de tocar nada, foto de `search-console.md` de las 8 páginas "En corto" (apariciones, clics, puesto) contra la
+   del 2026-11-29, anotada aquí: eso dice si el bloque funcionó.
+2. /preguntas-frecuentes: poner el valor de la valoración. Cambiar la primera pregunta de `PREGUNTAS_GENERALES` en
+   `datos.py` para que diga "Tu valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento" y
+   quitar el filtro `_como_antes_del_7dic` en `build.py`. Nunca junto a otra ciudad ni otro valor.
+3. NO quitar marcas (bótox, Sculptra, Radiesse, Profhilo): son búsquedas reales del blog; eso lo decide Laura.
+
 ## Si ninguna está libre: día de enlaces
 
 Toma un artículo publicado que tenga apariciones en Google (mira la última foto de `search-console.md`) y súmale
