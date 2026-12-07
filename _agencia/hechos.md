@@ -343,3 +343,25 @@ Si no se puede confirmar, no se usa.
 - Tiempos: "When you follow your treatment plan, it usually takes between 3 to 12 months to see results." Puede durar años o toda la vida.
 - Costo: "most insurers will not cover the cost" (no se considera médicamente necesario); la AAD recomienda preguntar el costo antes de empezar.
 - Búsqueda real: "¿Cuánto cuesta un tratamiento de manchas en la cara en Pereira?" (plan del 13-nov) y "¿Dónde tratan manchas y melasma en Pereira?" (registro-ia-mensual.md 2026-11-01). En la búsqueda del 2026-12-03 solo aparecen precios de consulta de directorios; NO usar cifras. Elemento de dato propio (regla de RUTINA): lista de chequeo en pasos + resumen de la guía AAD con enlace.
+
+### E7. INVIMA · Alerta sanitaria especial 208-2026 (abierta completa, PDF leído con pdftotext, 2026-12-07) · dato propio del artículo "cuánto vale 1 ml de ácido hialurónico en Pereira"
+- Alerta No. 208-2026, Bogotá, 9-jul-2026, Dirección de Dispositivos Médicos y Otras Tecnologías: comercialización ilegal de
+  diferentes ácidos hialurónicos en plataformas de comercio digitales y redes sociales (los importadores autorizados de
+  cuatro rellenos identificaron productos presuntamente fraudulentos o alterados; NO nombrar las marcas en el artículo).
+  Página: https://www.invima.gov.co/alertas-sanitarias/comercializacion-ilegal-de-diferentes-acidos-hialuronicos-en-plataformas-de-comercio-digitales-y-redes-sociales
+  · PDF: https://www.invima.gov.co/alertas-sanitarias/12528/pdf
+- Textual (resumen): el empaque puede parecer el original, pero no hay certeza del origen, la fabricación, el almacenamiento ni el
+  transporte; pueden no ser originales, estar mal almacenados, vencidos, con componentes distintos a la etiqueta o sin
+  esterilidad. "la disponibilidad de un producto en redes sociales, plataformas de comercio electrónico o servicios de mensajería
+  no constituye garantía de legalidad, autenticidad, calidad o seguridad"; publicar imágenes de registros sanitarios o empaques
+  originales tampoco garantiza que el producto sea el autorizado.
+- Recomendaciones del INVIMA a la ciudadanía (4): 1) usar estos productos solo a través de profesionales y establecimientos
+  habilitados; no comprar sustancias modelantes por redes o plataformas; 2) verificar el registro sanitario vigente
+  (https://www.invima.gov.co/consulta-registros-sanitarios) y que el producto esté en el listado de sustancias modelantes
+  permitidas (https://www.invima.gov.co/productos-vigilados/dispositivos-medicos/sustancias-modelantes), y verificar al profesional
+  en el portal de MinSalud (directorio Ley 2316 de 2023 y listado de prestadores en REPS); 3) pedir y conservar la tarjeta de
+  implante (nombre del fabricante y número de lote, para trazabilidad); 4) desconfiar de promociones, descuentos excesivos o
+  ventas directas por redes sociales.
+- Valoración de The Skin Haus: $150.000 con la Dra. Valeria Enciso, se abona al tratamiento (datos.py, relleno de labios; INSTRUCCIONES §2, 7-dic-2026).
+- Precios: los directorios de Pereira muestran rangos sin producto ni mililitros (búsqueda 2026-12-07): NO USAR ninguna cifra.
+- Preguntas reales: "¿Cuánto vale 1 ml de ácido hialurónico en Colombia?" (Google, 13-nov, hechos entrada 2026-11-13), "¿Cuánto vale una sesión de ácido hialurónico?". · consultado 2026-12-07.
