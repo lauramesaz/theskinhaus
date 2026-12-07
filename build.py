@@ -10,7 +10,10 @@ import calculadora   # /cuando-repetir (9-nov-2026): calculadora permanente, arm
 from respuestas_ia import EN_CORTO, EN_CORTO_FECHA, PREGUNTA_DE, FAQ_NUEVAS, FAQ_H2   # 29-nov-2026: bloques "En corto" para la IA
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-V = int(time.time())
+# 7-dic-2026: la versión de app.js (?v=) es la huella de su contenido, no la hora del build. Antes cambiaba en cada
+# build y TODAS las páginas quedaban como "cambiadas hoy" (sitemap y avisos a Bing con 70 páginas falsas cada día).
+import zlib
+V = zlib.crc32(open(os.path.join(AQUI, "assets", "app.js"), "rb").read())
 FL = "&#8594;"  # flecha
 CIRC = '<span class="circ">%s</span>' % FL
 
