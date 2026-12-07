@@ -388,11 +388,18 @@ CLINICA_LD = {
     "logo": DOMINIO + "/assets/favicon.svg",
     "description": "Clínica de medicina estética en Pereira: toxina botulínica (bótox), ácido hialurónico, bioestimuladores, skinboosters, peelings, microagujas y manejo de manchas. También medicina vascular.",
     "url": DOMINIO, "telephone": TELEFONO_VISIBLE, "image": DOMINIO + "/" + foto_jpg("recepcion"),
-    "address": {"@type": "PostalAddress", "streetAddress": "Av. Juan B. Gutiérrez #18-60, Edificio Oval Médica, consultorio 904", "addressLocality": "Pereira", "addressRegion": "Risaralda", "addressCountry": "CO"},
+    "address": {"@type": "PostalAddress", "streetAddress": "Av. Juan B. Gutiérrez #18-60, Torre Médica Oval, consultorio 904", "addressLocality": "Pereira", "addressRegion": "Risaralda", "addressCountry": "CO"},   # 7-dic-2026: antes "Edificio Oval Médica"; igual que la web visible
+    # 7-dic-2026: WhatsApp como punto de contacto para agendar (el mismo número de la web)
+    "contactPoint": {"@type": "ContactPoint", "contactType": "reservations", "telephone": TELEFONO_VISIBLE,
+                     "url": "https://wa.me/" + WHATSAPP, "areaServed": "CO", "availableLanguage": "es"},
     "geo": {"@type": "GeoCoordinates", "latitude": COORDENADAS[0], "longitude": COORDENADAS[1]},
     "hasMap": "https://www.google.com/maps?q=%s,%s" % COORDENADAS,
     "containedInPlace": {"@type": "Place", "name": "Torre Médica Oval (Oval Médica)", "address": {"@type": "PostalAddress", "streetAddress": "Av. Juan B. Gutiérrez #18-60, Pinares", "addressLocality": "Pereira", "addressRegion": "Risaralda", "addressCountry": "CO"}},
-    "employee": [{"@id": DOMINIO + "/" + MEDICA_ESTETICA["slug"] + "#medica"}],
+    # 7-dic-2026: la médica va resumida en cada página (antes solo el @id): así Google ve en todo el sitio quién atiende,
+    # con su Instagram, y separa esta clínica de negocios de nombre parecido en Pereira. Datos completos en medica_ld().
+    "employee": [{"@type": "Physician", "@id": DOMINIO + "/" + MEDICA_ESTETICA["slug"] + "#medica", "name": MEDICA_ESTETICA["nombre"],
+                  "jobTitle": MEDICA_ESTETICA["titulo"], "url": DOMINIO + "/" + MEDICA_ESTETICA["slug"],
+                  "sameAs": ["https://www.instagram.com/dra.valeriaenciso/"]}],
     "areaServed": [{"@type": "City", "name": c} for c in AREA],
     # 7-nov-2026: fuera "Dermatology" (aquí no hay dermatólogos). schema.org no tiene un valor para medicina estética;
     # el de la medicina vascular ("Cardiovascular") va en el bloque del Dr. Puerta. Las dos áreas van en texto.
@@ -562,14 +569,30 @@ def enlace_calculadora(texto="¿Ya te lo aplicaste? Calcula cuándo te toca repe
 CON_CALCULADORA = ("toxina-botulinica", "acido-hialuronico", "relleno-de-labios")
 
 
-def banda_cita(msg):
-    """9-nov-2026: botón intermedio de las páginas de tratamiento (antes no había ninguno entre la primera pantalla y el cierre)."""
+def banda_cita(msg, precio=False):
+    """9-nov-2026: botón intermedio de las páginas de tratamiento (antes no había ninguno entre la primera pantalla y el cierre).
+    precio (7-dic-2026): suma la línea del valor de la valoración en las páginas de CON_PRECIO."""
     return '''<section class="bloque banda" style="padding-top:0"><div class="isla lino"><div class="centro">
   <p class="ceja rev">Valoración médica</p>
   <p class="frase-marca rev">¿Quieres saber qué aplica a tu caso?</p>
   <p class="sub rev">Primero te escuchamos. Luego recomendamos.</p>
-  <div class="acciones rev">%s%s</div>
-</div></div></section>''' % (boton_wa(msg, "banda"), por_formulario("banda"))
+  <div class="acciones rev">%s%s</div>%s
+</div></div></section>''' % (boton_wa(msg, "banda"), por_formulario("banda"), aviso_precio() if precio else "")
+
+
+def aviso_precio(estilo=""):
+    """7-dic-2026: una línea pequeña con el valor de la valoración (mismo estilo de nota que ya usa la web)."""
+    return '\n  <p class="aviso rev"%s>%s</p>' % (' style="%s"' % estilo if estilo else "", VALORACION_PRECIO)
+
+
+def servicio_valoracion_ld():
+    """7-dic-2026: la valoración como servicio con su valor, solo en las páginas donde ese valor se ve."""
+    return {"@context": "https://schema.org", "@type": "Service", "@id": DOMINIO + "/valoracion#servicio",
+            "name": "Valoración de medicina estética con la Dra. Valeria Enciso", "serviceType": "Valoración médica estética",
+            "provider": {"@id": DOMINIO + "/#clinica"}, "areaServed": {"@type": "City", "name": "Pereira"},
+            "url": DOMINIO + "/valoracion",
+            "offers": {"@type": "Offer", "price": "150000", "priceCurrency": "COP",
+                       "description": "Se abona a tu tratamiento.", "url": DOMINIO + "/valoracion"}}
 
 FRASES = ["Belleza que se acompaña", "Tu piel también tiene planes", "Primero te escuchamos", "Resultados sutiles y armónicos", "El cuidado continúa después de tu cita"]
 
@@ -759,6 +782,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
     # 9-nov-2026: el botón principal abre WhatsApp con el nombre del tratamiento; el formulario queda de enlace discreto
     msg_cita = msg_pag(t["nombre"].lower())
     acciones = '<div class="acciones rev">%s%s</div>' % (boton_wa(msg_cita, "hero"), por_formulario("hero"))
+    con_precio = t["slug"] in CON_PRECIO and t["slug"] not in EN_CORTO   # 7-dic-2026: las páginas congeladas no cambian
+    if con_precio:
+        acciones += aviso_precio()
     preguntas = list(t["faq"]) + list(seo.get("faq", []) if seo is not t else []) + FAQ_NUEVAS.get(t["slug"], [])
     alt = "%s en Pereira: %s" % (t["nombre"], t["linea"][0].lower() + t["linea"][1:].rstrip("."))
     cuerpo = hero(ceja, seo.get("h1", t["nombre"]), t["linea"], principal, circ_foto, acciones, corto=True, alt=alt) + en_corto(t["slug"], primero=False) + '''
@@ -788,7 +814,7 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
          "".join('<span class="chip">%s</span>' % x for x in t["para"]),
          ('\n  <p class="rev" style="margin-top:18px">Te valora la <a class="subrayado" href="%s">%s</a>, médica estética de The Skin Haus.</p>' % (
              MEDICA_ESTETICA["slug"], MEDICA_ESTETICA["nombre"]) if esp_slug == "medicina-estetica" else ""),
-         secciones(seo.get("secciones", []), medio=banda_cita(msg_cita)), tarjeta_medica(vascular=esp_slug == "medicina-vascular", mixta=t["slug"] == "cuperosis-y-rojeces"),
+         secciones(seo.get("secciones", []), medio=banda_cita(msg_cita, con_precio)), tarjeta_medica(vascular=esp_slug == "medicina-vascular", mixta=t["slug"] == "cuperosis-y-rojeces"),
          FAQ_H2.get(t["slug"], "Lo que suelen <em>preguntarnos.</em>"), faq(preguntas), CIRC, blog.lecturas(t["slug"]), tarjetas(rel, etiqueta),
          cierre("Conversemos sobre lo que <em>quieres cuidar.</em>", msg=msg_cita, wa_primero=True))   # 9-nov-2026: igual que arriba, WhatsApp primero
     url = DOMINIO + "/" + t["slug"]
@@ -797,6 +823,8 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
            "description": t["intro"], "howPerformed": t["intro"], "provider": {"@id": DOMINIO + "/#clinica"},
            "image": DOMINIO + "/" + foto_jpg(principal)},
           faq_ld(preguntas), migas_ld(migas)]
+    if con_precio:
+        ld.append(servicio_valoracion_ld())
     if t["slug"] in EN_CORTO:
         ld.append(web_ld(t["slug"], re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "MedicalWebPage", {"@type": "MedicalProcedure", "name": t["nombre"], "url": url}))
     titulo = seo.get("titulo", "%s en Pereira · The Skin Haus" % t["nombre"])
@@ -869,7 +897,7 @@ def valoracion():
 <section class="bloque" style="padding-top:clamp(150px,16vw,210px);overflow:hidden"><div class="aura a1"></div><div class="caja contacto sobre">
   <div>
     <p class="ceja rev">Agenda tu valoración</p><h1 class="rev" style="margin:24px 0 28px;font-size:clamp(46px,6vw,88px)">Conversemos sobre lo que <em>quieres cuidar.</em></h1>
-    <p class="sub rev">Cuéntanos qué te interesa y te respondemos por WhatsApp para encontrar tu espacio. Sin compromiso y sin presión.</p>
+    <p class="sub rev">Cuéntanos qué te interesa y te respondemos por WhatsApp para encontrar tu espacio. Sin compromiso y sin presión.</p>%s
     <div class="info-contacto rev">
       <div><p class="ceja">WhatsApp</p><p><a class="enlace" style="letter-spacing:.08em" href="%s" target="_blank" rel="noopener">%s %s</a></p></div>
       <div><p class="ceja">Dónde estamos</p><p>%s</p><p><a class="enlace" href="%s" target="_blank" rel="noopener" data-ev="clic_como_llegar" data-destino="google-maps">Cómo llegar</a></p></div>
@@ -898,11 +926,11 @@ def valoracion():
   <div class="centro"><p class="ceja rev">Preguntas frecuentes</p><h2 class="rev" style="margin-top:22px">Antes de <em>agendar.</em></h2></div>
   %s
   <p class="centro rev" style="margin-top:28px"><a class="enlace" href="preguntas-frecuentes">Más preguntas frecuentes %s</a></p>
-</div></section>''' % (wa(msg), TELEFONO_VISIBLE, CIRC, DIRECCION, MAPS_URL, WHATSAPP, opciones, FL, json.dumps(origenes, ensure_ascii=False).replace("</", "<\\/"), donde_estamos(msg),
+</div></section>''' % (aviso_precio("margin-top:16px"), wa(msg), TELEFONO_VISIBLE, CIRC, DIRECCION, MAPS_URL, WHATSAPP, opciones, FL, json.dumps(origenes, ensure_ascii=False).replace("</", "<\\/"), donde_estamos(msg),
          "".join('<div class="paso rev"><p class="num">%d</p><p class="ceja">%s</p><p>%s</p></div>' % (i, a, b) for i, (a, b) in enumerate(VALORACION_PASOS, 1)),
          "".join('<span class="chip">%s</span>' % x for x in VALORACION_TRAER), secciones(VALORACION_TEXTO, "Antes de tu cita"), faq(VALORACION_FAQ), CIRC)
     pagina("valoracion", "Agenda tu valoración · The Skin Haus Pereira", "Agenda tu valoración médica en The Skin Haus, en la Torre Médica Oval de Pereira. Te respondemos por WhatsApp para encontrar tu espacio, sin compromiso.",
-           cuerpo, activo="valoracion", jsonld=[CLINICA_LD, faq_ld(VALORACION_FAQ), migas_ld([("Inicio", ""), ("Agenda tu valoración", "valoracion")])], imagen="cabina", precarga=False, wa_msg=msg, desde=False)
+           cuerpo, activo="valoracion", jsonld=[CLINICA_LD, servicio_valoracion_ld(), faq_ld(VALORACION_FAQ), migas_ld([("Inicio", ""), ("Agenda tu valoración", "valoracion")])], imagen="cabina", precarga=False, wa_msg=msg, desde=False)
 
 # ---------------------------------------------------------------- página de la médica estética (27-oct-2026)
 def medica():
@@ -967,6 +995,13 @@ PREGUNTAS_SEGURIDAD = [
 ]
 
 
+def _como_antes_del_7dic(par):
+    """7-dic-2026: /preguntas-frecuentes está congelada hasta el 20-dic-2026 (respuestas_ia.py). Aquí se dejan sus
+    respuestas como estaban, sin la frase del valor de la valoración ni el enlace nuevo. Después del 20-dic se puede quitar."""
+    q, a = par
+    return (q, a.replace(FRASE_PRECIO_FAQ, "").replace('los <a href="bioestimuladores">bioestimuladores</a>. Lo planeamos juntos.', "los bioestimuladores. Lo planeamos juntos."))
+
+
 def preguntas_frecuentes():
     generales = PREGUNTAS_LOCALES + PREGUNTAS_GENERALES + VALORACION_FAQ[len(PREGUNTAS_GENERALES):] + PREGUNTAS_ESTETICA[2:3]
     vistos, grupos = set(q for q, _ in generales), []
@@ -974,6 +1009,7 @@ def preguntas_frecuentes():
         seo = SEO.get(t["slug"], t)
         extra = list(seo.get("faq", [])) if seo is not t else []
         todas = [q for q in extra if "Pereira" in q[0]] + list(t["faq"]) + [q for q in extra if "Pereira" not in q[0]]
+        todas = [_como_antes_del_7dic(q) for q in todas if q[0] not in PREGUNTAS_7DIC]
         elegidas = []
         for q in todas:
             if q[0] not in vistos and len(elegidas) < 4:
@@ -1327,7 +1363,7 @@ def llms_full(plano):
     lin += ["## Medicina vascular", "La clínica también atiende medicina vascular: " + ", ".join(
         "%s (%s/%s)" % (t["nombre"], DOMINIO, t["slug"]) for t in VASCULAR) + ".", "",
             "## Preguntas generales"]
-    for q, a in PREGUNTAS_LOCALES + PREGUNTAS_GENERALES + PREGUNTAS_SEGURIDAD:
+    for q, a in PREGUNTAS_LOCALES + [COSTO_VALORACION] + PREGUNTAS_GENERALES[1:] + PREGUNTAS_SEGURIDAD:   # 7-dic-2026: con el valor
         lin += ["- %s %s" % (q, plano(a))]
     # Sin la lista del blog: así este archivo solo cambia cuando cambian los tratamientos (el robot del blog no lo sube).
     lin += ["", "## Blog", "Lista de artículos en %s/llms.txt y en %s/blog/" % (DOMINIO, DOMINIO)]

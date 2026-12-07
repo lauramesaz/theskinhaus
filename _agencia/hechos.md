@@ -11,7 +11,9 @@ Si no se puede confirmar, no se usa.
   #18-60, Pinares · Pereira. No hay parqueadero, rutas ni tiempos de llegada confirmados: no afirmarlos.
 - WhatsApp: +57 317 441 2203. Web: https://theskinhaus.com.co
 - La valoración es médica y presencial; sin compromiso de hacerse ningún tratamiento.
-- El valor de la valoración se confirma al agendar (no hay precio publicado).
+- **Valor de la valoración de medicina estética (Dra. Valeria Enciso): $150.000, que se abonan al tratamiento**
+  (dictado por Laura el 20, 24 y 30-nov-2026; publicado en la web el 7-dic-2026). Solo Pereira: nunca poner otro
+  valor ni otra ciudad junto a este. El valor de la valoración vascular se confirma al agendar (no hay precio publicado).
 - Los procedimientos los realiza o supervisa directamente el equipo médico de la clínica.
 - En muchos casos se puede hacer el tratamiento el mismo día de la valoración, si el médico lo
   considera adecuado y la persona se siente lista.

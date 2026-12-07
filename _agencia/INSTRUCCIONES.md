@@ -45,9 +45,12 @@ El encargo completo está en `RUTINA.md` (manda sobre `rutina-diaria.md` y sobre
 
 1. **Nada inventado.** Solo cifras, tiempos y datos que estén en `hechos.md` (con fuente) o en
    `../datos.py` (lo que ya publica la web). Si no está, no se escribe o se dice de forma general.
-2. **Nunca precios** de The Skin Haus (no están definidos) ni rangos de precios del mercado.
+2. **Nunca precios de tratamientos** de The Skin Haus (no están definidos) ni rangos de precios del mercado.
    Si el tema es costo: qué define el valor, qué debería incluir, señales de alerta de lo "muy
    barato", y que el valor exacto se da en la valoración, antes de empezar.
+   **Única excepción (7-dic-2026, dictada por Laura):** la valoración de medicina estética con la Dra. Valeria
+   Enciso cuesta $150.000 y se abona al tratamiento (Pereira). Se puede decir tal cual; no quitarla de la web.
+   Nunca poner otro valor ni nombrar otra ciudad o sede junto a ese valor.
 3. Nunca prometer resultados ni decir "sin riesgo", "sin dolor", "garantizado", "permanente".
    "Todo procedimiento tiene riesgos y los resultados varían en cada persona."
 4. **Nada de antes y después como promesa** (regla del manual de marca). No describir casos ni

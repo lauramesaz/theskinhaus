@@ -46,7 +46,7 @@ ESTETICA = [
          para=["Piel opaca, deshidratada o con textura irregular", "Líneas finas en mejillas, cuello o escote", "Preparar la piel antes de un evento importante"],
          como=("30–40 minutos", "3 sesiones, cada 3–4 semanas; mantenimiento semestral", "Pequeñas pápulas que desaparecen en 24–48 horas"),
          faq=[("¿Me cambia la forma de la cara?", "No. Mejora la calidad de la piel; no aporta volumen."),
-              ("¿Puedo combinarlo con otros tratamientos?", "Sí, suele complementar muy bien la toxina y los bioestimuladores. Lo planeamos juntos."),
+              ("¿Puedo combinarlo con otros tratamientos?", "Sí, suele complementar muy bien la toxina y los <a href=\"bioestimuladores\">bioestimuladores</a>. Lo planeamos juntos."),
               ("¿Hay que cuidarse después?", "Evita maquillaje por 12 horas y sol directo por unos días. Te damos las indicaciones por escrito.")]),
     dict(slug="peelings-medicos", nombre="Peelings médicos", foto="piel",
          linea="Renovar la piel, capa por capa, con criterio médico.",
@@ -229,7 +229,7 @@ SEO = {
     "skinboosters": dict(
         titulo="Skinbooster en Pereira: piel hidratada y luminosa",
         h1="Skinboosters <em>en Pereira</em>",   # 7-nov-2026: Pereira también en el título visible
-        desc="Skinboosters en Pereira: microinyecciones de ácido hialurónico ligero para piel opaca o deshidratada. 3 sesiones cada 3 a 4 semanas, sin cambiar volúmenes.",
+        desc="Skinboosters en Pereira para piel opaca o sin brillo: 3 sesiones cada 3 a 4 semanas, sin cambiar volúmenes. Valoración: $150.000, que se abonan al tratamiento.",   # 7-dic-2026: antes "microinyecciones de ácido hialurónico ligero…"; el título no se toca
         secciones=[
             ("¿Skinbooster o Profhilo?",
              "<p>Profhilo es una de las marcas más conocidas de este tipo de tratamiento. Otros skinboosters combinan ácido hialurónico con vitaminas y aminoácidos. Todos buscan lo mismo: mejorar la calidad de la piel, no cambiar la forma de tu cara.</p>"
@@ -312,13 +312,13 @@ BUSQUEDAS = [
          intro="Con ácido hialurónico podemos definir el contorno, dar un poco de volumen o simplemente hidratar en profundidad. Trabajamos en poca cantidad y respetando la proporción de tu boca con el resto de tu cara.",
          para=["Labios finos o que perdieron volumen con los años", "Contorno poco definido o asimetrías leves", "Labios resecos que quieres hidratar sin agrandar"],
          como=("30–45 minutos", "Una sesión", "Inflamación leve 24–72 horas"),
-         faq=[("¿Cuánto cobran por un relleno de labios en Pereira?", "Depende de la cantidad de producto y de lo que buscamos: hidratar, definir o dar volumen. Te damos el valor exacto en la valoración, antes de empezar."),
+         faq=[("¿Cuánto cobran por un relleno de labios en Pereira?", "Depende de la cantidad de producto y de lo que buscamos: hidratar, definir o dar volumen. Te damos el valor exacto en la valoración, antes de empezar. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
               ("¿Cuánto dura el relleno de labios?", "Varios meses. En los labios suele durar menos que en otras zonas porque es una zona con mucho movimiento. Te damos una referencia según el producto y tu caso."),
               ("¿Se puede revertir?", "Sí. El ácido hialurónico se puede disolver con una enzima (hialuronidasa) si alguna vez fuera necesario."),
               ("¿Se va a notar que me hice algo?", "La idea es que se note que te ves bien, no qué te hiciste. Empezamos con poca cantidad y, si hace falta, completamos después.")],
          titulo="Relleno de labios en Pereira: natural, reversible, 30–45 min",
          h1="Relleno de labios <em>en Pereira</em>",   # 7-nov-2026: Pereira también en el título visible
-         desc="Relleno de labios en Pereira con ácido hialurónico: una sesión de 30 a 45 minutos, inflamación leve 24 a 72 h y es reversible. Te valora la Dra. Enciso.",
+         desc="Relleno de labios en Pereira: natural y reversible, en 30 a 45 minutos. Tu valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona al tratamiento.",   # 7-dic-2026: antes sin el valor de la valoración (busca "labios pereira precio", puesto 3); el título no se toca
          secciones=[
              ("Relleno de labios natural en Pereira",
               "<p>Si lo que te frena es el miedo a que se note, empecemos por ahí. Un relleno de labios no tiene que ser “más boca”. Puede ser solo perfilar el borde, corregir una asimetría leve o devolver hidratación a unos labios que se ven secos.</p>"
@@ -342,7 +342,7 @@ BUSQUEDAS = [
               ("¿Es seguro rellenar las ojeras?", "Es una zona delicada que pide experiencia, poca cantidad y buena técnica. Todo procedimiento tiene riesgos; por eso lo hace un médico después de valorarte.")],
          titulo="Tratamiento de ojeras en Pereira · The Skin Haus",
          h1="Tratamiento de ojeras <em>en Pereira</em>",   # 7-nov-2026: Pereira también en el título visible
-         desc="Tratamiento de ojeras en Pereira: si tu ojera es hundida, el ácido hialurónico suaviza la sombra en 30–45 minutos. Si es pigmento o bolsa, te decimos qué sirve.",
+         desc="Tratamiento de ojeras en Pereira: si es hundida, el ácido hialurónico suaviza la sombra en 30–45 min. Valoración: $150.000, que se abonan al tratamiento.",   # 7-dic-2026: antes "Si es pigmento o bolsa, te decimos qué sirve."; el título no se toca
          secciones=[
              ("¿Qué tipo de ojera tienes?",
               "<ul><li><strong>Hundida.</strong> Un surco entre el párpado y la mejilla que hace sombra. Es la que mejor responde al ácido hialurónico.</li>"
@@ -350,7 +350,8 @@ BUSQUEDAS = [
               "<li><strong>Bolsa.</strong> Un abultamiento debajo del ojo. Rellenar puede empeorarla; a veces la respuesta es una cirugía de párpados y te orientamos.</li></ul>"
               "<p>Muchas personas tienen una mezcla. Por eso la valoración pesa tanto aquí.</p>"),
              ("Por qué preferimos poca cantidad",
-              "<p>La piel debajo del ojo es fina y cualquier exceso se nota. Trabajamos con poco producto, en el plano correcto, y preferimos completar después que pasarnos. El objetivo es que te veas natural, con tus mismos rasgos.</p>"),
+              "<p>La piel debajo del ojo es fina y cualquier exceso se nota. Trabajamos con poco producto, en el plano correcto, y preferimos completar después que pasarnos. El objetivo es que te veas natural, con tus mismos rasgos.</p>"
+              "<p>Y a veces la ojera no se trata solo en la ojera: si el rostro en general se sostiene menos, el plan puede empezar por devolver soporte en el pómulo con <a href=\"acido-hialuronico\">ácido hialurónico</a> o firmeza a la piel con <a href=\"bioestimuladores\">bioestimuladores de colágeno</a>. Lo definimos en la valoración.</p>"),   # 7-dic-2026: enlace a bioestimuladores
          ]),
 
     dict(slug="armonizacion-facial", nombre="Armonización facial", foto="retrato", padre="acido-hialuronico",
@@ -492,7 +493,7 @@ SEO["bioestimuladores"]["secciones"] += [
      "<p>La aplicación toma entre 40 y 60 minutos. Puedes salir con enrojecimiento o sensibilidad por 1 a 3 días, así que mejor no la dejes para la víspera de una fecha importante. Si vienes desde Dosquebradas o Santa Rosa de Cabal, pregunta de una vez cuántas citas son y organizas los viajes.</p>"),
 ]
 SEO["bioestimuladores"]["faq"] += [
-    ("¿Cuánto valen los bioestimuladores de colágeno en Pereira?", "Depende del producto, de la zona y de cuántas sesiones necesite tu piel, que suelen ser de 1 a 3. El valor exacto te lo damos en la valoración, antes de empezar. Pregunta por el plan completo y no solo por la primera sesión."),
+    ("¿Cuánto valen los bioestimuladores de colágeno en Pereira?", "Depende del producto, de la zona y de cuántas sesiones necesite tu piel, que suelen ser de 1 a 3. El valor exacto te lo damos en la valoración, antes de empezar. Pregunta por el plan completo y no solo por la primera sesión. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
     ("¿Dónde ponerse bioestimuladores en Pereira?", "Con un médico que te valore en persona y con un producto con registro INVIMA que puedas verificar. En The Skin Haus te valora la " + _DRA + ", médica estética, en la Torre Médica Oval (consultorio 904), en Pinares."),
 ]
 
@@ -502,26 +503,46 @@ SEO["peelings-medicos"]["secciones"] += [
      "<p>El cielo nublado de Pereira engaña: el protector solar va todos los días, haya sol o no. Y si trabajas de cara al público y no puedes pelarte, dilo en la cita. Hay opciones que casi no se notan.</p>"),
 ]
 SEO["peelings-medicos"]["faq"] += [
-    ("¿Cuánto cuesta una sesión de peeling en Pereira?", "Depende del tipo de peeling y de cuántas sesiones tenga tu serie. Como se elige según tu piel, el valor se da en la valoración, antes de la primera sesión."),
+    ("¿Cuánto cuesta una sesión de peeling en Pereira?", "Depende del tipo de peeling y de cuántas sesiones tenga tu serie. Como se elige según tu piel, el valor se da en la valoración, antes de la primera sesión. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
     ("¿Dónde hacerme un peeling químico en Pereira?", "En un consultorio médico donde valoren tu piel antes de aplicar cualquier ácido. Nosotros estamos en la Torre Médica Oval, consultorio 904, en Pinares, y atendemos también a pacientes de Dosquebradas y Santa Rosa de Cabal."),
 ]
 
 SEO["microagujas"]["faq"] += [
-    ("¿Cuánto vale una sesión de dermapen en Pereira?", "Depende de la zona, de si se combina con activos y de cuántas sesiones necesites; lo habitual son de 3 a 5. Te damos el valor en la valoración, cuando ya sabemos qué queremos mejorar."),
+    ("¿Cuánto vale una sesión de dermapen en Pereira?", "Depende de la zona, de si se combina con activos y de cuántas sesiones necesites; lo habitual son de 3 a 5. Te damos el valor en la valoración, cuando ya sabemos qué queremos mejorar. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
     ("¿Dónde hacerme microagujas en Pereira?", "En The Skin Haus se hacen en consultorio y con material estéril, en la Torre Médica Oval de Pinares. La primera cita es una valoración presencial; si hay acné activo, primero tratamos eso."),
 ]
 
 SEO["skinboosters"]["faq"] += [
-    ("¿Cuánto vale un skinbooster en Pereira?", "El valor depende de la zona y del número de sesiones; el plan habitual son 3, cada 3 a 4 semanas. Lo sabes en la valoración, antes de la primera aplicación."),
+    ("¿Cuánto vale un skinbooster en Pereira?", "El valor depende de la zona y del número de sesiones; el plan habitual son 3, cada 3 a 4 semanas. Lo sabes en la valoración, antes de la primera aplicación. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
 ]
 
 SEO["manchas-y-melasma"]["faq"] += [
-    ("¿Cuánto cuesta un tratamiento de manchas en la cara en Pereira?", "No hay un valor único porque no hay un solo tratamiento: el plan va por etapas y cambia según el tipo de mancha. En la valoración te decimos qué etapas tendría el tuyo y su valor, antes de empezar."),
+    ("¿Cuánto cuesta un tratamiento de manchas en la cara en Pereira?", "No hay un valor único porque no hay un solo tratamiento: el plan va por etapas y cambia según el tipo de mancha. En la valoración te decimos qué etapas tendría el tuyo y su valor, antes de empezar. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
 ]
 
 next(b for b in BUSQUEDAS if b["slug"] == "tratamiento-de-ojeras")["faq"] += [
-    ("¿Cuánto cuesta el tratamiento de ojeras en Pereira?", "Depende del tipo de ojera y de cuánto producto haga falta, y en ojeras preferimos poca cantidad. El valor exacto se da en la valoración, después de mirar tu ojera y antes de empezar."),
+    ("¿Cuánto cuesta el tratamiento de ojeras en Pereira?", "Depende del tipo de ojera y de cuánto producto haga falta, y en ojeras preferimos poca cantidad. El valor exacto se da en la valoración, después de mirar tu ojera y antes de empezar. La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
 ]
+
+# ---------------------------------------------------------------- bioestimuladores (7-dic-2026)
+# Bing nos pone 2.º en "bioestimuladores pereira" y la competencia en Google gana con preguntas. Solo datos de
+# _agencia/hechos.md y de esta misma página: semanas 6 a 8, 1 a 3 sesiones cada 4 a 8 semanas, 1 a 3 días de
+# enrojecimiento, cara, cuello y cuerpo, flacidez leve o moderada. Sin marcas nuevas ni promesas.
+SEO["bioestimuladores"]["faq"] += [
+    ("¿Los bioestimuladores sirven para el cuello o el cuerpo?", "Sí. Además de la cara, se usan en el cuello y en algunas zonas del cuerpo cuando la flacidez es leve o moderada. Cuántas sesiones necesita cada zona lo definimos en la valoración, al ver tu piel."),
+    ("¿Puedo combinar bioestimuladores con toxina botulínica o ácido hialurónico?", "Sí, y es frecuente. Cada uno hace algo distinto: la <a href=\"toxina-botulinica\">toxina botulínica</a> relaja las líneas de expresión, el <a href=\"acido-hialuronico\">ácido hialurónico</a> devuelve soporte en una zona y el bioestimulador mejora la firmeza de la piel. Se planean por etapas, para que cada uno se note y no se encimen."),
+    ("¿Me alcanza para una fecha especial, como un matrimonio o diciembre?", "Depende de cuánto falte. Los cambios se empiezan a notar hacia la semana 6 a 8, las sesiones van separadas de 4 a 8 semanas y después de cada una puede haber enrojecimiento de 1 a 3 días. Si la fecha está cerca, en la valoración te decimos qué sí alcanza a verse a tiempo."),
+    ("¿Sirven si la flacidez es marcada?", "Están pensados para la flacidez leve o moderada. Si es marcada, ningún inyectable reemplaza una cirugía, y te lo decimos con claridad en la valoración."),
+]
+SEO["skinboosters"]["faq"] += [
+    ("¿Skinbooster o bioestimulador de colágeno?", "Hacen cosas distintas. El skinbooster hidrata y le devuelve brillo a la piel. El <a href=\"bioestimuladores\">bioestimulador de colágeno</a> trabaja la firmeza cuando la piel se ve más delgada o se sostiene menos. Si tienes las dos cosas, se pueden combinar en un mismo plan."),
+]
+next(b for b in BUSQUEDAS if b["slug"] == "relleno-de-labios")["faq"] += [
+    ("¿Y si lo que me preocupa es la piel alrededor de la boca?", "Las líneas finas alrededor de los labios muchas veces no se tratan con más volumen. Para la calidad de la piel están los <a href=\"skinboosters\">skinboosters</a>, y si la piel se ve más delgada o menos firme, los <a href=\"bioestimuladores\">bioestimuladores de colágeno</a>. En la valoración miramos la boca completa y te decimos qué conviene."),
+]
+# preguntas que entraron el 7-dic-2026: /preguntas-frecuentes (congelada hasta el 20-dic) no las muestra todavía
+PREGUNTAS_7DIC = {q for q, _ in SEO["bioestimuladores"]["faq"][-4:] + SEO["skinboosters"]["faq"][-1:]
+                  + next(b for b in BUSQUEDAS if b["slug"] == "relleno-de-labios")["faq"][-1:]}
 
 # Eco-doppler venoso (vascular): Search Console 11-oct a 7-nov, 58 apariciones, puesto 8,4, 0 clics. Título y
 # descripción quedan como el 9-nov (se están midiendo); aquí solo se suma lectura y preguntas con lo que la ficha ya dice.
@@ -554,7 +575,16 @@ VALORACION_TRAER = [
     "Si estás embarazada o lactando, cuéntanoslo",
     "Tus preguntas anotadas en el celular",
 ]
-VALORACION_FAQ = PREGUNTAS_GENERALES + [
+# 7-dic-2026: valor de la valoración de medicina estética en Pereira, dictado por Laura (20, 24 y 30-nov-2026):
+# $150.000 que se abonan al tratamiento. Solo Pereira: nunca poner aquí el valor ni el nombre de otra ciudad.
+# Va en las páginas que venden (CON_PRECIO) y en /valoracion. PREGUNTAS_GENERALES[0] no se toca porque la usa
+# /preguntas-frecuentes, congelada hasta el 20-dic-2026 (respuestas_ia.py); ese día se puede cambiar allá también.
+FRASE_PRECIO_FAQ = " La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."   # va al final de las preguntas de precio
+VALORACION_PRECIO = "Tu valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."
+COSTO_VALORACION = ("¿La valoración tiene costo?", "Sí. La valoración de medicina estética con la Dra. Valeria Enciso cuesta $150.000 y ese valor se abona a tu tratamiento. En la cita revisamos tu caso y definimos un plan, sin compromiso de hacerte ningún tratamiento. Si tu consulta es de medicina vascular, te confirmamos el valor al agendar.")
+CON_PRECIO = ["bioestimuladores", "skinboosters", "peelings-medicos", "microagujas", "manchas-y-melasma",
+              "relleno-de-labios", "tratamiento-de-ojeras", "hiperhidrosis", "cicatrices-de-acne"]
+VALORACION_FAQ = [COSTO_VALORACION] + PREGUNTAS_GENERALES[1:] + [
     ("¿La valoración es presencial?", "Sí. Por WhatsApp te ayudamos a agendar y resolvemos dudas generales, pero el diagnóstico y el plan se hacen en persona, en la Torre Médica Oval de Pereira."),
     ("¿Cuánto dura la valoración?", "Lo suficiente para escucharte y examinarte sin afán. Si decides hacerte el tratamiento el mismo día, la cita se alarga lo que dure ese tratamiento."),
 ]
