@@ -413,7 +413,8 @@ def medica_ld():
             "name": MEDICA_ESTETICA["nombre"], "alternateName": "Valeria Enciso",
             "description": "Médica estética de The Skin Haus, en la Torre Médica Oval de Pereira.", "jobTitle": MEDICA_ESTETICA["titulo"],
             "address": CLINICA_LD["address"], "telephone": TELEFONO_VISIBLE, "areaServed": CLINICA_LD["areaServed"],
-            "sameAs": ["https://www.instagram.com/dra.valeriaenciso/"],   # 29-nov-2026: su Instagram real (el que atiende los DM de Pereira)
+            "sameAs": ["https://www.instagram.com/dra.valeriaenciso/",   # 29-nov-2026: su Instagram real (el que atiende los DM de Pereira)
+                       "https://noon.clinic/especialistas#valeria-enciso"],   # 7-dic-2026: la misma médica en noon (Medellín); noon apunta aquí como su página principal
             "image": DOMINIO + "/" + MEDICA_ESTETICA["foto"] + ".jpg", "url": DOMINIO + "/" + MEDICA_ESTETICA["slug"],
             "knowsAbout": ["Medicina estética"] + [t["nombre"] for t in ESTETICA + BUSQUEDAS],   # sin medicalSpecialty: no es dermatóloga y schema.org no tiene "medicina estética"
             "worksFor": {"@id": DOMINIO + "/#clinica"}}
