@@ -103,6 +103,10 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 - 2026-11-03 · 1 Redactor · Subtítulos de plantilla con la misma secuencia de un hermano (bioestimuladores) · "Lo que la combinación no resuelve / Antes de juntar…, verifica / Qué hacer esta semana" → títulos propios del tema: "Hasta dónde llega la combinación", "Dos productos, dos registros del INVIMA".
 - 2026-11-03 · 1 Redactor · Descripción con fórmula ya multada e intro que repite la entrada · "Cuándo juntarlos y cuándo separarlos" + "Se puede, y a veces conviene." → "Pueden ir en cualquier orden, según un consenso de especialistas."
 
+- 2026-12-09 · 1 Redactor (profhilo-o-skinbooster) · Entrada del esquema "te hablaron de X, otra de Y, nadie te explicó, no hay un duelo" y generalización sin respaldo "Un menú con tres nombres y tres precios… casi nunca lo es" · Abre con lo que buscaba la lectora y di solo lo que sabes: "Buscabas algo para la piel opaca. Una clínica te habló de Profhilo, otra de skinbooster."
+- 2026-12-09 · 1 Redactor (profhilo-o-skinbooster) · Muletillas de transición repetidas ("Por eso…" tres veces, "Todos apuntan/terminan en lo mismo", "Hagamos la cuenta", "Ese es su límite") · Quita el conector y deja que la frase siguiente se sostenga sola.
+- 2026-12-09 · 1 Redactor (profhilo-o-skinbooster) · Instrucción vaga como consejo ("mira qué te explica y qué te pide decidir") · Dila concreta: "fíjate si te explica por qué o solo te pide que escojas."
+
 ## Resueltas
 
 - 2026-11-03 · 1 Redactor · Intro y descripción con fórmulas de hermanos · "El efecto no se va de un día para otro. Cómo leer…, por qué… y por qué…" (calco de bioestimuladores) → "La línea que vuelve a asomar al levantar las cejas es una pista, no una urgencia."
