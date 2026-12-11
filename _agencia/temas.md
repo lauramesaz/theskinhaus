@@ -6,8 +6,7 @@ debe enlazar en el primer tercio (y al que NO le puede robar la keyword).
 
 ## Prioridad del plan (naziseo, desde el 11-dic-2026)
 
-1. **Solo Pereira** (y Dosquebradas, Santa Rosa) hasta que Laura decida el reparto de tratamientos con noon y la dirección
-   en Medellín (T12). No escribir nada con "Medellín" en el título ni en la búsqueda principal.
+1. **Solo Pereira** (y Dosquebradas, Santa Rosa) hasta que salgan sus páginas propias de Medellín (T12, enero). No escribir nada con "Medellín" en el título ni en la búsqueda principal.
 2. **Medicamentos con fórmula (Res. 1896/2023):** en artículos nuevos, título, H1, H2, botones y descripción dicen
    "toxina botulínica", nunca "bótox" ni otra marca. La palabra "bótox" puede aparecer solo dentro del texto para explicar
    que es el nombre comercial. La fila 66 se escribe como "Cómo actúa la toxina botulínica en la cara".
