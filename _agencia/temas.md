@@ -4,6 +4,16 @@ Estados: `pendiente` · `en curso` · `publicado AAAA-MM-DD` · `en pausa (motiv
 Orden: de arriba hacia abajo. La columna "Página dueña" es el tratamiento al que el artículo
 debe enlazar en el primer tercio (y al que NO le puede robar la keyword).
 
+## Prioridad del plan (naziseo, desde el 11-dic-2026)
+
+1. **Solo Pereira** (y Dosquebradas, Santa Rosa) hasta que Laura decida el reparto de tratamientos con noon y la dirección
+   en Medellín (T12). No escribir nada con "Medellín" en el título ni en la búsqueda principal.
+2. **Medicamentos con fórmula (Res. 1896/2023):** en artículos nuevos, título, H1, H2, botones y descripción dicen
+   "toxina botulínica", nunca "bótox" ni otra marca. La palabra "bótox" puede aparecer solo dentro del texto para explicar
+   que es el nombre comercial. La fila 66 se escribe como "Cómo actúa la toxina botulínica en la cara".
+3. **Velocidad:** borrador, verificación y publicación en 2 minutos no es una revisión. El Verificador y el Policía humanizador
+   dejan su informe escrito (con las fuentes abiertas) antes del commit `blog:`. naziseo revisa cada pieza con un Inspector.
+
 ## Artículos que explican (desde el 7-dic-2026, van PRIMERO · receta en RUTINA.md "RECETA COPILOT")
 
 Por qué: Copilot (la IA de Bing) citó 125 veces en 6 días los artículos que EXPLICAN de Seravena y 0 veces a The Skin Haus,
