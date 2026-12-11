@@ -200,3 +200,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
   (contar 2 semanas antes del evento, qué preguntar, qué anotar).
 - 2026-10-19 · 1 Redactor · Muletillas prohibidas de §4 (2 de 3) · "Es importante tener en
   cuenta", "Es importante recordar", "no solo puede significar… sino también".
+- 2026-12-11 · Redactor · melasma-tratamiento-mas-efectivo · El mismo dato dicho dos veces en FAQ distintas con casi las mismas palabras ("condición crónica: se controla y mejora, pero necesita mantenimiento") · Darle a cada pregunta su ángulo: "Porque es crónico: se controla, no se borra para siempre."
+- 2026-12-11 · Redactor · melasma-tratamiento-mas-efectivo · La misma fuente atribuida con "Según…" en tres frases seguidas y un conector que no se sigue ("Por eso preferimos avanzar despacio" tras el plazo) · Atribuir una vez por párrafo y conectar con lo que sí sigue.
+- 2026-12-11 · Redactor · melasma-tratamiento-mas-efectivo · El bloque de valoración calcado del folleto reapareció tras la multa del 22-nov ("no te compromete a hacerte ningún tratamiento") · Decirlo con otras palabras: "pedirla no te obliga a empezar un tratamiento".

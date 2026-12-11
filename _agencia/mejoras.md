@@ -58,6 +58,8 @@ el título, la descripción ni el texto de esas 8 páginas (para medir).
    quitar el filtro `_como_antes_del_7dic` en `build.py`. Nunca junto a otra ciudad ni otro valor.
 3. NO quitar marcas (bótox, Sculptra, Radiesse, Profhilo): son búsquedas reales del blog; eso lo decide Laura.
 
+- [mejorada 2026-12-11 · actualización de artículo viejo: dato AAD (3 a 12 meses, diagnóstico), FAQ sin 'dermatología', mantenimiento con respaldo, enlaces a que-es-el-melasma y cuanto-cuesta-tratar-las-manchas] /blog/melasma-tratamiento-mas-efectivo · libre desde 2027-01-01
+
 ## Si ninguna está libre: día de enlaces
 
 Toma un artículo publicado que tenga apariciones en Google (mira la última foto de `search-console.md`) y súmale
