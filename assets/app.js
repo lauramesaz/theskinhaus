@@ -141,7 +141,8 @@
     var txt = 'Hola, soy ' + d.get('nombre') + '. Quiero agendar una valoración en The Skin Haus.' +
       (d.get('interes') ? '\nMe interesa: ' + d.get('interes') : '') +
       (d.get('mensaje') ? '\n' + d.get('mensaje') : '') +
-      (vieneDe ? '\nVengo de la página: ' + vieneDe : '');
+      (vieneDe ? '\nVengo de la página: ' + vieneDe : '') +
+      (window.SH_REF ? ' (ref. ' + window.SH_REF + ')' : '');   // 14-dic-2026: código de la página
     window.open('https://wa.me/' + form.dataset.wa + '?text=' + encodeURIComponent(txt), '_blank', 'noopener');
   });
 })();

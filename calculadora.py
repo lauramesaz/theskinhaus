@@ -51,6 +51,9 @@ def generar(ctx):
     """ctx = globals() de build.py (DOMINIO, CLINICA_LD, migas_ld, faq_ld, blog)."""
     dominio = ctx["DOMINIO"]
     html = open(os.path.join(AQUI, "tu-fecha.html"), encoding="utf-8").read()
+    # 14-dic-2026: tu-fecha.html ya trae su código de WhatsApp (codigos_wa.py): se quita para que esta página lleve el suyo
+    import codigos_wa
+    html = re.sub(r"<script>window\.SH_REF=.*?</script>\n?", "", codigos_wa.QUITAR.sub("", html), flags=re.S)
 
     def cambia(viejo, nuevo, veces=1, que=""):
         nonlocal html

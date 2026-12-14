@@ -6,6 +6,7 @@ from urllib.parse import quote
 from datos import *
 from ampliacion import NOSOTROS_TEXTO, VALORACION_TEXTO   # 27-oct-2026: páginas más completas
 import blog
+import codigos_wa
 import calculadora   # /cuando-repetir (9-nov-2026): calculadora permanente, armada desde tu-fecha.html
 from respuestas_ia import EN_CORTO, EN_CORTO_FECHA, PREGUNTA_DE, FAQ_NUEVAS, FAQ_H2   # 29-nov-2026: bloques "En corto" para la IA
 
@@ -1208,7 +1209,8 @@ def huella(html):
         partes += [l for l in m.group(1).split("\n") if 'class="rejilla-blog"' not in l]
     # 9-nov-2026 (ronda 3): tampoco cuentan los datos técnicos de las fotos (srcset, sizes, ancho y alto): no cambian
     # lo que la página dice ni lo que se ve.
-    return re.sub(r'(?<=<img )([^>]*)', lambda g: re.sub(r' (?:srcset|sizes|width|height)="[^"]*"', "", g.group(1)), "\n".join(partes))
+    # 14-dic-2026: tampoco cuenta el código de página del WhatsApp "(ref. SH-XXX)" (codigos_wa.py)
+    return codigos_wa.QUITAR.sub("", re.sub(r'(?<=<img )([^>]*)', lambda g: re.sub(r' (?:srcset|sizes|width|height)="[^"]*"', "", g.group(1)), "\n".join(partes)))
 
 
 def fechas_reales(archivos):
@@ -1444,4 +1446,7 @@ if __name__ == "__main__":
     extras()
     import guia_whatsapp  # página interna /equipo (guía de ventas por WhatsApp, clave 111, noindex)
     guia_whatsapp.generar()
+    # 14-dic-2026: código de página al final de cada mensaje de WhatsApp (codigos_wa.py)
+    _cw = codigos_wa.poner(AQUI, {a["slug"]: a.get("madre", "") for a in blog.cargar()})
+    print("códigos de WhatsApp:", len(_cw), "códigos en", sum(len(v) for v in _cw.values()), "páginas")
     print("listo:", 7 + len(TODOS) + len(BUSQUEDAS), "páginas (+ 404 y reseña) +", n_blog, "artículos del blog")
