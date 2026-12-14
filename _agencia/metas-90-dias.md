@@ -35,6 +35,7 @@ A Laura le llegan solo 3 cifras: **clics sin marca**, **búsquedas de Pereira en
 
 | Lunes | Clics sin marca | Clics de marca | Apariciones | Fijas en 1.ª página (API) | Reseñas | Páginas en Google | Nota |
 |---|---|---|---|---|---|---|---|
+| 14-dic | 6 | 0 | 1.299 | 0 de 15 (1 con datos) | 0 (último dato) | 70 de 73 | Clics sin marca bajan (9 a 6) con apariciones casi iguales (1.317 a 1.299); ventana 15-nov a 12-dic |
 | 7-dic | 9 | 1 | 1.317 | 0 de 15 (2 con datos) | 0 (último dato) | 68 de 70 | Clics sin marca bajan (13 a 9) con apariciones que suben (1.185 a 1.317); ventana 8-nov a 5-dic |
 | 30-nov | 13 | 1 | 1.185 | 0 de 15 (2 con datos) | 0 (último dato) | 62 de 64 | Apariciones suben (1.046 a 1.185) con clics sin marca iguales (13); ventana 1 a 28-nov |
 | 23-nov | 13 | 1 | 1.046 | 0 de 15 (2 con datos) | 0 (último dato) | 59 de 61 | Apariciones suben (887 a 1.046); clics sin marca casi igual (14 a 13) |
