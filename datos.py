@@ -104,15 +104,17 @@ VASCULAR = [
     dict(slug="eco-doppler-venoso", nombre="Eco-doppler venoso", foto="vascular",
          h1="Eco-doppler venoso <em>en Pereira</em>",   # 7-nov-2026: Pereira también en el título visible
          # 9-nov-2026 (Search Console: 58 apariciones, puesto 8, 0 clics): título y descripción propios, con lo que la ficha ya afirma
-         titulo="Eco-doppler venoso en Pereira: examen de 30 a 40 minutos",
-         desc="Eco-doppler venoso en Pereira: ecografía de las venas de las piernas, sin ayunas, en 30 a 40 minutos. Sales con el mapa venoso y la explicación del médico.",
+         # 15-dic-2026 (T37, Search Console 16-nov a 13-dic: 82 apariciones, puesto 22,6; ya trae "precio de un doppler venoso"
+         # y "donde hacen doppler venoso"): título y descripción con dónde y valor. El valor NO está publicado: se confirma por WhatsApp.
+         titulo="Eco-doppler venoso en Pereira: cómo es, dónde y cómo pedirlo",
+         desc="Una ecografía de las venas de las piernas para saber de dónde vienen las várices. 30 a 40 min, sin ayunas, en la Torre Médica Oval de Pereira.",
          linea="Ver cómo circula tu sangre antes de decidir nada.",
          intro="Una ecografía que muestra en tiempo real cómo funcionan las venas de tus piernas: si las válvulas cierran bien, dónde hay reflujo y cuál es el origen de las várices o arañitas. Es el mapa para un tratamiento acertado.",
          para=["Antes de tratar arañitas o várices", "Pesadez, hinchazón o dolor en piernas", "Seguimiento después de un tratamiento vascular"],
          como=("30–40 minutos", "Un examen", "Sin preparación ni recuperación"),
-         faq=[("¿Duele?", "No. Es una ecografía con gel; solo sentirás la presión suave del transductor."),
+         faq=[("¿Duele?", "Es una ecografía: no lleva agujas ni radiación. Lo que se siente es el gel sobre la piel y la presión suave del transductor."),
               ("¿Tengo que ir en ayunas?", "No. Ven con ropa cómoda que permita descubrir las piernas."),
-              ("¿Me entregan resultado?", "Sí, con el mapa venoso y la explicación del médico en la misma cita.")]),
+              ("¿Me entregan resultado?", "Sí, en la misma cita: sales con tu mapa venoso y sabiendo qué sigue.")]),
     dict(slug="cuperosis-y-rojeces", nombre="Cuperosis y rojeces", foto="retrato",
          h1="Cuperosis y rojeces: <em>tratamiento en Pereira</em>",   # 7-nov-2026: Pereira también en el título visible
          linea="Donde la piel y los vasos se encuentran.",
@@ -544,23 +546,68 @@ next(b for b in BUSQUEDAS if b["slug"] == "relleno-de-labios")["faq"] += [
 PREGUNTAS_7DIC = {q for q, _ in SEO["bioestimuladores"]["faq"][-4:] + SEO["skinboosters"]["faq"][-1:]
                   + next(b for b in BUSQUEDAS if b["slug"] == "relleno-de-labios")["faq"][-1:]}
 
-# Eco-doppler venoso (vascular): Search Console 11-oct a 7-nov, 58 apariciones, puesto 8,4, 0 clics. Título y
-# descripción quedan como el 9-nov (se están midiendo); aquí solo se suma lectura y preguntas con lo que la ficha ya dice.
+# Eco-doppler venoso (vascular): Search Console 11-oct a 7-nov, 58 apariciones, puesto 8,4, 0 clics.
+# 15-dic-2026 (T37, Search Console 16-nov a 13-dic: 82 apariciones, puesto 22,6): la página responde arriba qué es, quién
+# lo hace y cómo pedirlo; suma paso a paso, preparación, qué pasa después y señales de alarma, cada dato de salud con su
+# fuente. Tiempos (30-40 min, sin ayunas, mapa venoso en la misma cita): los que la página ya publicaba. Precio: no hay
+# cifra publicada, se confirma por WhatsApp. Médico: el que ya figura en la web (MEDICO_VASCULAR), sin "Revisado por".
+_F = ' target="_blank" rel="noopener"'
+F_DOPPLER = "https://medlineplus.gov/spanish/pruebas-de-laboratorio/ecografia-doppler/"      # MedlinePlus: ecografía Doppler
+F_TVP = "https://medlineplus.gov/spanish/ency/article/000156.htm"                             # MedlinePlus: trombosis venosa profunda
+F_VARICES = "https://medlineplus.gov/spanish/ency/article/001109.htm"                         # MedlinePlus: venas varicosas
+F_CONSENSO = "https://www.scielo.org.ar/scielo.php?script=sci_arttext&amp;pid=S1852-99922015000200003"  # Rev Argent Radiol 2015 (Berardi y Ciccioli)
+F_GUIA = "https://doi.org/10.1016/j.jvsv.2022.09.004"                                         # guías SVS/AVF/AVLS de várices, parte I (2022)
 _ECO = next(t for t in VASCULAR if t["slug"] == "eco-doppler-venoso")
+_ECO["sub_hero"] = ("Es una ecografía de las venas de tus piernas: muestra si la sangre circula bien y de dónde vienen las várices "
+                    "o las arañitas. En The Skin Haus la medicina vascular está a cargo del Dr. José David Puerta Rojas.")
+_ECO["boton_hero"] = "Pide tu eco-doppler por WhatsApp"
+_ECO["aviso_hero"] = "Sin ayunas · 30 a 40 minutos · El valor te lo confirmamos por WhatsApp antes de agendar."
+_ECO["autor"] = "Texto: The Skin Haus · Actualizado el 15 de diciembre de 2026."
 _ECO["secciones"] = [
-    ("Cuándo conviene un eco-doppler venoso",
-     "<p>Antes de tratar <a href=\"aranitas-vasculares\">arañitas</a> o <a href=\"varices\">várices</a>, para saber de dónde vienen. También si sientes pesadez, hinchazón o dolor en las piernas, o como seguimiento después de un tratamiento vascular.</p>"
-     "<p>El examen muestra en tiempo real si las válvulas de las venas cierran bien y dónde hay reflujo. Con ese mapa se decide qué tratar y qué no.</p>"),
-    ("Cómo es el examen en Pereira",
-     "<p>Es una ecografía con gel sobre las piernas. Solo sientes la presión suave del transductor. Dura entre 30 y 40 minutos y no pide ayuno ni preparación: ven con ropa cómoda que permita descubrir las piernas.</p>"
-     "<p>Se hace en The Skin Haus, en la Torre Médica Oval (consultorio 904), en Pinares. En la misma cita sales con el mapa venoso y la explicación del médico, y sigues con tu día.</p>"),
+    ("Para qué sirve un eco-doppler venoso",
+     "<p>Te salieron venitas nuevas, las piernas te pesan al final del día o ya te dijeron que tienes várices. La pregunta de fondo es la misma: qué está pasando por dentro.</p>"
+     "<p>El eco-doppler responde eso. Usa ondas de sonido para mostrar qué tan bien circula la sangre por las venas y, en las piernas, ayuda a diagnosticar várices y coágulos, según <a class=\"subrayado\" href=\"" + F_DOPPLER + "\"" + _F + ">MedlinePlus</a>, de la Biblioteca Nacional de Medicina de Estados Unidos.</p>"
+     "<p>Por eso va antes de tratar <a href=\"aranitas-vasculares\">arañitas</a> o <a href=\"varices\">várices</a>. Las guías de las sociedades vasculares de Estados Unidos lo recomiendan como el examen para estudiar el reflujo en las venas de las piernas (<a class=\"subrayado\" href=\"" + F_GUIA + "\"" + _F + ">SVS, AVF y AVLS, 2022</a>).</p>"
+     "<p>Preferimos mirar primero y tratar después: así el tratamiento apunta a la causa y no solo a lo que se ve.</p>"),
+    ("Cómo es el examen, paso a paso",
+     "<ol><li><strong>Descubres las piernas.</strong> Te quitas la ropa de la zona que se va a examinar.</li>"
+     "<li><strong>Gel y transductor.</strong> Se pone un gel sobre la piel y se desliza el transductor, un aparato parecido a una varita. Puede que escuches el sonido de la sangre al pasar.</li>"
+     "<li><strong>Una parte se hace de pie.</strong> Para buscar insuficiencia venosa, el consenso de especialistas indica examinar de pie y hacer maniobras, como apretar la pantorrilla o pedirte que pujes, para ver si la sangre se devuelve (<a class=\"subrayado\" href=\"" + F_CONSENSO + "\"" + _F + ">Revista Argentina de Radiología, 2015</a>).</li>"
+     "<li><strong>Se revisa toda la pierna.</strong> Las de la superficie (las safenas), las profundas y las perforantes, que unen unas con otras.</li>"
+     "<li><strong>Sin agujas ni radiación.</strong> No necesita recuperación: sigues con tu día.</li></ol>"),
+    ("Cómo prepararte",
+     "<ul><li>No necesitas ayuno.</li>"
+     "<li>Ven con ropa cómoda que permita descubrir las piernas. Una falda o un short es más práctico que un jean ajustado.</li>"
+     "<li>Si tienes una ecografía anterior de las piernas, tráela.</li></ul>"
+     "<p>Si en tu caso hace falta algo más, te lo decimos por WhatsApp al agendar.</p>"),
+    ("Qué pasa después: el resultado y tu plan",
+     "<p>En la misma cita sales con tu mapa venoso: un dibujo de tus piernas que marca dónde hay reflujo y desde dónde empieza, como propone el <a class=\"subrayado\" href=\"" + F_CONSENSO + "\"" + _F + ">consenso de especialistas</a> para el informe.</p>"
+     "<p>Con ese mapa hay tres caminos:</p>"
+     "<ul><li><strong>Las venas funcionan bien.</strong> Un resultado normal significa que la sangre circula de forma sana por las venas examinadas (<a class=\"subrayado\" href=\"" + F_DOPPLER + "\"" + _F + ">MedlinePlus</a>). También es una respuesta.</li>"
+     "<li><strong>Arañitas sin un problema de fondo.</strong> Se pueden tratar con escleroterapia, que consiste en inyectar en la vena una solución que la endurece hasta que desaparece (<a class=\"subrayado\" href=\"" + F_VARICES + "\"" + _F + ">MedlinePlus</a>). Así es la <a href=\"aranitas-vasculares\">escleroterapia para arañitas en Pereira</a>.</li>"
+     "<li><strong>Reflujo en venas más grandes.</strong> Ahí el plan va por el <a href=\"varices\">tratamiento de las várices</a>. Para esas existen procedimientos con láser o radiofrecuencia (<a class=\"subrayado\" href=\"" + F_VARICES + "\"" + _F + ">MedlinePlus</a>).</li></ul>"
+     "<p>Si algo puede esperar, te lo decimos con la misma claridad que si no puede.</p>"),
+    ("Cuándo no esperar a la cita",
+     "<p>Un eco-doppler programado sirve para estudiar várices y arañitas. Estas señales no deben esperar turno:</p>"
+     "<ul><li><strong>Una sola pierna hinchada y dolorosa, con la piel caliente o enrojecida.</strong> Pueden ser síntomas de un coágulo (trombosis venosa profunda): busca atención médica pronto (<a class=\"subrayado\" href=\"" + F_TVP + "\"" + _F + ">MedlinePlus</a>).</li>"
+     "<li><strong>Dolor en el pecho o dificultad para respirar</strong>, sobre todo si además tienes la pierna así: ve a urgencias (<a class=\"subrayado\" href=\"" + F_TVP + "\"" + _F + ">MedlinePlus</a>).</li>"
+     "<li><strong>Várices que de pronto duelen o se hinchan mucho, fiebre o enrojecimiento de la pierna, o una herida que no sana.</strong> Consulta con tu médico (<a class=\"subrayado\" href=\"" + F_VARICES + "\"" + _F + ">MedlinePlus</a>).</li></ul>"),
+    ("Cuánto cuesta y cómo pedirlo",
+     "<p>El valor no está publicado en la web: te lo confirmamos por WhatsApp antes de agendar, con lo que incluye la cita: el examen, el mapa venoso y la explicación del médico.</p>"
+     "<p>Para pedirlo, escríbenos por WhatsApp al " + TELEFONO_VISIBLE + " o usa el botón de esta página. Se hace en la Torre Médica Oval, consultorio 904, en Pinares.</p>"),
 ]
 _ECO["faq"] += [
-    ("¿Para qué sirve el eco-doppler venoso?", "Para ver cómo funcionan las venas de tus piernas: si las válvulas cierran bien, dónde hay reflujo y cuál es el origen de las várices o las arañitas. Es el mapa con el que se decide el tratamiento."),
+    ("¿Para qué sirve el eco-doppler venoso?", "Para saber si tus várices o arañitas vienen de una vena que no cierra bien y, si es así, desde dónde. Con eso se elige el tratamiento."),
     ("¿Cuánto dura un eco-doppler venoso?", "Entre 30 y 40 minutos. No necesita preparación ni recuperación."),
     ("¿Dónde hacerme un eco-doppler venoso en Pereira?", "En The Skin Haus, en la Torre Médica Oval (consultorio 904), en Pinares. La medicina vascular está a cargo del Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular."),
-    ("¿Cuánto cuesta un eco-doppler venoso particular en Pereira?", "El valor te lo confirmamos por WhatsApp al agendar. Incluye el mapa venoso y la explicación del médico en la misma cita."),
+    ("¿Cuánto cuesta un eco-doppler venoso particular en Pereira?", "No está publicado en la web. Te lo confirmamos por WhatsApp antes de agendar. Incluye el mapa venoso y la explicación del médico en la misma cita."),
 ]
+
+# 15-dic-2026 (T37): las páginas hermanas enlazan al eco-doppler con texto que dice qué es.
+_ARA = next(t for t in VASCULAR if t["slug"] == "aranitas-vasculares")
+_ARA["faq"][0] = ("¿Por qué necesito una ecografía antes?", "Porque muchas arañitas son la señal visible de un problema venoso más profundo, y el <a href=\"eco-doppler-venoso\">eco-doppler venoso</a> muestra si lo hay. Si no se trata la causa, vuelven.")
+_VAR = next(t for t in VASCULAR if t["slug"] == "varices")
+_VAR["faq"].append(("¿Qué examen necesito antes de tratar las várices?", "Un <a href=\"eco-doppler-venoso\">eco-doppler venoso</a>, la ecografía de las venas de las piernas. Muestra si las válvulas cierran bien y dónde hay reflujo, y con ese mapa se decide la técnica. No pide ayuno."))
 
 # página de valoración
 VALORACION_PASOS = [

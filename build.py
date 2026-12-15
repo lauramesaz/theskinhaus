@@ -423,7 +423,14 @@ def medica_ld():
             "worksFor": {"@id": DOMINIO + "/#clinica"}}
 
 
-def vascular_ld():
+def vascular_ld(sin_otra_marca=False):
+    """sin_otra_marca (15-dic-2026): sin perfiles externos (el de la otra clínica y el de Doctoralia mezclan empresas).
+    Lo usan /medicina-vascular y /eco-doppler-venoso; /nosotros (congelada hasta el 20-dic) sigue como estaba."""
+    if sin_otra_marca:
+        return {"@context": "https://schema.org", "@type": "Physician", "name": MEDICO_VASCULAR["nombre"],
+                "description": MEDICO_VASCULAR["titulo"], "medicalSpecialty": "Cardiovascular",
+                "url": DOMINIO + "/medicina-vascular",
+                "worksFor": {"@id": DOMINIO + "/#clinica"}}
     return {"@context": "https://schema.org", "@type": "Physician", "name": MEDICO_VASCULAR["nombre"],
             "description": MEDICO_VASCULAR["titulo"], "medicalSpecialty": "Cardiovascular",
             "url": MEDICO_VASCULAR["perfil"], "sameAs": [MEDICO_VASCULAR["perfil"], MEDICO_VASCULAR["doctoralia"]],
@@ -745,17 +752,18 @@ def paginas_especialidad():
     especialidad("medicina-vascular", "Medicina vascular · Pereira", "Piernas ligeras, <em>decisiones claras.</em>",
                  "Diagnóstico y tratamiento de arañitas, várices y rojeces con técnicas mínimamente invasivas y ambulatorias.",
                  "vascular", "piel", VASCULAR, "Vascular",
-                 "Lo que la piel muestra, <em>la circulación lo explica.</em>", "Muchas arañitas y várices son la señal visible de una insuficiencia venosa. Por eso empezamos con un eco-doppler: para tratar la causa y no solo lo que se ve.",
+                 "Lo que la piel muestra, <em>la circulación lo explica.</em>", "Muchas arañitas y várices son la señal visible de una insuficiencia venosa. Por eso empezamos con un <a class=\"subrayado\" href=\"eco-doppler-venoso\">eco-doppler venoso</a>: para tratar la causa y no solo lo que se ve.",
                  "Medicina vascular en Pereira · Arañitas y várices · The Skin Haus",
                  "Tratamiento de arañitas vasculares, várices, eco-doppler venoso y cuperosis en Pereira. Técnicas mínimamente invasivas y valoración médica.",
                  extra='''<section class="bloque"><div class="caja centro"><p class="ceja rev">Señales para consultar</p><h2 class="rev" style="margin-top:22px">Tus piernas <em>te avisan.</em></h2>
 <div class="chips grandes rev" style="justify-content:center;margin-top:50px">%s</div></div></section>
 <section class="bloque" style="padding-top:0"><div class="isla" style="padding:clamp(70px,9vw,120px) 0"><div class="caja centro">
   <p class="ceja rev">Tu especialista</p><h2 class="rev" style="margin-top:22px">%s</h2>
-  <p class="sub rev" style="margin-top:20px">%s. Atiende medicina vascular en The Skin Haus, en Pereira, y también en <a class="subrayado" href="%s" target="_blank" rel="noopener">Seravena, en Medellín</a>.</p>
-  <p class="rev" style="margin-top:30px"><a class="enlace" href="nosotros#equipo">Conoce al equipo médico %s</a></p>
-</div></div></section>''' % ("".join('<span class="chip">%s</span>' % s for s in senales), MEDICO_VASCULAR["nombre"], MEDICO_VASCULAR["titulo"], MEDICO_VASCULAR["perfil"], CIRC),
-                 ld_extra=[vascular_ld()])
+  <p class="sub rev" style="margin-top:20px">%s. Atiende medicina vascular en The Skin Haus, en Pereira.</p>
+  <p class="rev" style="margin-top:30px"><a class="enlace" href="eco-doppler-venoso">Cómo es el eco-doppler venoso %s</a></p>
+  <p class="rev" style="margin-top:14px"><a class="enlace" href="nosotros#equipo">Conoce al equipo médico %s</a></p>
+</div></div></section>''' % ("".join('<span class="chip">%s</span>' % s for s in senales), MEDICO_VASCULAR["nombre"], MEDICO_VASCULAR["titulo"], CIRC, CIRC),
+                 ld_extra=[vascular_ld(sin_otra_marca=True)])
 
 
 # ---------------------------------------------------------------- tratamiento
@@ -785,7 +793,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
         circ_foto = {"facial": "piel", "retrato": "manos", "piel": "facial-detalle", "vascular": "vascular-detalle", "manos": "piel"}.get(t["foto"], "manos")
     # 9-nov-2026: el botón principal abre WhatsApp con el nombre del tratamiento; el formulario queda de enlace discreto
     msg_cita = msg_pag(t["nombre"].lower())
-    acciones = '<div class="acciones rev">%s%s</div>' % (boton_wa(msg_cita, "hero"), por_formulario("hero"))
+    acciones = '<div class="acciones rev">%s%s</div>' % (boton_wa(msg_cita, "hero", t.get("boton_hero", "Agenda por WhatsApp")), por_formulario("hero"))
+    if t.get("aviso_hero"):            # 15-dic-2026 (T37): línea corta bajo el botón (eco-doppler: ayuno, duración y valor)
+        acciones += '\n  <p class="aviso rev">%s</p>' % t["aviso_hero"]
     con_precio = t["slug"] in CON_PRECIO and t["slug"] not in EN_CORTO   # 7-dic-2026: las páginas congeladas no cambian
     if con_precio:
         if t["slug"] in PRECIOS_TRAT:      # 7-dic-2026: precio del tratamiento (los mismos de noon) + enlace a /precios
@@ -794,7 +804,7 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
         acciones += aviso_precio()
     preguntas = list(t["faq"]) + list(seo.get("faq", []) if seo is not t else []) + FAQ_NUEVAS.get(t["slug"], [])
     alt = "%s en Pereira: %s" % (t["nombre"], t["linea"][0].lower() + t["linea"][1:].rstrip("."))
-    cuerpo = hero(ceja, seo.get("h1", t["nombre"]), t["linea"], principal, circ_foto, acciones, corto=True, alt=alt) + en_corto(t["slug"], primero=False) + '''
+    cuerpo = hero(ceja, seo.get("h1", t["nombre"]), t.get("sub_hero", t["linea"]), principal, circ_foto, acciones, corto=True, alt=alt) + en_corto(t["slug"], primero=False) + '''
 <section class="bloque" style="padding-top:clamp(40px,5vw,70px)"><div class="caja" style="max-width:1040px">
   <p class="ceja rev centro">Qué es</p>
   <p class="rev centro" style="font-family:var(--serif-texto);font-size:clamp(22px,2.4vw,32px);line-height:1.45;margin-top:26px">%s</p>
@@ -821,7 +831,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
          "".join('<span class="chip">%s</span>' % x for x in t["para"]),
          ('\n  <p class="rev" style="margin-top:18px">Te valora la <a class="subrayado" href="%s">%s</a>, médica estética de The Skin Haus.</p>' % (
              MEDICA_ESTETICA["slug"], MEDICA_ESTETICA["nombre"]) if esp_slug == "medicina-estetica" else ""),
-         secciones(seo.get("secciones", []), medio=banda_cita(msg_cita, con_precio)), tarjeta_medica(vascular=esp_slug == "medicina-vascular", mixta=t["slug"] == "cuperosis-y-rojeces"),
+         secciones(seo.get("secciones", []), medio=banda_cita(msg_cita, con_precio)) + (
+             '\n<section class="bloque" style="padding-top:0"><div class="caja"><div class="lectura sigue"><p class="aviso rev">%s</p></div></div></section>' % t["autor"]
+             if t.get("autor") else ""), tarjeta_medica(vascular=esp_slug == "medicina-vascular", mixta=t["slug"] == "cuperosis-y-rojeces"),
          FAQ_H2.get(t["slug"], "Lo que suelen <em>preguntarnos.</em>"), faq(preguntas), CIRC, blog.lecturas(t["slug"]), tarjetas(rel, etiqueta),
          cierre("Conversemos sobre lo que <em>quieres cuidar.</em>", msg=msg_cita, wa_primero=True))   # 9-nov-2026: igual que arriba, WhatsApp primero
     url = DOMINIO + "/" + t["slug"]
@@ -832,6 +844,13 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
           faq_ld(preguntas), migas_ld(migas)]
     if con_precio:
         ld.append(servicio_valoracion_ld())
+    if t.get("autor"):                 # 15-dic-2026 (T37): página médica firmada por el equipo, con su médico vascular
+        ld.append({"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + "#pagina", "url": url,
+                   "name": re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "inLanguage": "es-CO", "dateModified": "2026-12-15",
+                   "audience": {"@type": "Patient"}, "isPartOf": {"@id": DOMINIO + "/#web"},
+                   "author": {"@id": DOMINIO + "/#clinica"},
+                   "about": {"@type": "MedicalTest", "name": t["nombre"], "usedToDiagnose": [{"@type": "MedicalCondition", "name": n} for n in ("Várices", "Insuficiencia venosa")]},
+                   "mentions": {k: v for k, v in vascular_ld(sin_otra_marca=True).items() if k != "@context"}})
     if t["slug"] in EN_CORTO:
         ld.append(web_ld(t["slug"], re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "MedicalWebPage", {"@type": "MedicalProcedure", "name": t["nombre"], "url": url}))
     titulo = seo.get("titulo", "%s en Pereira · The Skin Haus" % t["nombre"])
