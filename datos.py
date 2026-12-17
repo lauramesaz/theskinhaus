@@ -381,7 +381,7 @@ BUSQUEDAS = [
          ]),
 
     dict(slug="hiperhidrosis", nombre="Hiperhidrosis", foto="manos", padre="toxina-botulinica",
-         linea="Bótox para el sudor excesivo de axilas y manos.",
+         linea="Toxina botulínica para el sudor excesivo de axilas y manos.",
          intro="Cuando el sudor de axilas o manos no depende del calor ni del ejercicio y te cambia la forma de vestirte o de saludar, la toxina botulínica puede reducirlo de forma temporal, actuando sobre la señal que activa las glándulas del sudor.",
          para=["Sudor excesivo en axilas que mancha la ropa", "Manos que sudan aunque no haga calor", "Quienes ya probaron antitranspirantes sin resultado"],
          como=("Una cita corta", "Una sesión; el efecto dura meses", "Vuelves a tu día de inmediato"),
