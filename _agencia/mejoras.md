@@ -93,6 +93,8 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 
 ## Hecho (últimas 4 semanas)
 
+- [mejorada 2026-12-18 · actualización de artículo viejo: tabla AAD sobre exprimir puntos negros en casa con fuente y fecha, enlace a cicatrices-de-acne, sin cambios de title ni descripción] /blog/limpieza-facial-medica-o-de-spa · libre desde 2027-01-08
+
 - [mejorada 2026-12-15 · actualización de artículo viejo: sección nueva con metaanálisis (74 % a 6 meses, 46 % a 12), tabla con fuente, descripción nueva] /blog/cuanto-dura-el-relleno-de-labios · libre desde 2027-01-05
 - [mejorada 2026-12-11 · actualización de artículo viejo: dato AAD (3 a 12 meses, diagnóstico), FAQ sin 'dermatología', mantenimiento con respaldo, enlaces a que-es-el-melasma y cuanto-cuesta-tratar-las-manchas] /blog/melasma-tratamiento-mas-efectivo · libre desde 2027-01-01
 - [mejorada 2026-12-01 · descripción con "cuántas jeringas", FAQ nueva y enlaces] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · libre desde 2026-12-22
