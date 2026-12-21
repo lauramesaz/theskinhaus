@@ -9,6 +9,56 @@ Aquí se copian los datos cada lunes (la nube no puede abrir Search Console):
 página · impresiones · clics · posición · consultas principales (solo medicina estética).
 Todavía sin datos: la web es nueva y Google tarda unos días en mostrar impresiones.
 
+## Foto del 21-dic-2026 (últimos 28 días: 22-nov a 19-dic)
+
+Totales: **12 clics · 1.426 apariciones · CTR 0,8 % · posición media 33,9**.
+Sin marca: **11 clics · 1.420 apariciones**. Con marca: **1 clic · 6 apariciones**.
+
+**Top 10 búsquedas sin marca:**
+| Consulta | Clics | Apar. | Puesto |
+|---|---|---|---|
+| escleroterapia en pereira (vascular) | 0 | 51 | 61,9 |
+| melasma | 0 | 31 | 48,2 |
+| botox y acido hialuronico | 0 | 30 | 65,0 |
+| escleroterapia pereira precio (vascular) | 0 | 18 | 68,6 |
+| que es mejor sculptra o radiesse | 0 | 18 | 42,6 |
+| melasma que es | 0 | 17 | 77,9 |
+| manchas post acne | 0 | 15 | 18,4 |
+| acido hialuronico botox | 0 | 14 | 10,4 |
+| botox y ácido hialurónico | 0 | 14 | 13,4 |
+| cuanto dura el botox | 0 | 13 | 81,2 |
+
+**Top 10 páginas:**
+| Página | Clics | Apar. | Puesto |
+|---|---|---|---|
+| /relleno-de-labios | 2 | 22 | 7,1 |
+| /dra-valeria-enciso | 2 | 18 | 2,7 |
+| /blog/botox-y-acido-hialuronico-el-mismo-dia | 1 | 225 | 15,0 |
+| /blog/cuanto-rinde-1-ml-de-acido-hialuronico | 1 | 85 | 19,0 |
+| /blog/morados-e-inflamacion-despues-del-acido-hialuronico | 1 | 48 | 7,4 |
+| /blog/precio-del-botox-en-pereira | 1 | 29 | 29,9 |
+| / | 1 | 26 | 17,6 |
+| /precios | 1 | 21 | 9,9 |
+| /blog/cuanto-valen-los-bioestimuladores-en-pereira | 1 | 4 | 4,0 |
+| /blog/cuanto-cuesta-tratar-las-manchas-de-la-cara-en-pereira | 1 | 1 | 1,0 |
+
+(Con más apariciones pero 0 clics: /eco-doppler-venoso 103, vascular; /blog/que-es-el-melasma-y-por-que-aparece 100, puesto 61,2; /blog/sculptra-o-radiesse 78, puesto 43,7.)
+
+**Búsquedas fijas en Colombia (15):** en primera página: **0 de 15** (2 con datos, 13 sin datos).
+| Búsqueda | Apar. | Clics | Puesto | Página |
+|---|---|---|---|---|
+| botox pereira | 5 | 0 | 16,6 | /blog/precio-del-botox-en-pereira |
+| armonización facial pereira | 2 | 0 | 11,5 | /armonizacion-facial |
+| las otras 13 | 0 | 0 | sin datos | — |
+
+**Búsquedas con 2 o más páginas propias (sin marca):** las de "botox + ácido hialurónico" ("botox y acido hialuronico", "acido hialuronico botox", "acido hialuronico y botox", "botox acido hialuronico"): /blog/botox-y-acido-hialuronico-el-mismo-dia sale en todas (puestos 10 a 13 en las que tienen datos) y /blog/botox-o-acido-hialuronico en pocas (1 a 5 apar.; puestos 5,7 a 11,8 en las de ácido hialurónico + botox); mirar la fusión (libre desde 2026-12-19). Vascular: "escleroterapia en pereira" y "escleroterapia pereira precio" repartidas entre /varices, /medicina-vascular, /eco-doppler-venoso y /aranitas-vasculares (puestos 47 a 80).
+
+**Indexación:** 75 páginas en el sitemap, **71 en Google**, 4 todavía no: /blog/que-son-los-bioestimuladores-de-colageno (Google no reconoce esta URL; publicada hoy), /blog/botox-para-hombres (Google no reconoce esta URL; sigue así desde el 16-nov), /blog/que-es-el-melasma-y-por-que-aparece (rastreada, actualmente sin indexar) y /blog/cuanto-vale-1-ml-de-acido-hialuronico-en-pereira (descubierta, actualmente sin indexar; publicada el 7-dic).
+
+**Aparte (vascular):** /eco-doppler-venoso 103 apariciones (puesto 20,7), /medicina-vascular 94 (66,8), /varices 93 (65,1), /aranitas-vasculares 9 (45,3); 0 clics. "escleroterapia en pereira" 51 apariciones, puesto 61,9.
+
+**Lectura:** los clics sin marca suben de 6 a 11 y las apariciones de 1.294 a 1.420; el que más clics trajo fue /relleno-de-labios (2, puesto 7,1); también hubo uno en /precios y otro en la portada. Las fijas de Pereira siguen en 0 de 15 en primera página; "armonización facial pereira" aparece por primera vez con datos (puesto 11,5) y "botox pereira" pasa de 2 a 5 apariciones, con el puesto en 16,6 (antes 14,5). Búsqueda nueva de medicina estética: "melasma" (31 apar., puesto 48) y "melasma que es" (17, puesto 78) ya tienen dueña (/manchas-y-melasma y el artículo que-es-el-melasma, aún sin indexar); "que es mejor sculptra o radiesse" la cubre /blog/sculptra-o-radiesse.
+
 ## Foto del 14-dic-2026 (últimos 28 días: 15-nov a 12-dic)
 
 Totales: **6 clics · 1.299 apariciones · CTR 0,5 % · posición media 30,2**.
@@ -381,40 +431,3 @@ Totales: **3 clics · 231 impresiones · CTR 1,3 % · posición media 13,3**.
 
 **Lectura:** frente a la foto anterior (27-oct) suben los clics (1 → 3) y las apariciones (63 → 231), y las páginas en Google pasan de 33 a 40. Búsquedas nuevas de medicina estética: "botox pereira" (pos. 14, cerca de página 1) y "armonización facial pereira" (pos. 10,7). "Cuánto dura el botox" sigue lejos (pos. ~80): el artículo necesita más fuerza. La página de la Dra. Valeria Enciso aún no está en Google.
 
-## Foto del 27-oct-2026 (últimos 28 días)
-
-Totales: **1 clic · 63 impresiones · CTR 1,6 % · posición media 16,0**.
-
-**Top 10 búsquedas (medicina estética; se ignora "donde hacen doppler venoso", vascular):**
-| Consulta | Clics | Impr. | Posición |
-|---|---|---|---|
-| 1 ml de acido hialuronico | 0 | 3 | 10,0 |
-| 1 ml de ácido hialurónico para que alcanza | 0 | 2 | 10,0 |
-| botox en la cara cuanto tiempo dura | 0 | 2 | 87,0 |
-| ml de acido hialuronico | 0 | 2 | 9,0 |
-| botox cuanto dura | 0 | 1 | 91,0 |
-| cuanto dura el botox | 0 | 1 | 89,0 |
-| cuanto es un ml de acido hialuronico | 0 | 1 | 11,0 |
-| radiesse | 0 | 1 | 140,0 |
-| skin haus (marca) | 0 | 1 | 7,0 |
-
-**Top 10 páginas:**
-| Página | Clics | Impr. | Posición |
-|---|---|---|---|
-| /relleno-de-labios | 1 | 6 | 7,5 |
-| /blog/cuanto-rinde-1-ml-de-acido-hialuronico | 0 | 23 | 9,7 |
-| /blog/precio-del-botox-en-pereira | 0 | 7 | 6,3 |
-| /blog/cuanto-dura-el-botox | 0 | 6 | 61,5 |
-| /eco-doppler-venoso (vascular) | 0 | 6 | 10,8 |
-| /tratamiento-de-ojeras | 0 | 3 | 5,3 |
-| /microagujas | 0 | 2 | 6,5 |
-| /acido-hialuronico | 0 | 1 | 4,0 |
-| /cicatrices-de-acne | 0 | 1 | 4,0 |
-| /bioestimuladores | 0 | 1 | 140,0 |
-
-**Indexación:** 35 páginas en el sitemap · **33 en Google** · 2 todavía no ("Google no reconoce esta URL", son artículos nuevos del blog):
-/blog/limpieza-facial-medica-o-de-spa y /blog/sculptra-o-radiesse.
-
-**Salen pero casi nadie abre:** /blog/cuanto-rinde-1-ml-de-acido-hialuronico (23 impresiones, posición 9,7, 0 clics): mejorar título y descripción.
-
-**Lectura:** frente a la foto anterior suben las apariciones (53 → 63) y los clics siguen en 1. Las páginas indexadas pasan de 28 a 33. Lo nuevo: "cuánto dura el botox" (varias variantes, pos. ~90) y "cuanto es un ml de ácido hialurónico" (pos. 11, cerca de página 1). El artículo de ml de ácido hialurónico es el que más aparece pero nadie entra: reescribir título/descripción para que den ganas de abrir.
