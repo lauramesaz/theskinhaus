@@ -12,7 +12,7 @@ Revisión del 21-dic-2026 con Search Console del 22-nov al 19-dic (la siguiente 
 
 ## Para mejorar (en orden)
 
-1. [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 225 apariciones, 1 clic, puesto 15,0 · libre desde 2026-12-19 (mejorada el 28-nov)
+1. [mejorada 2026-12-22 · title y descripción nuevos (consenso de 15 especialistas), FAQ de hialuronidasa y enlace a que-es-la-hialuronidasa] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 225 apariciones, 1 clic, puesto 15,0 · libre desde 2026-12-19 (mejorada el 28-nov)
 2. [pendiente] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 85 apariciones, 1 clic, puesto 19,0 · libre desde 2026-12-22 (mejorada el 1-dic)
 3. [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 48 apariciones, 1 clic, puesto 7,4 · libre desde 2026-12-23 (mejorada el 2-dic)
 4. [pendiente] / (inicio) · para Claude · 26 apariciones, 1 clic, puesto 17,6 · libre desde 2026-12-20 (título y bloque "En corto" del 29-nov)
@@ -92,6 +92,8 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 - ninguna nueva de medicina estética. "melasma" (31 apar., puesto 48) y "melasma que es" (17, puesto 78) tienen dueña (/manchas-y-melasma y /blog/que-es-el-melasma-y-por-que-aparece, esta última aún sin indexar); "que es mejor sculptra o radiesse" (18, puesto 43) la cubre /blog/sculptra-o-radiesse; "manchas post acne" (15, puesto 18) la cubre /blog/manchas-que-deja-el-acne.
 
 ## Hecho (últimas 4 semanas)
+
+- [mejorada 2026-12-22 · title '¿Bótox y ácido hialurónico el mismo día en Pereira?', descripción con el consenso de 2016, FAQ de hialuronidasa y enlace a blog/que-es-la-hialuronidasa-y-para-que-sirve; fusión con botox-o-acido-hialuronico NO hecha: el primero gana en todas las búsquedas y las intenciones difieren; volver a mirar] /blog/botox-y-acido-hialuronico-el-mismo-dia · libre desde 2027-01-12
 
 - [mejorada 2026-12-18 · actualización de artículo viejo: tabla AAD sobre exprimir puntos negros en casa con fuente y fecha, enlace a cicatrices-de-acne, sin cambios de title ni descripción] /blog/limpieza-facial-medica-o-de-spa · libre desde 2027-01-08
 
