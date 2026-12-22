@@ -609,6 +609,88 @@ _ARA["faq"][0] = ("¿Por qué necesito una ecografía antes?", "Porque muchas ar
 _VAR = next(t for t in VASCULAR if t["slug"] == "varices")
 _VAR["faq"].append(("¿Qué examen necesito antes de tratar las várices?", "Un <a href=\"eco-doppler-venoso\">eco-doppler venoso</a>, la ecografía de las venas de las piernas. Muestra si las válvulas cierran bien y dónde hay reflujo, y con ese mapa se decide la técnica. No pide ayuno."))
 
+# 22-dic-2026 (T38, Search Console Colombia 23-nov a 20-dic): "escleroterapia en pereira" sale en 3 páginas (/varices 49
+# apariciones, puesto 67,8; /medicina-vascular 46; /eco-doppler-venoso 15) y "escleroterapia pereira precio" en /varices (18)
+# y /medicina-vascular (17). Página dueña: /varices (la que Google más muestra; la escleroterapia trata arañitas Y várices
+# pequeñas, y /varices ya es la página del tratamiento de las venas). /aranitas-vasculares y /medicina-vascular le pasan un
+# enlace "escleroterapia en Pereira" sin cambiar sus títulos. Precio: no hay cifra publicada de escleroterapia ni de la
+# valoración vascular (precios.html: "te confirmamos el valor al agendar"), así que la página explica de qué depende.
+# Médico: el que ya publica la web (MEDICO_VASCULAR). Cada dato de salud con su fuente, abiertas el 22-dic-2026.
+# Sesiones: la web publica "2 a 4 sesiones, cada 4-6 semanas" en /aranitas-vasculares; aquí no se da intervalo propio.
+F_CLEVE = "https://my.clevelandclinic.org/health/treatments/6763-sclerotherapy"               # Cleveland Clinic: Sclerotherapy
+F_NHS = "https://www.nhs.uk/conditions/varicose-veins/treatment/"                              # NHS: Varicose veins, treatment
+F_MSD = ("https://www.msdmanuals.com/es/hogar/trastornos-del-coraz%C3%B3n-y-los-vasos-sangu%C3%ADneos/"
+         "trastornos-venosos/ara%C3%B1as-vasculares")                                          # Manual MSD: arañas vasculares
+
+
+def _fte(url, nombre):
+    return '<a class="subrayado" href="%s"%s>%s</a>' % (url, _F, nombre)
+
+
+_VAR["h1"] = "Escleroterapia y várices <em>en Pereira</em>"
+_VAR["titulo"] = "Escleroterapia y várices en Pereira · The Skin Haus"
+_VAR["desc"] = ("Arañitas o várices pequeñas en las piernas: cómo funciona la escleroterapia en Pereira, para quién no es, "
+                "cuántas sesiones y cuánto se usan las medias.")
+_VAR["sub_hero"] = ("¿Arañitas o várices pequeñas en las piernas? La escleroterapia las cierra con inyecciones hasta que se desvanecen; "
+                    "las várices grandes se estudian primero con un eco-doppler. En The Skin Haus "
+                    "la medicina vascular está a cargo del Dr. José David Puerta Rojas, con valoración presencial en Pereira.")
+_VAR["boton_hero"] = "Pide tu valoración por WhatsApp"
+_VAR["aviso_hero"] = "Valoración presencial en la Torre Médica Oval · El valor te lo confirmamos por WhatsApp antes de agendar."
+_VAR["autor"] = "Texto: The Skin Haus · Actualizado el 22 de diciembre de 2026 · Fuentes consultadas el 22 de diciembre de 2026."
+_VAR["fecha"] = "2026-12-22"
+_VAR["about_ld"] = {"@type": "MedicalProcedure", "name": "Escleroterapia",
+                    "description": "Inyección en la vena de una solución que la cierra; se usa sobre todo en arañitas y várices pequeñas."}
+_VAR["secciones"] = [
+    ("Qué es la escleroterapia y para qué venas sirve",
+     "<p>Se inyecta en la vena una solución salina o química, y la vena se endurece y desaparece (" + _fte(F_VARICES, "MedlinePlus") + ", "
+     "de la Biblioteca Nacional de Medicina de Estados Unidos).</p>"
+     "<p>Funciona bien en las venas pequeñas: <a href=\"aranitas-vasculares\">arañitas</a> rojas o violeta y várices pequeñas, "
+     "casi siempre en las piernas (" + _fte(F_CLEVE, "Cleveland Clinic") + "). MedlinePlus la nombra entre las opciones para cuando hay pocas várices.</p>"
+     "<p>Las várices grandes son otro caso. En el sistema de salud británico, la escleroterapia con espuma se suele ofrecer cuando no son adecuadas "
+     "las técnicas que cierran la vena por dentro con calor, como el láser o la radiofrecuencia (" + _fte(F_NHS, "NHS") + "). "
+     "Antes de escoger la técnica, miramos de dónde viene el problema.</p>"),
+    ("Para quién sí y para quién no",
+     "<ul><li><strong>Suele ser una opción:</strong> arañitas en las piernas y várices pequeñas (" + _fte(F_CLEVE, "Cleveland Clinic") + ").</li>"
+     "<li><strong>Várices grandes o abultadas, o con pesadez e hinchazón: primero un <a href=\"eco-doppler-venoso\">eco-doppler venoso</a>.</strong> "
+     "El especialista suele hacer esa ecografía para confirmar las várices y planear el tratamiento (" + _fte(F_NHS, "NHS") + "), y las guías "
+     "de las sociedades vasculares de Estados Unidos la recomiendan para estudiar el reflujo (" + _fte(F_GUIA, "SVS, AVF y AVLS, 2022") + "). "
+     "Con ese mapa se ve si la escleroterapia basta o si hace falta otra técnica.</li>"
+     "<li><strong>No durante el embarazo ni la lactancia.</strong> Cleveland Clinic los pone entre los casos en que no se hace, y el NHS "
+     "indica que los procedimientos para várices no se suelen recomendar en el embarazo.</li>"
+     "<li><strong>No con un coágulo activo en una vena, ni si no puedes levantarte de la cama</strong> (" + _fte(F_CLEVE, "Cleveland Clinic") + "). "
+     "Si tuviste un coágulo antes, depende de la causa y de qué tan serio fue: cuéntalo en la valoración.</li></ul>"),
+    ("Qué esperar: sesiones, medias y efectos posibles",
+     "<ul><li><strong>Sesiones.</strong> Puede hacer falta más de una (" + _fte(F_CLEVE, "Cleveland Clinic") + "), y en zonas extensas puede hacer falta "
+     "repartirlo en varias (" + _fte(F_MSD, "Manual MSD") + "). Cuántas y cada cuánto lo define el médico al ver tus venas.</li>"
+     "<li><strong>Medias de compresión.</strong> Se llevan medias o vendajes de tres a siete días, según Cleveland Clinic; "
+     "con espuma, cerca de una semana, según el NHS.</li>"
+     "<li><strong>Vuelves a tu día.</strong> Te vas a casa el mismo día y retomas casi todo de inmediato (" + _fte(F_NHS, "NHS") + ").</li>"
+     "<li><strong>Efectos posibles.</strong> Moretones, enrojecimiento, manchas cafés y bultitos; las venas más grandes pueden quedar duras "
+     "por unos meses (" + _fte(F_CLEVE, "Cleveland Clinic") + "). Si la piel se oscurece, ese cambio suele desaparecer, a menudo por completo "
+     "(" + _fte(F_MSD, "Manual MSD") + ").</li>"
+     "<li><strong>Cuándo se nota.</strong> Las arañitas suelen responder en tres a seis semanas; las venas más grandes pueden tardar de tres a "
+     "cuatro meses (" + _fte(F_CLEVE, "Cleveland Clinic") + ").</li>"
+     "<li><strong>Pueden salir otras.</strong> Las arañitas pequeñas pueden persistir o volver a aparecer después del primer tratamiento "
+     "(" + _fte(F_MSD, "Manual MSD") + ").</li></ul>"),
+    ("¿Cuánto cuesta la escleroterapia en Pereira?",
+     "<p>No publicamos una cifra porque depende de tu caso:</p>"
+     "<ul><li>cuántas sesiones necesites;</li><li>el tamaño y la cantidad de venas que hay que tratar;</li>"
+     "<li>si antes hace falta un <a href=\"eco-doppler-venoso\">eco-doppler venoso</a>.</li></ul>"
+     "<p>El valor del tratamiento te lo damos en la valoración vascular, en persona, en la Torre Médica Oval (consultorio 904), en Pinares. "
+     "Lo que cuesta esa primera cita te lo decimos por WhatsApp al " + TELEFONO_VISIBLE + " antes de agendar.</p>"),
+]
+_VAR["faq"] += [
+    ("¿Cuánto cuesta la escleroterapia en Pereira?", "No hay una cifra fija: cambia con el número de sesiones, las venas que hay que tratar y si antes hace falta un "
+     "<a href=\"eco-doppler-venoso\">eco-doppler venoso</a>. Escríbenos por WhatsApp y te decimos cuánto vale la valoración en Pereira, "
+     "que es donde sale el valor del tratamiento."),
+    ("¿La escleroterapia duele?", "Se siente el pinchazo de la aguja y a veces un ardor leve, según " + _fte(F_CLEVE, "Cleveland Clinic") + ". "
+     "Después puede haber algo de dolor y moretones (" + _fte(F_NHS, "NHS") + "). El " + _fte(F_MSD, "Manual MSD") + " sí las describe "
+     "como dolorosas; si eso te preocupa, dilo en la valoración."),
+]
+# Las hermanas enlazan a la página dueña con el texto de la búsqueda (sin cambiar sus títulos).
+_ARA["faq"][1] = ("¿Duele la escleroterapia?", "Se usan agujas muy finas. Se siente como pequeños pinchazos. Qué pasa después "
+                  "lo explicamos en <a href=\"varices\">escleroterapia en Pereira</a>.")
+
 # página de valoración
 VALORACION_PASOS = [
     ("Conversamos", "Qué te gustaría mejorar, qué no quieres cambiar y qué te has hecho antes."),

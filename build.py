@@ -752,7 +752,7 @@ def paginas_especialidad():
     especialidad("medicina-vascular", "Medicina vascular · Pereira", "Piernas ligeras, <em>decisiones claras.</em>",
                  "Diagnóstico y tratamiento de arañitas, várices y rojeces con técnicas mínimamente invasivas y ambulatorias.",
                  "vascular", "piel", VASCULAR, "Vascular",
-                 "Lo que la piel muestra, <em>la circulación lo explica.</em>", "Muchas arañitas y várices son la señal visible de una insuficiencia venosa. Por eso empezamos con un <a class=\"subrayado\" href=\"eco-doppler-venoso\">eco-doppler venoso</a>: para tratar la causa y no solo lo que se ve.",
+                 "Lo que la piel muestra, <em>la circulación lo explica.</em>", "Muchas arañitas y várices son la señal visible de una insuficiencia venosa. Por eso empezamos con un <a class=\"subrayado\" href=\"eco-doppler-venoso\">eco-doppler venoso</a>: para tratar la causa y no solo lo que se ve. Si ya sabes que son arañitas o várices pequeñas, mira cómo es la <a class=\"subrayado\" href=\"varices\">escleroterapia en Pereira</a>.",
                  "Medicina vascular en Pereira · Arañitas y várices · The Skin Haus",
                  "Tratamiento de arañitas vasculares, várices, eco-doppler venoso y cuperosis en Pereira. Técnicas mínimamente invasivas y valoración médica.",
                  extra='''<section class="bloque"><div class="caja centro"><p class="ceja rev">Señales para consultar</p><h2 class="rev" style="margin-top:22px">Tus piernas <em>te avisan.</em></h2>
@@ -846,10 +846,11 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
         ld.append(servicio_valoracion_ld())
     if t.get("autor"):                 # 15-dic-2026 (T37): página médica firmada por el equipo, con su médico vascular
         ld.append({"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + "#pagina", "url": url,
-                   "name": re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "inLanguage": "es-CO", "dateModified": "2026-12-15",
+                   "name": re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "inLanguage": "es-CO", "dateModified": t.get("fecha", "2026-12-15"),
                    "audience": {"@type": "Patient"}, "isPartOf": {"@id": DOMINIO + "/#web"},
                    "author": {"@id": DOMINIO + "/#clinica"},
-                   "about": {"@type": "MedicalTest", "name": t["nombre"], "usedToDiagnose": [{"@type": "MedicalCondition", "name": n} for n in ("Várices", "Insuficiencia venosa")]},
+                   # 22-dic-2026 (T38): /varices declara su tema propio (escleroterapia); el eco-doppler sigue como examen
+                   "about": t.get("about_ld") or {"@type": "MedicalTest", "name": t["nombre"], "usedToDiagnose": [{"@type": "MedicalCondition", "name": n} for n in ("Várices", "Insuficiencia venosa")]},
                    "mentions": {k: v for k, v in vascular_ld(sin_otra_marca=True).items() if k != "@context"}})
     if t["slug"] in EN_CORTO:
         ld.append(web_ld(t["slug"], re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "MedicalWebPage", {"@type": "MedicalProcedure", "name": t["nombre"], "url": url}))
