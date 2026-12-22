@@ -189,3 +189,6 @@ En español sencillo, sin jerga ni porcentajes: qué tocó hoy (artículo nuevo,
 semana), título y enlace https://theskinhaus.com.co/blog/<slug> (o la página mejorada), qué búsqueda ataca, cuál es su
 dato propio y de dónde sale, a qué página madre quedó enlazado, nota del Policía (antes→después), si el Verificador
 aprobó y si hubo algún problema.
+
+## Lecciones del plan SEO (revisión diaria)
+- 2026-12-22 · En la mejora de botox-y-acido-hialuronico-el-mismo-dia el title y el H1 quedaron con «Bótox». Ya pasó antes en 11 títulos del blog. Regla (Res. 1896/2023): «bótox/botox» NUNCA va en title, H1, H2, descripción, alt ni botones; se escribe «toxina botulínica». La URL vieja se deja. Antes de publicar: `grep -i "b[óo]tox"` sobre title, h1 y descripción de la cabecera JSON debe dar 0.
