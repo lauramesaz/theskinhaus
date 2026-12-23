@@ -467,12 +467,7 @@ SEO["peelings-medicos"]["faq"] += [
     ("¿Puedo hacerme un peeling si tengo melasma?", "Sí, con el ácido y la intensidad correctos y con protección solar estricta. El melasma se trata con cuidado porque un método equivocado puede oscurecerlo; por eso valoramos primero."),
 ]
 
-SEO["limpieza-facial-medica"]["secciones"] += [
-    ("Si tienes acné",
-     "<p>Una limpieza ayuda a destapar los poros, pero no reemplaza el manejo médico del acné. Si hay brotes activos, adaptamos la extracción para no irritar la piel y te orientamos con el tratamiento que necesitas.</p>"),
-    ("Una buena forma de empezar",
-     "<p>Si nunca te has hecho un tratamiento en la cara, la limpieza médica es un primer paso tranquilo: conoces la clínica, revisamos tu piel y sales con una idea clara de lo que le conviene, sin compromiso de hacerte nada más.</p>"),
-]
+# limpieza-facial-medica: "Si tienes acné" y "Una buena forma de empezar" pasaron al bloque del 23-dic-2026 (T39), más abajo.
 
 SEO["microagujas"]["secciones"] += [
     ("Cuidados después de la sesión",
@@ -691,6 +686,91 @@ _VAR["faq"] += [
 _ARA["faq"][1] = ("¿Duele la escleroterapia?", "Se usan agujas muy finas. Se siente como pequeños pinchazos. Qué pasa después "
                   "lo explicamos en <a href=\"varices\">escleroterapia en Pereira</a>.")
 
+# 23-dic-2026 (T39, Search Console Colombia 23-nov a 21-dic): "limpieza facial pereira" en puesto 13,7 en esta página, la
+# búsqueda de dinero sin trabajar mejor puesta. Receta de /varices (T38): title y H1 con la búsqueda, entrada que responde,
+# para quién sí y para quién no, qué esperar, de qué depende el precio. Precio: /precios no publica valor de la limpieza
+# ("te damos el valor en la valoración"); sí el de la valoración ($150.000, se abona), así que entra a CON_PRECIO.
+# Datos de la clínica: los que ya publica la web (60 min, cada 4-6 semanas, rubor leve unas horas, personal entrenado bajo
+# supervisión médica, mismo día si el médico lo considera adecuado). Datos de salud: AAD y MedlinePlus, abiertas el 23-dic-2026.
+# No repite la tabla AAD del artículo limpieza-facial-medica-o-de-spa: la enlaza. Los 3 artículos ya enlazan a esta página.
+F_AAD_EXF = "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home"   # AAD: How to safely exfoliate at home
+F_AAD_ROS = "https://www.aad.org/public/diseases/rosacea/insider/tips"                                  # AAD: 7 rosacea skin care tips
+F_AAD_POP = "https://www.aad.org/public/diseases/acne/skin-care/popping"                                # AAD: Pimple popping
+F_AAD_HAB = "https://www.aad.org/public/diseases/acne/skin-care/habits-stop"                            # AAD: 10 skin care habits that can worsen acne
+F_ML_ACNE = "https://medlineplus.gov/spanish/ency/article/000873.htm"                                   # MedlinePlus: Acné
+_LIM = next(t for t in ESTETICA if t["slug"] == "limpieza-facial-medica")
+_LIM["sub_hero"] = ("Antes de tocar tu piel, la miramos. Con eso decidimos cómo limpiarla, cuánto exfoliar y qué extraer. "
+                    "Son unos 60 minutos. Te valora la Dra. Valeria Enciso, en la Torre Médica Oval de Pereira.")
+_LIM["boton_hero"] = "Pide tu cita por WhatsApp"
+_LIM["aviso_hero"] = ("Valoración presencial en la Torre Médica Oval, consultorio 904 · Si el médico lo considera adecuado, "
+                      "la limpieza puede ser el mismo día.")
+_LIM["autor"] = "Texto: The Skin Haus · Actualizado el 23 de diciembre de 2026 · Fuentes consultadas el 23 de diciembre de 2026."
+_LIM["fecha"] = "2026-12-23"
+_LIM["about_ld"] = {"@type": "MedicalProcedure", "name": "Limpieza facial médica",
+                    "description": "Revisión de la piel, limpieza, exfoliación, extracción de puntos negros y poros obstruidos, activos e hidratación."}
+# Las preguntas van en _LIM["faq"] (no en _LSEO) para que la guía interna del equipo (guia_whatsapp.py, 3 primeras) las tome.
+_LIM["faq"] = [
+    ("¿Cuánto vale una limpieza facial en Pereira?", "El valor depende de lo que encontremos en tu piel; te lo damos en la valoración, "
+     "antes de empezar."),
+    ("¿Sirve si tengo acné?", "Con brotes leves, sí, y la extracción se adapta para no irritar. Si los granos están muy rojos, hay quistes "
+     "o el acné va a peor, primero lo ve el médico (" + _fte(F_ML_ACNE, "MedlinePlus") + ")."),
+    ("¿Cada cuánto debo hacerme una limpieza facial?", "Cada 4 a 6 semanas como mantenimiento. Si tu piel es grasa o tiene tendencia al "
+     "acné, puede ser con más frecuencia; lo ajustamos a cómo responde tu piel."),
+    ("¿Me la puedo hacer el mismo día de la valoración?", "En muchos casos sí, si el médico lo considera adecuado y tú quieres."),
+    ("¿Puedo sacarme los puntos negros en casa entre una limpieza y otra?", "Mejor no. Según la " + _fte(F_AAD_POP, "AAD") + ", exprimir "
+     "en casa puede llevar bacterias de las manos a la piel, empujar el contenido más hondo y dejar cicatrices. Mantén las manos lejos de la cara."),
+]
+_LSEO = SEO["limpieza-facial-medica"]
+_LSEO["titulo"] = "Limpieza facial en Pereira, con criterio médico · Skin Haus"
+_LSEO["h1"] = "Limpieza facial en Pereira, <em>con criterio médico</em>"
+_LSEO["desc"] = ("¿Puntos negros o poros tapados? Antes de tu limpieza facial en Pereira miramos tu piel. Qué incluye, cuándo no "
+                 "conviene, qué pasa después y cómo se da el valor.")
+_LSEO["secciones"] = [
+    ("¿Qué incluye la limpieza facial?",
+     "<ol><li>Revisión de tu piel para elegir los productos.</li><li>Limpieza y exfoliación.</li>"
+     "<li>Extracción cuidadosa de puntos negros y poros obstruidos.</li><li>Activos según lo que tu piel necesita.</li>"
+     "<li>Hidratación para cerrar.</li></ol><p>Son unos 60 minutos.</p><p>El primer paso es el que más pesa.</p>"
+     "<p>De esa revisión sale qué tan fuerte va la exfoliación y qué activos entran.</p>"),
+    ("Para quién sí y para quién no",
+     "<ul><li><strong>Suele ser para ti</strong> si tienes puntos negros, poros tapados o brotes leves, si quieres un mantenimiento "
+     "cada 4 a 6 semanas o si vas a empezar otros tratamientos y quieres preparar la piel.</li>"
+     "<li><strong>Acné intenso: primero el médico.</strong> Si hay mucho enrojecimiento alrededor de los granos, quistes, o el acné "
+     "va empeorando, " + _fte(F_ML_ACNE, "MedlinePlus") + " aconseja consultar. Restregar la piel la irrita y puede hacer que el acné "
+     "brote más (" + _fte(F_AAD_HAB, "AAD") + "). La limpieza no reemplaza el tratamiento del acné: en la valoración vemos qué va primero.</li>"
+     "<li><strong>Rosácea: no es la indicada.</strong> Lo aconsejado es no frotar, restregar ni masajear la piel con rosácea, y dejar "
+     "de exfoliarla (" + _fte(F_AAD_ROS, "AAD") + ").<br>Con rosácea, preferimos no hacerla. Si lo tuyo son las rojeces, mira "
+     "<a href=\"cuperosis-y-rojeces\">cuperosis y rojeces</a>.</li>"
+     "<li><strong>Piel quemada por el sol o con heridas abiertas: se aplaza.</strong> En esos casos no se exfolia (" + _fte(F_AAD_EXF, "AAD") + "). "
+     "Esperamos a que la piel se recupere.</li>"
+     "<li><strong>Si usas medicamentos o cremas que te pelan la piel, cuéntalo.</strong> Algunos medicamentos y productos de venta libre "
+     "ponen la piel más sensible, y exfoliar encima puede resecarla más o sacar brotes (" + _fte(F_AAD_EXF, "AAD") + "). "
+     "Con eso ajustamos la limpieza o movemos la fecha.</li>"
+     "<li><strong>Piel morena o con manchas que dejan los granitos: exfoliación suave.</strong> Una exfoliación fuerte puede dejar más "
+     "manchas en esa piel (" + _fte(F_AAD_EXF, "AAD") + ").</li></ul>"),
+    ("Qué esperar al salir y en los días siguientes",
+     "<ul><li><strong>Al salir.</strong> Puede quedarte un rubor leve unas horas; nada que te impida volver al trabajo.</li>"
+     "<li><strong>No exfolies de más en casa.</strong> Exfoliar en exceso puede dejar la piel roja e irritada (" + _fte(F_AAD_EXF, "AAD") + "). "
+     "Lávate la cara con suavidad, sin restregar (" + _fte(F_ML_ACNE, "MedlinePlus") + ").</li>"
+     "<li><strong>No exprimas lo que vuelva a salir.</strong> Hacerlo en casa puede traer infección, más inflamación y cicatrices "
+     "(" + _fte(F_AAD_POP, "AAD") + "); la tabla completa está en <a href=\"blog/limpieza-facial-medica-o-de-spa\">limpieza facial médica o de spa</a>.</li>"
+     "<li><strong>Los puntos negros pueden volver.</strong> Para que no ganen terreno, la " + _fte(F_AAD_POP, "AAD") + " habla de un plan "
+     "de cuidado de la piel, y la limpieza cada 4 a 6 semanas hace parte del plan que te proponemos. Con piel grasa o tendencia al acné puede ser más "
+     "seguido; las señales de que ya te toca están en <a href=\"blog/cada-cuanto-hacerse-una-limpieza-facial\">cada cuánto hacerse una limpieza facial</a>.</li></ul>"),
+    ("Limpieza médica o limpieza de spa",
+     "<p>Las dos pueden sentirse bien. La diferencia es quién mira tu piel antes de tocarla. Aquí la hace personal entrenado bajo "
+     "supervisión médica, y se ajusta a lo que vimos en tu piel.</p>"
+     "<p>Si nunca te has hecho nada en la cara, es una buena manera de conocernos. Sales sabiendo qué le sirve a tu piel, y hacerte algo "
+     "más queda en tus manos.</p>"),
+    ("¿Cuánto cuesta la limpieza facial en Pereira?",
+     "<p>No publicamos un valor fijo porque depende de lo que encontremos en tu piel y de los activos que necesite.</p>"
+     "<p>La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento. En esa cita te damos el valor "
+     "de la limpieza antes de empezar y, si el médico lo considera adecuado y tú quieres, te la puedes hacer ese mismo día.</p>"
+     "<p>Si estás comparando precios, en <a href=\"blog/cuanto-vale-una-limpieza-facial-en-pereira\">cuánto vale una limpieza facial en Pereira</a> "
+     "te explicamos qué debería incluir una cotización antes de compararla.</p>"
+     "<p>Antes de la cita, anota qué cremas o medicamentos te estás poniendo en la cara y llévalo.</p>"),
+]
+_LSEO["faq"] = []
+
 # página de valoración
 VALORACION_PASOS = [
     ("Conversamos", "Qué te gustaría mejorar, qué no quieres cambiar y qué te has hecho antes."),
@@ -712,7 +792,8 @@ FRASE_PRECIO_FAQ = " La valoración con la Dra. Valeria Enciso cuesta $150.000 y
 VALORACION_PRECIO = "Tu valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."
 COSTO_VALORACION = ("¿La valoración tiene costo?", "Sí. La valoración de medicina estética con la Dra. Valeria Enciso cuesta $150.000 y ese valor se abona a tu tratamiento. En la cita revisamos tu caso y definimos un plan, sin compromiso de hacerte ningún tratamiento. Si tu consulta es de medicina vascular, te confirmamos el valor al agendar.")
 CON_PRECIO = ["bioestimuladores", "skinboosters", "peelings-medicos", "microagujas", "manchas-y-melasma",
-              "relleno-de-labios", "tratamiento-de-ojeras", "hiperhidrosis", "cicatrices-de-acne"]
+              "relleno-de-labios", "tratamiento-de-ojeras", "hiperhidrosis", "cicatrices-de-acne",
+              "limpieza-facial-medica"]   # 23-dic-2026 (T39)
 # 7-dic-2026 · Laura: "en Skin Haus son los mismos precios de noon" → los de noon (capacitacion.py PRECIOS, piezas de Laura del 1-oct-2026).
 # Van en /precios y en la primera pantalla de cada página que NO está congelada (las de EN_CORTO esperan al 20-dic).
 PRECIOS_TRAT = {

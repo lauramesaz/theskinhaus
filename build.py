@@ -844,14 +844,16 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
           faq_ld(preguntas), migas_ld(migas)]
     if con_precio:
         ld.append(servicio_valoracion_ld())
-    if t.get("autor"):                 # 15-dic-2026 (T37): página médica firmada por el equipo, con su médico vascular
+    if t.get("autor"):                 # 15-dic-2026 (T37): página médica firmada por el equipo (vascular o, desde el 23-dic, limpieza facial)
         ld.append({"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + "#pagina", "url": url,
                    "name": re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "inLanguage": "es-CO", "dateModified": t.get("fecha", "2026-12-15"),
                    "audience": {"@type": "Patient"}, "isPartOf": {"@id": DOMINIO + "/#web"},
                    "author": {"@id": DOMINIO + "/#clinica"},
                    # 22-dic-2026 (T38): /varices declara su tema propio (escleroterapia); el eco-doppler sigue como examen
                    "about": t.get("about_ld") or {"@type": "MedicalTest", "name": t["nombre"], "usedToDiagnose": [{"@type": "MedicalCondition", "name": n} for n in ("Várices", "Insuficiencia venosa")]},
-                   "mentions": {k: v for k, v in vascular_ld(sin_otra_marca=True).items() if k != "@context"}})
+                   # 23-dic-2026 (T39): las páginas de estética con firma mencionan a su médica, no al médico vascular
+                   "mentions": ({k: v for k, v in vascular_ld(sin_otra_marca=True).items() if k != "@context"} if esp_slug == "medicina-vascular"
+                                else {"@id": DOMINIO + "/" + MEDICA_ESTETICA["slug"] + "#medica"})})
     if t["slug"] in EN_CORTO:
         ld.append(web_ld(t["slug"], re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "MedicalWebPage", {"@type": "MedicalProcedure", "name": t["nombre"], "url": url}))
     titulo = seo.get("titulo", "%s en Pereira · The Skin Haus" % t["nombre"])

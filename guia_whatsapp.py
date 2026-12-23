@@ -298,7 +298,7 @@ def _trat():
             "que": _corto(t.get("linea", "") + " " + t.get("intro", ""), 2),
             "datos": [x for x in (("Duración", dur), ("Sesiones", ses), ("Recuperación", rec)) if x[1]],
             "para": list(t.get("para", []))[:3],
-            "faq": [list(f) for f in list(t.get("faq", []))[:3]],
+            "faq": [[q, re.sub("<[^>]+>", "", r)] for q, r in list(t.get("faq", []))[:3]],   # 23-dic-2026: sin etiquetas (si no, se ven escapadas)
             "info": "Te dejo la información de %s: %s/%s ¿Quieres que te agende la valoración para ver tu caso?" % (en_frase, WEB, t["slug"]),
             "precio": "El valor de %s depende de tu caso. Te lo damos exacto en tu valoración con la %s, antes de empezar. ¿Te agendo esta semana?" % (en_frase, DRA),
         })
