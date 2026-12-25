@@ -14,7 +14,7 @@ Revisión del 21-dic-2026 con Search Console del 22-nov al 19-dic (la siguiente 
 
 1. [mejorada 2026-12-22 · title y descripción nuevos (consenso de 15 especialistas), FAQ de hialuronidasa y enlace a que-es-la-hialuronidasa] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 225 apariciones, 1 clic, puesto 15,0 · libre desde 2026-12-19 (mejorada el 28-nov)
 2. [mejorada 2026-12-23 · lista de 4 preguntas antes de la valoración, frase de relleno fuera] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 85 apariciones, 1 clic, puesto 19,0 · libre desde 2026-12-22 (mejorada el 1-dic)
-3. [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 48 apariciones, 1 clic, puesto 7,4 · libre desde 2026-12-23 (mejorada el 2-dic)
+3. [mejorada 2026-12-25 · tabla 'qué ves / qué hacer' con guía Murray 2021 y FDA, enlace a hialuronidasa] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 48 apariciones, 1 clic, puesto 7,4 · libre desde 2026-12-23 (mejorada el 2-dic)
 4. [pendiente] / (inicio) · para Claude · 26 apariciones, 1 clic, puesto 17,6 · libre desde 2026-12-20 (título y bloque "En corto" del 29-nov)
 5. [pendiente] /precios · para Claude (build.py) · 21 apariciones, 1 clic, puesto 9,9 · libre desde 2026-12-28 (página creada el 7-dic)
 

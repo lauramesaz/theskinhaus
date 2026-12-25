@@ -5,6 +5,10 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 ## Activas
 
+- 2026-12-25 · 1 Redactor (morados-e-inflamacion-despues-del-acido-hialuronico, mejora) · Gancho de relleno sin respaldo: "La FDA agrega algo que casi nadie cuenta:" · Atribuye y di el dato: "La FDA también advierte que algunos efectos pueden aparecer semanas, meses o incluso años después."
+- 2026-12-25 · 1 Redactor (morados-e-inflamacion-despues-del-acido-hialuronico, mejora) · Muletilla que se defiende en vez de decir: "no es una ocurrencia nuestra" · Di la relación con la fuente: "La lista de arriba coincide con la guía clínica…"
+- 2026-12-25 · 1 Redactor (morados-e-inflamacion-despues-del-acido-hialuronico, mejora) · Párrafo nuevo de 6 líneas con dos ideas (señales y tiempos de la guía) en un solo bloque · Una idea por párrafo, como lo exige el manual (2 a 4 líneas).
+
 - 2026-12-24 · 1 Redactor (diferencia-entre-peeling-y-limpieza-facial) · Entrada que abre con la definición de la keyword ("La diferencia entre peeling y limpieza facial es esta:…"), otra vez (multada 10-23, 11-05, 12-07, 12-10, 12-14 y 12-21), y la misma idea "una limpia, el otro renueva" repetida en descripción, intro, entrada y FAQ · Abre con lo que ve la lectora ("Dos nombres en la lista de tratamientos y los dos suenan a lo mismo") y da a descripción e intro otro contenido: recuperación, orden y frecuencia.
 - 2026-12-24 · 1 Redactor (diferencia-entre-peeling-y-limpieza-facial) · Descripción que abre con la keyword y dos puntos (multada 11-07, 11-11 y 11-29) · Abre con la situación: "¿Poros tapados o manchas? Cada problema tiene su cabina: qué trata el peeling, qué trata la limpieza facial…"
 - 2026-12-24 · 1 Redactor (diferencia-entre-peeling-y-limpieza-facial) · Muletillas que anuncian en vez de decir: "Veamos cómo se decide.", "Y una limitación honesta:", "Cleveland Clinic lo resume así:" (multadas 12-10) · Di el contenido: "Ninguno de los dos hace todo." y "Según Cleveland Clinic, cuanto más profundo…"
