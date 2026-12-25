@@ -771,6 +771,126 @@ _LSEO["secciones"] = [
 ]
 _LSEO["faq"] = []
 
+# 25-dic-2026 (T45, Search Console Colombia 27-nov a 24-dic): "armonizacion facial pereira" en puesto 10,2 (6 apariciones)
+# en esta página, la búsqueda de dinero sin trabajar mejor puesta. Receta de /limpieza-facial-medica (T39) y /varices (T38):
+# title y H1 con la búsqueda, entrada que responde, para quién sí y para quién no, qué esperar, de qué depende el precio.
+# Precio: /precios no publica valor de la armonización ("dependen de lo que encontremos"); sí el de la valoración ($150.000,
+# se abona), así que entra a CON_PRECIO. Datos de la clínica: los que ya publica la web (tiempos de cada tratamiento en
+# ESTETICA, hialuronidasa, margen de dos semanas antes de un evento, mismo día si el médico lo considera adecuado).
+# Datos de salud: FDA, ASPS, AAD, MedlinePlus y Manual MSD, abiertas el 25-dic-2026. "Toxina botulínica", nunca la marca.
+# Las secciones de ampliacion.py ("Cada tratamiento tiene su propio tiempo", "Tu primera armonización…", "Cuándo no es lo
+# que necesitas") y la pregunta de respuestas_ia.FAQ_NUEVAS pasaron aquí, reescritas sin la marca.
+F_FDA_REL = "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"   # FDA: Dermal Fillers (Soft Tissue Fillers)
+F_FDA_CONS = "https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more"  # FDA: Dermal Filler Do's and Don'ts
+F_ASPS_CAND = "https://www.plasticsurgery.org/cosmetic-procedures/dermal-fillers/candidates"                     # ASPS: Dermal fillers, candidates
+F_AAD_REL = "https://www.aad.org/public/cosmetic/wrinkles/fillers-preparation"                                  # AAD: Fillers, preparation
+F_ML_TOX = "https://medlineplus.gov/spanish/druginfo/meds/a608013-es.html"                                       # MedlinePlus: inyección de toxina botulínica tipo A
+F_MSD_TDC = ("https://www.msdmanuals.com/es/professional/trastornos-psiqui%C3%A1tricos/"
+             "trastorno-obsesivo-compulsivo-y-trastornos-relacionados/trastorno-dism%C3%B3rfico-corporal")     # Manual MSD (profesionales): trastorno dismórfico corporal
+F_MSD_TDC_H = ("https://www.msdmanuals.com/es/hogar/breve-informaci%C3%B3n-trastornos-de-salud-mental/"
+               "trastorno-obsesivo-compulsivo-y-trastornos-relacionados/trastorno-dism%C3%B3rfico-corporal")   # Manual MSD (pacientes)
+_ARM = next(b for b in BUSQUEDAS if b["slug"] == "armonizacion-facial")
+_ARM["titulo"] = "Armonización facial en Pereira, por etapas · Skin Haus"
+_ARM["h1"] = "Armonización facial en Pereira, <em>por etapas</em>"
+_ARM["desc"] = ("¿Cara cansada o sin proporción? Así planeamos una armonización facial en Pereira: qué incluye, para quién "
+                "no es, qué esperar y de qué depende el valor.")
+_ARM["sub_hero"] = ("Te vemos de frente, de perfil y en movimiento, y elegimos contigo una primera etapa con poca cantidad. "
+                    "Lo demás se decide después del control. "
+                    "Te valora la Dra. Valeria Enciso, médica estética, en la Torre Médica Oval de Pereira.")
+_ARM["boton_hero"] = "Pide tu valoración por WhatsApp"
+_ARM["aviso_hero"] = ("Valoración presencial en la Torre Médica Oval, consultorio 904 · El plan y su valor te los damos antes de empezar.")
+_ARM["autor"] = "Texto: The Skin Haus · Actualizado el 25 de diciembre de 2026 · Fuentes consultadas el 25 de diciembre de 2026."
+_ARM["fecha"] = "2026-12-25"
+_ARM["about_ld"] = {"@type": "MedicalProcedure", "name": "Armonización facial",
+                    "description": "Plan por etapas para el rostro completo que puede combinar ácido hialurónico, toxina botulínica, "
+                                   "bioestimuladores de colágeno y skinboosters, según la valoración médica."}
+_ARM["faq"] = [
+    ("¿Cuánto cuesta una armonización facial en Pereira?", "No hay una tarifa única. Antes de empezar te damos el valor de cada etapa, "
+     "así puedes decidir si sigues después del control. "
+     "La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento."),
+    ("¿Se hace todo en una sola cita?", "No siempre. Los skinboosters suelen empezar con una serie de 3 sesiones, "
+     "y la toxina botulínica se revisa en el control de las dos semanas. Lo que sí puede pasar es que la primera etapa sea el mismo "
+     "día de la valoración, si la doctora lo considera adecuado y tú quieres."),
+    ("¿Puedo empezar con un solo tratamiento?", "Sí. Una etapa, un control y luego decidimos juntos si seguimos."),
+    ("¿Cuánto dura el efecto de una armonización facial?", "Depende de lo que lleve tu plan, porque cada tratamiento dura distinto. "
+     "La toxina botulínica se repite por lo general cada 4 a 6 meses; el ácido hialurónico dura de 9 a 18 meses según la zona, y los "
+     "bioestimuladores, de 12 a 24 meses según el producto, tu piel y tus hábitos. Así que no todo se repite al mismo tiempo."),
+    ("¿Qué pasa si no me gusta el resultado?", "Lo hablamos en el control. El ácido hialurónico se puede disolver con una enzima, la "
+     "hialuronidasa, si fuera necesario, y el efecto de la toxina botulínica es temporal. Los bioestimuladores actúan poco a poco y duran "
+     "de 12 a 24 meses, así que se deciden con más calma. Empezar con poca cantidad nos deja ese margen."),
+    ("¿Me la puedo hacer si estoy embarazada o lactando?", "No es el momento. La " + _fte(F_FDA_REL, "FDA") + " dice que no se conoce la "
+     "seguridad de los rellenos durante el embarazo ni la lactancia, y " + _fte(F_ML_TOX, "MedlinePlus") + " pide avisarle al médico antes "
+     "de la toxina botulínica. Si quieres, en la valoración dejamos el plan listo para después."),
+]
+_ARM["secciones"] = [
+    ("Qué puede incluir una armonización facial",
+     "<ul><li><strong><a href=\"acido-hialuronico\">Ácido hialurónico</a></strong> para devolver soporte en pómulos, mentón o mandíbula, "
+     "o para <a href=\"relleno-de-labios\">labios</a> y <a href=\"tratamiento-de-ojeras\">ojeras hundidas</a>.</li>"
+     "<li><strong><a href=\"toxina-botulinica\">Toxina botulínica</a></strong> para relajar líneas de expresión.</li>"
+     "<li><strong><a href=\"bioestimuladores\">Bioestimuladores</a></strong> para firmeza y calidad de piel.</li>"
+     "<li><strong><a href=\"skinboosters\">Skinboosters</a></strong> para hidratación y luz.</li></ul>"
+     "<p>No siempre hacen falta todos. Muchas veces dos cosas bien elegidas hacen más que cinco.</p>"
+     "<p>Un relleno es un procedimiento médico, no un tratamiento cosmético, según la " + _fte(F_FDA_REL, "FDA") + ". "
+     "Lo indica y lo aplica un médico después de verte.</p>"),
+    ("Para quién sí y para quién no",
+     "<ul><li><strong>Suele ser para ti</strong> si lo que te molesta no es una zona sola sino el conjunto, y prefieres ir paso a paso. La " + _fte(F_ASPS_CAND, "ASPS") + " (la sociedad de cirujanos "
+     "plásticos de Estados Unidos) describe como buen candidato a los rellenos a quien está sano, no fuma y tiene metas realistas.</li>"
+     "<li><strong>Embarazo o lactancia: se aplaza.</strong> No se conoce la seguridad de los rellenos en esas etapas (" + _fte(F_FDA_REL, "FDA") + "), "
+     "y antes de la toxina botulínica hay que contarle al médico si estás embarazada o lactando (" + _fte(F_ML_TOX, "MedlinePlus") + ").</li>"
+     "<li><strong>Infección o piel inflamada en la zona: primero se maneja eso.</strong> La " + _fte(F_FDA_REL, "FDA") + " indica aplazar "
+     "el relleno hasta controlar la inflamación, y la toxina no se inyecta en una zona infectada (" + _fte(F_ML_TOX, "MedlinePlus") + "). "
+     "Si te salen fuegos (herpes labial), cuéntalo (" + _fte(F_AAD_REL, "AAD") + ").</li>"
+     "<li><strong>Problemas de coagulación, alergias graves o medicamentos: dilo antes.</strong> La " + _fte(F_FDA_REL, "FDA") + " pide "
+     "avisar si tienes un trastorno de la coagulación o alergias graves. La " + _fte(F_AAD_REL, "AAD") + " pide contar todos los medicamentos, "
+     "también los de venta libre, como aspirina o ibuprofeno, y suplementos como vitamina E, ajo, jengibre o hierba de San Juan.</li>"
+     "<li><strong>Enfermedades de los músculos o los nervios, como la miastenia gravis o la ELA.</strong> Con ellas el riesgo de que la toxina "
+     "se extienda fuera de la zona probablemente es mayor (" + _fte(F_ML_TOX, "MedlinePlus") + "). Cuéntalo antes de empezar.</li>"
+     "<li><strong>Si quieres otra cara, no es para ti.</strong> No copiamos rostros de redes sociales. Si algo no te va a favorecer, "
+     "te lo decimos aunque lo traigas en la lista.</li>"
+     "<li><strong>Si un defecto que otros no ven te ocupa la cabeza horas cada día, primero habla con un profesional de salud mental.</strong> "
+     "El trastorno dismórfico corporal hace gastar mucho tiempo y energía preocupándose por el aspecto (" + _fte(F_MSD_TDC_H, "Manual MSD") + "). "
+     "En esas personas, los tratamientos estéticos no suelen funcionar y pueden aumentar la preocupación (" + _fte(F_MSD_TDC, "Manual MSD") + "). "
+     "Si lo notamos en la valoración, te lo decimos con respeto.</li>"
+     "<li><strong>Flacidez marcada o bolsas debajo de los ojos: puede que la respuesta sea otra.</strong> Para algunas personas, una cirugía "
+     "como un lifting o una cirugía de párpados puede ser lo más indicado (" + _fte(F_ASPS_CAND, "ASPS") + ").</li></ul>"),
+    ("Qué esperar: cada tratamiento tiene su tiempo",
+     "<p>Una armonización no se ve completa al salir de la cita.</p>"
+     "<ul><li><strong>Toxina botulínica.</strong> Empieza a notarse entre el día 3 y el 7 y se ve completa hacia las dos semanas, "
+     "cuando hacemos control.</li>"
+     "<li><strong>Ácido hialurónico.</strong> El soporte se ve desde el principio, pero puede haber inflamación leve de 24 a 72 horas.</li>"
+     "<li><strong>Bioestimuladores.</strong> El colágeno tarda: los cambios se notan hacia la semana 6 a 8 y siguen mejorando por meses.</li>"
+     "<li><strong>Skinboosters.</strong> La serie inicial suele ser de 3 sesiones, con 3 a 4 semanas entre una y otra.</li></ul>"
+     "<p>Vemos cómo responde tu cara a un paso antes de dar el siguiente.</p>"),
+    ("Lo que puede pasar después",
+     "<ul><li><strong>Lo frecuente.</strong> Moretones, hinchazón, enrojecimiento, dolor o picazón donde se inyectó. Suelen aparecer pronto "
+     "y muchas veces se van en días o semanas (" + _fte(F_FDA_CONS, "FDA") + ").</li>"
+     "<li><strong>Lo más serio.</strong> El riesgo más importante de los rellenos es que entren a un vaso sanguíneo por accidente, lo que "
+     "puede causar muerte de la piel, un derrame cerebral o ceguera (" + _fte(F_FDA_CONS, "FDA") + "). Por eso la FDA aconseja que los "
+     "aplique un profesional de la salud con licencia y experiencia, y no comprar rellenos que se venden directo al público.</li>"
+     "<li><strong>Con la toxina botulínica.</strong> Puede caer un párpado o una ceja, o costar mover parte de la cara "
+     "(" + _fte(F_ML_TOX, "MedlinePlus") + ").</li>"
+     "<li><strong>No es para siempre.</strong> El efecto de la mayoría de los rellenos aprobados por la FDA es temporal (" + _fte(F_FDA_CONS, "FDA") + "), "
+     "y el plan incluye mantenimiento.</li></ul>"
+     "<p>Si después de la cita algo te duele cada vez más o te preocupa, escríbenos de inmediato.</p>"
+     "<p>Si hay una fecha que importa, cuenta hacia atrás desde ese día: la toxina necesita unas dos semanas para verse completa, y después del ácido "
+     "hialurónico conviene dejar por lo menos dos semanas de margen por la inflamación o algún morado.</p>"),
+    ("Tu primera armonización facial en Pereira: por dónde empezar",
+     "<p>No hace falta llegar con la lista hecha. Basta con saber qué te molesta cuando te ves en una foto y qué te gusta tal como está.</p>"
+     "<p>Con eso, y viéndote en persona de frente, de perfil y en movimiento, elegimos la primera etapa. Preferimos empezar por lo que más "
+     "aporta a la proporción con menos producto. Lo demás, después del control.</p>"
+     "<p>Lleva anotados los medicamentos y suplementos que tomas y los tratamientos que te has hecho en la cara. Si vienes desde Dosquebradas, "
+     "Santa Rosa de Cabal, La Virginia o Cartago, pregunta cuántas citas tiene tu plan para organizar los viajes.</p>"),
+    ("De qué depende el valor de tu armonización facial",
+     "<p>No publicamos un valor fijo porque cada plan es distinto. El valor depende de:</p>"
+     "<ul><li>qué zonas se trabajan;</li><li>qué tratamientos entran en el plan;</li><li>cuánto producto hace falta;</li>"
+     "<li>en cuántas etapas se reparte.</li></ul>"
+     "<p>La valoración con la Dra. Valeria Enciso cuesta $150.000 y se abona a tu tratamiento. En esa cita te damos el valor de cada etapa "
+     "antes de empezar y, si la doctora lo considera adecuado y tú quieres, la primera etapa puede ser ese mismo día.</p>"
+     "<p>Si estás comparando cotizaciones, en <a href=\"blog/cuanto-cuesta-una-armonizacion-facial-en-pereira\">cuánto cuesta una armonización "
+     "facial en Pereira</a> te explicamos qué debería traer cada una. Los valores que sí publicamos, tratamiento por tratamiento, están en "
+     "<a href=\"precios\">precios</a>.</p>"),
+]
+
 # página de valoración
 VALORACION_PASOS = [
     ("Conversamos", "Qué te gustaría mejorar, qué no quieres cambiar y qué te has hecho antes."),
@@ -793,7 +913,8 @@ VALORACION_PRECIO = "Tu valoración con la Dra. Valeria Enciso cuesta $150.000 y
 COSTO_VALORACION = ("¿La valoración tiene costo?", "Sí. La valoración de medicina estética con la Dra. Valeria Enciso cuesta $150.000 y ese valor se abona a tu tratamiento. En la cita revisamos tu caso y definimos un plan, sin compromiso de hacerte ningún tratamiento. Si tu consulta es de medicina vascular, te confirmamos el valor al agendar.")
 CON_PRECIO = ["bioestimuladores", "skinboosters", "peelings-medicos", "microagujas", "manchas-y-melasma",
               "relleno-de-labios", "tratamiento-de-ojeras", "hiperhidrosis", "cicatrices-de-acne",
-              "limpieza-facial-medica"]   # 23-dic-2026 (T39)
+              "limpieza-facial-medica",   # 23-dic-2026 (T39)
+              "armonizacion-facial"]      # 25-dic-2026 (T45)
 # 7-dic-2026 · Laura: "en Skin Haus son los mismos precios de noon" → los de noon (capacitacion.py PRECIOS, piezas de Laura del 1-oct-2026).
 # Van en /precios y en la primera pantalla de cada página que NO está congelada (las de EN_CORTO esperan al 20-dic).
 PRECIOS_TRAT = {

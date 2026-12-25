@@ -8,7 +8,7 @@ from ampliacion import NOSOTROS_TEXTO, VALORACION_TEXTO   # 27-oct-2026: página
 import blog
 import codigos_wa
 import calculadora   # /cuando-repetir (9-nov-2026): calculadora permanente, armada desde tu-fecha.html
-from respuestas_ia import EN_CORTO, EN_CORTO_FECHA, PREGUNTA_DE, FAQ_NUEVAS, FAQ_H2   # 29-nov-2026: bloques "En corto" para la IA
+from respuestas_ia import EN_CORTO, EN_CORTO_FECHA, EN_CORTO_FECHA_DE, PREGUNTA_DE, FAQ_NUEVAS, FAQ_H2   # 29-nov-2026: bloques "En corto" para la IA
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 # 7-dic-2026: la versión de app.js (?v=) es la huella de su contenido, no la hora del build. Antes cambiaba en cada
@@ -525,20 +525,21 @@ def en_corto(clave, primero=True):
     """29-nov-2026: bloque visible "En corto" (respuesta directa para la IA) + fecha de actualización. Vacío si la página no tiene."""
     if clave not in EN_CORTO:
         return ""
-    a, m, d = EN_CORTO_FECHA.split("-")
+    fecha = EN_CORTO_FECHA_DE.get(clave, EN_CORTO_FECHA)   # 25-dic-2026 (T45): fecha propia si el bloque se revisó después
+    a, m, d = fecha.split("-")
     meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
     return '''<section class="bloque" style="padding-top:clamp(40px,5vw,70px)%s"><div class="caja" style="max-width:900px">
   <p class="ceja rev centro">En corto</p>
   <p class="sub rev centro" style="margin:22px auto 0">%s</p>
   <p class="aviso rev centro">Actualizado el <time datetime="%s">%d de %s de %s</time></p>
-</div></section>''' % ("" if primero else ";padding-bottom:0", EN_CORTO[clave], EN_CORTO_FECHA, int(d), meses[int(m) - 1], a)
+</div></section>''' % ("" if primero else ";padding-bottom:0", EN_CORTO[clave], fecha, int(d), meses[int(m) - 1], a)
 
 
 def web_ld(clave, nombre, tipo="WebPage", sobre=None):
     """WebPage con dateModified para las páginas con bloque "En corto" (29-nov-2026)."""
     url = DOMINIO + "/" + ("" if clave == "index" else clave)
     return {"@context": "https://schema.org", "@type": tipo, "@id": url + "#pagina", "url": url, "name": nombre, "inLanguage": "es-CO",
-            "dateModified": EN_CORTO_FECHA, "isPartOf": {"@id": DOMINIO + "/#web"}, "about": sobre or {"@id": DOMINIO + "/#clinica"},
+            "dateModified": EN_CORTO_FECHA_DE.get(clave, EN_CORTO_FECHA), "isPartOf": {"@id": DOMINIO + "/#web"}, "about": sobre or {"@id": DOMINIO + "/#clinica"},
             "abstract": re.sub("<[^>]+>", "", EN_CORTO[clave])}
 
 
@@ -796,7 +797,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
     acciones = '<div class="acciones rev">%s%s</div>' % (boton_wa(msg_cita, "hero", t.get("boton_hero", "Agenda por WhatsApp")), por_formulario("hero"))
     if t.get("aviso_hero"):            # 15-dic-2026 (T37): línea corta bajo el botón (eco-doppler: ayuno, duración y valor)
         acciones += '\n  <p class="aviso rev">%s</p>' % t["aviso_hero"]
-    con_precio = t["slug"] in CON_PRECIO and t["slug"] not in EN_CORTO   # 7-dic-2026: las páginas congeladas no cambian
+    # 7-dic-2026: las páginas congeladas no cambian. 25-dic-2026 (T45): la congelación terminó el 20-dic; una página con bloque
+    # que se rehízo después (fecha propia) ya puede mostrar el valor de la valoración.
+    con_precio = t["slug"] in CON_PRECIO and (t["slug"] not in EN_CORTO or t.get("fecha", "") >= "2026-12-20")
     if con_precio:
         if t["slug"] in PRECIOS_TRAT:      # 7-dic-2026: precio del tratamiento (los mismos de noon) + enlace a /precios
             acciones += '\n  <p class="aviso rev">%s. <a class="subrayado" href="precios">Ver todos los precios</a></p>' % " · ".join(
@@ -854,7 +857,9 @@ def tratamiento(t, hermanos, esp_slug, esp_nombre, etiqueta, padre=None):
                    # 23-dic-2026 (T39): las páginas de estética con firma mencionan a su médica, no al médico vascular
                    "mentions": ({k: v for k, v in vascular_ld(sin_otra_marca=True).items() if k != "@context"} if esp_slug == "medicina-vascular"
                                 else {"@id": DOMINIO + "/" + MEDICA_ESTETICA["slug"] + "#medica"})})
-    if t["slug"] in EN_CORTO:
+        if t["slug"] in EN_CORTO:      # 25-dic-2026 (T45): un solo MedicalWebPage por página (mismo @id); lleva el resumen del bloque
+            ld[-1]["abstract"] = re.sub("<[^>]+>", "", EN_CORTO[t["slug"]])
+    if t["slug"] in EN_CORTO and not t.get("autor"):
         ld.append(web_ld(t["slug"], re.sub("<[^>]+>", "", seo.get("h1", t["nombre"])), "MedicalWebPage", {"@type": "MedicalProcedure", "name": t["nombre"], "url": url}))
     titulo = seo.get("titulo", "%s en Pereira · The Skin Haus" % t["nombre"])
     desc = seo.get("desc", "%s %s" % (t["linea"], t["intro"][:110].rsplit(" ", 1)[0] + "…"))

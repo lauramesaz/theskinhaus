@@ -40,29 +40,8 @@ POR_SLUG["hiperhidrosis"]["faq"] += [
 
 
 # ================================================================== armonización facial
-POR_SLUG["armonizacion-facial"]["secciones"] += [
-    ("Cada tratamiento tiene su propio tiempo",
-     '<p>Una armonización no se ve completa al salir de la cita. Cada parte del plan avanza a su ritmo, y conviene saberlo antes de empezar.</p>'
-     '<ul><li><strong>Bótox.</strong> Empieza a notarse entre el día 3 y el 7 y se ve completo hacia las dos semanas, cuando hacemos control.</li>'
-     '<li><strong>Ácido hialurónico.</strong> El soporte se ve desde el principio, pero puede haber inflamación leve de 24 a 72 horas.</li>'
-     '<li><strong>Bioestimuladores.</strong> El colágeno tarda: los cambios se notan hacia la semana 6 a 8 y siguen mejorando por meses.</li>'
-     '<li><strong>Skinboosters.</strong> La serie inicial suele ser de 3 sesiones, con 3 a 4 semanas entre una y otra.</li></ul>'
-     '<p>Por eso vamos por etapas. Vemos cómo responde tu cara a un paso antes de dar el siguiente.</p>'),
-    ("Tu primera armonización facial en Pereira: por dónde empezar",
-     '<p>No hace falta llegar con la lista hecha. Basta con saber qué te molesta cuando te ves en una foto y qué te gusta tal como está.</p>'
-     '<p>Con eso, y viéndote en persona, elegimos la primera etapa. Preferimos empezar por lo que más aporta a la proporción con menos producto.</p>'
-     '<p>Lo demás, después del control.</p>'
-     '<p>Si vienes desde Dosquebradas, Santa Rosa de Cabal, La Virginia o Cartago, pregunta en la valoración cuántas citas tiene tu plan. Así organizas los viajes desde el principio.</p>'),
-    ("Cuándo no es lo que necesitas",
-     '<p>Si lo que te molesta es una flacidez marcada, ningún inyectable reemplaza una cirugía. Con algunas bolsas debajo de los ojos pasa algo parecido: rellenarlas puede empeorarlas.</p>'
-     '<p>Tampoco conviene empezar un plan completo con el evento encima. El bótox necesita unas dos semanas para verse completo, y después del ácido hialurónico se recomienda un margen de por lo menos dos semanas por la inflamación o algún morado. Para el grado o el matrimonio de diciembre, cuenta hacia atrás.</p>'
-     '<p>En cualquiera de esos casos te lo decimos en la valoración y te orientamos.</p>'),
-]
-POR_SLUG["armonizacion-facial"]["faq"] += [
-    ("¿Qué pasa si no me gusta el resultado?", "Lo hablamos en el control. El ácido hialurónico se puede disolver con una enzima, la hialuronidasa, si fuera necesario. Y el efecto del bótox es temporal. Los bioestimuladores, en cambio, actúan poco a poco y su efecto dura de 12 a 24 meses, según el producto y tu piel, así que se deciden con más calma. Por eso empezamos con poca cantidad: es más fácil completar que quitar."),
-    ("¿Cuánto tiempo toma una armonización facial completa?", "Depende de cuántas etapas tenga tu plan y de qué tratamientos incluya. El bótox se ve completo hacia las dos semanas y los bioestimuladores empiezan a notarse hacia la semana 6 a 8. En la valoración te decimos los tiempos de tu plan."),
-    ("¿Puedo empezar con un solo tratamiento?", "Sí, y muchas veces conviene: una etapa, un control y luego decidimos juntos si seguimos."),
-]
+# 25-dic-2026 (T45): las secciones y preguntas de armonización pasaron a datos.py (bloque _ARM), reescritas con
+# "toxina botulínica" y con sus fuentes. No volver a sumarlas aquí.
 
 
 # ================================================================== cicatrices de acné

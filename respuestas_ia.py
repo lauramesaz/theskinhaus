@@ -9,6 +9,7 @@
 # hasta el 30-nov (relleno de labios y los 2 artículos de ácido hialurónico): ver _agencia/mejoras.md.
 
 EN_CORTO_FECHA = "2026-11-29"          # fecha visible "Actualizado" y dateModified de las páginas con bloque
+EN_CORTO_FECHA_DE = {"armonizacion-facial": "2026-12-25"}   # 25-dic-2026 (T45): páginas cuyo bloque se revisó después
 
 EN_CORTO = {
     "index": (
@@ -37,7 +38,7 @@ EN_CORTO = {
         'para qué alcanza una jeringa, lee <a class="subrayado" href="blog/cuanto-rinde-1-ml-de-acido-hialuronico">cuánto rinde 1 ml de ácido hialurónico</a>.'),
     "armonizacion-facial": (
         'En The Skin Haus, en la Torre Médica Oval de Pereira, la armonización facial es un plan por etapas que mira el rostro completo antes '
-        'de tocar una zona: puede combinar ácido hialurónico, bótox, bioestimuladores o skinboosters, en poca cantidad. Te valora la '
+        'de tocar una zona: puede combinar ácido hialurónico, toxina botulínica, bioestimuladores o skinboosters, en poca cantidad. Te valora la '
         '<a class="subrayado" href="dra-valeria-enciso">Dra. Valeria Enciso</a>, médica estética, y te propone el plan con tiempos y costos claros. '
         'El valor depende de las zonas y los tratamientos, y se da por etapas en la valoración.'),
     "nosotros": (
@@ -72,12 +73,7 @@ PREGUNTA_DE = {
 # Preguntas nuevas (pendientes del plan orgánico del 13-nov, libres desde el 24-nov).
 # Armonización: "¿Cuánto dura el efecto?" con los tiempos que ya publica la web (datos.py).
 FAQ_NUEVAS = {
-    "armonizacion-facial": [
-        ("¿Cuánto dura el efecto de una armonización facial?",
-         "Depende de lo que lleve tu plan, porque cada tratamiento dura distinto. El bótox se repite por lo general cada 4 a 6 meses; "
-         "el ácido hialurónico dura de 9 a 18 meses según la zona, y los bioestimuladores, de 12 a 24 meses según el producto, tu piel y tus hábitos. "
-         "Por eso el mantenimiento también se planea por etapas, y en la valoración te decimos qué esperar de tu plan."),
-    ],
+    # 25-dic-2026 (T45): la pregunta de armonización ("¿Cuánto dura el efecto?") pasó a datos.py (_ARM["faq"]), sin la marca.
 }
 
 # Subtítulo de la sección de preguntas (bótox: "bótox en Pereira" también en el h2, pendiente del 13-nov).
