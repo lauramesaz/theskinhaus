@@ -35,6 +35,7 @@ A Laura le llegan solo 3 cifras: **clics sin marca**, **búsquedas de Pereira en
 
 | Lunes | Clics sin marca | Clics de marca | Apariciones | Fijas en 1.ª página (API) | Reseñas | Páginas en Google | Nota |
 |---|---|---|---|---|---|---|---|
+| 28-dic | 14 | 1 | 1.783 | 1 de 15 (2 con datos) | 0 (último dato) | 74 de 77 | Clics sin marca suben (11 a 14) con apariciones que suben (1.420 a 1.783); "armonización facial pereira" entra a primera página (9,9); ventana 29-nov a 26-dic |
 | 21-dic | 11 | 1 | 1.426 | 0 de 15 (2 con datos) | 0 (último dato) | 71 de 75 | Clics sin marca suben (6 a 11) con apariciones que suben (1.299 a 1.426); ventana 22-nov a 19-dic |
 | 14-dic | 6 | 0 | 1.299 | 0 de 15 (1 con datos) | 0 (último dato) | 70 de 73 | Clics sin marca bajan (9 a 6) con apariciones casi iguales (1.317 a 1.299); ventana 15-nov a 12-dic |
 | 7-dic | 9 | 1 | 1.317 | 0 de 15 (2 con datos) | 0 (último dato) | 68 de 70 | Clics sin marca bajan (13 a 9) con apariciones que suben (1.185 a 1.317); ventana 8-nov a 5-dic |

@@ -9,6 +9,56 @@ Aquí se copian los datos cada lunes (la nube no puede abrir Search Console):
 página · impresiones · clics · posición · consultas principales (solo medicina estética).
 Todavía sin datos: la web es nueva y Google tarda unos días en mostrar impresiones.
 
+## Foto del 28-dic-2026 (últimos 28 días: 29-nov a 26-dic)
+
+Totales: **15 clics · 1.788 apariciones · CTR 0,8 % · posición media 32,0**.
+Sin marca: **14 clics · 1.783 apariciones**. Con marca: **1 clic · 5 apariciones**.
+
+**Top 10 búsquedas sin marca:**
+| Consulta | Clics | Apar. | Puesto |
+|---|---|---|---|
+| hiperhidrosis axilar | 0 | 39 | 57,9 |
+| melasma | 0 | 38 | 48,9 |
+| escleroterapia en pereira (vascular) | 0 | 34 | 50,6 |
+| que es mejor sculptra o radiesse | 0 | 28 | 44,8 |
+| melasma que es | 0 | 22 | 71,8 |
+| escleroterapia pereira precio (vascular) | 0 | 20 | 62,6 |
+| hipersudoracion en axilas | 0 | 18 | 46,3 |
+| sudor en las axilas | 0 | 18 | 48,9 |
+| botox y acido hialuronico | 0 | 16 | 69,6 |
+| botox pereira | 0 | 14 | 31,0 |
+
+**Top 10 páginas:**
+| Página | Clics | Apar. | Puesto |
+|---|---|---|---|
+| /eco-doppler-venoso (vascular) | 2 | 118 | 14,0 |
+| / | 2 | 41 | 16,3 |
+| /relleno-de-labios | 2 | 38 | 7,1 |
+| /blog/botox-y-acido-hialuronico-el-mismo-dia | 1 | 129 | 13,7 |
+| /blog/cuanto-rinde-1-ml-de-acido-hialuronico | 1 | 126 | 14,2 |
+| /blog/precio-del-botox-en-pereira | 1 | 35 | 27,3 |
+| /dra-valeria-enciso | 1 | 25 | 2,8 |
+| /precios | 1 | 22 | 9,8 |
+| /aranitas-vasculares (vascular) | 1 | 15 | 25,1 |
+| /blog/medicina-estetica-en-colombia-en-cifras | 1 | 10 | 8,2 |
+
+(Con más apariciones pero 0 clics: /blog/que-es-la-hiperhidrosis-axilar 140, puesto 50,2; /blog/que-es-el-melasma-y-por-que-aparece 121, puesto 58,4; /varices 96, vascular.)
+
+**Búsquedas fijas en Colombia (15):** en primera página: **1 de 15** (2 con datos, 13 sin datos).
+| Búsqueda | Apar. | Clics | Puesto | Página |
+|---|---|---|---|---|
+| botox pereira | 14 | 0 | 31,0 | /blog/precio-del-botox-en-pereira |
+| armonización facial pereira | 8 | 0 | 9,9 | /armonizacion-facial |
+| las otras 13 | 0 | 0 | sin datos | — |
+
+**Búsquedas con 2 o más páginas propias (sin marca):** "botox y acido hialuronico", "acido hialuronico botox", "acido hialuronico y botox" y "botox acido hialuronico" se reparten entre /blog/botox-y-acido-hialuronico-el-mismo-dia (puestos 7,6 a 18 en las que tienen datos) y /blog/botox-o-acido-hialuronico (5,7 a 11,8); ya está libre la revisión de fusión (desde 2026-12-19), pero el primero gana en la mayoría. "botox pereira": /blog/precio-del-botox-en-pereira (puesto 19,3) y /toxina-botulinica (19,8). Vascular: "escleroterapia en pereira" y "escleroterapia pereira precio" repartidas entre /varices, /medicina-vascular, /eco-doppler-venoso y /aranitas-vasculares (puestos 36 a 80).
+
+**Indexación:** 77 páginas en el sitemap, **74 en Google**, 3 todavía no: /blog/que-es-un-skinbooster-y-para-que-sirve, /blog/cuanto-vale-1-ml-de-acido-hialuronico-en-pereira y /blog/botox-para-hombres (las tres: Google no reconoce esta URL).
+
+**Aparte (vascular):** /eco-doppler-venoso 118 apariciones (puesto 14,0, 2 clics), /varices 96 (40,9), /medicina-vascular 75 (54,3), /aranitas-vasculares 15 (25,1, 1 clic), /cuperosis-y-rojeces 5; "escleroterapia en pereira" 34 apariciones, puesto 50,6.
+
+**Lectura:** los clics sin marca suben de 11 a 14 y las apariciones de 1.420 a 1.783; los clics vienen de /relleno-de-labios, la portada, la página de la Dra. y los artículos de ácido hialurónico. Las fijas de Pereira: 1 de 15 en primera página ("armonización facial pereira", puesto 9,9) y "botox pereira" sube a 14 apariciones pero baja de puesto (16,6 a 31,0). Búsquedas nuevas de medicina estética: ninguna sin dueña (sudoración axilar la cubre /hiperhidrosis y /blog/que-es-la-hiperhidrosis-axilar, con 140 apariciones y 0 clics); "cuántas jeringas ácido hialurónico necesito" (14, puesto 14,8) y "1 ml de ácido hialurónico para qué alcanza" (12, puesto 8,2) las cubre /blog/cuanto-rinde-1-ml-de-acido-hialuronico.
+
 ## Foto del 21-dic-2026 (últimos 28 días: 22-nov a 19-dic)
 
 Totales: **12 clics · 1.426 apariciones · CTR 0,8 % · posición media 33,9**.
@@ -391,43 +441,3 @@ Sin marca: **8 clics · 468 apariciones**. Con marca: **0 clics · 8 apariciones
 **Aparte (vascular):** /eco-doppler-venoso 58 apar., 0 clics, puesto 8,4; /aranitas-vasculares 5 apar.; /varices 3 (puesto 40,7); /cuperosis-y-rojeces 1; /medicina-vascular 1.
 
 **Lectura:** frente a la foto del 2-nov (3 clics, 231 apar.) suben los clics a 8 y las apariciones a 476 (la ventana es otra: 11-oct a 7-nov); páginas en Google 40 → 52. Todos los clics son sin marca; la marca casi no se busca (0 clics). Búsqueda nueva de medicina estética: "cuántas jeringas de ácido hialurónico necesito" (puesto 19,3; la cubre /blog/cuanto-rinde-1-ml). "Cuánto dura el bótox" sigue en el puesto 60 a 90.
-
-## Foto del 2-nov-2026 (últimos 28 días: 4-oct a 31-oct)
-
-Totales: **3 clics · 231 impresiones · CTR 1,3 % · posición media 13,3**.
-
-**Top 10 búsquedas (medicina estética; sin vasculares):**
-| Consulta | Clics | Impr. | Posición |
-|---|---|---|---|
-| 1 ml de acido hialuronico | 0 | 5 | 10,0 |
-| 1 ml de ácido hialurónico para que alcanza | 0 | 5 | 9,4 |
-| botox pereira | 0 | 4 | 14,0 |
-| skin haus (marca) | 0 | 4 | 3,8 |
-| armonizacion facial pereira | 0 | 3 | 10,7 |
-| botox en la cara cuanto tiempo dura | 0 | 2 | 87,0 |
-| cuanto dura el botox | 0 | 2 | 82,5 |
-| cuanto dura el botox en la cara | 0 | 2 | 77,0 |
-| ml de acido hialuronico | 0 | 2 | 9,0 |
-| botox es lo mismo que toxina botulinica | 0 | 1 | 8,0 |
-
-**Top 10 páginas:**
-| Página | Clics | Impr. | Posición |
-|---|---|---|---|
-| /relleno-de-labios | 1 | 23 | 7,5 |
-| /nosotros | 1 | 5 | 2,6 |
-| /tratamiento-de-ojeras | 1 | 5 | 4,4 |
-| /blog/cuanto-rinde-1-ml-de-acido-hialuronico | 0 | 55 | 9,5 |
-| /eco-doppler-venoso (vascular) | 0 | 41 | 8,7 |
-| /blog/cuanto-dura-el-botox | 0 | 12 | 64,1 |
-| /blog/botox-o-toxina-botulinica-es-lo-mismo | 0 | 11 | 12,3 |
-| /blog/precio-del-botox-en-pereira | 0 | 10 | 6,5 |
-| / (inicio) | 0 | 9 | 7,4 |
-| /blog/dermapen-cuantas-sesiones-cicatrices-de-acne | 0 | 9 | 8,9 |
-
-**Indexación:** 44 páginas en el sitemap · **40 en Google** · 4 todavía no ("Google no reconoce esta URL"):
-/dra-valeria-enciso, /blog/cuanto-se-pela-la-piel-despues-de-un-peeling, /blog/limpieza-facial-medica-o-de-spa, /blog/sculptra-o-radiesse.
-
-**Salen pero casi nadie abre:** /relleno-de-labios (23 impr., pos. 7,5), /blog/cuanto-rinde-1-ml-de-acido-hialuronico (55 impr., pos. 9,5, 0 clics), /blog/botox-o-toxina-botulinica-es-lo-mismo (11), /blog/precio-del-botox-en-pereira (10, pos. 6,5): mejorar título y descripción.
-
-**Lectura:** frente a la foto anterior (27-oct) suben los clics (1 → 3) y las apariciones (63 → 231), y las páginas en Google pasan de 33 a 40. Búsquedas nuevas de medicina estética: "botox pereira" (pos. 14, cerca de página 1) y "armonización facial pereira" (pos. 10,7). "Cuánto dura el botox" sigue lejos (pos. ~80): el artículo necesita más fuerza. La página de la Dra. Valeria Enciso aún no está en Google.
-

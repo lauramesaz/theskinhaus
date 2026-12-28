@@ -8,19 +8,19 @@ Estados: `[pendiente]` → `[mejorada AAAA-MM-DD · qué cambió]` o `[saltada A
 Tipo: **blog** (se edita `_agencia/articulos/<slug>.html`) o **servicio** (en `datos.py` solo `titulo=` y `desc=` de
 esa página; nada más).
 
-Revisión del 21-dic-2026 con Search Console del 22-nov al 19-dic (la siguiente la reemplaza).
+Revisión del 28-dic-2026 con Search Console del 29-nov al 26-dic (la siguiente la reemplaza).
 
 ## Para mejorar (en orden)
 
-1. [mejorada 2026-12-22 · title y descripción nuevos (consenso de 15 especialistas), FAQ de hialuronidasa y enlace a que-es-la-hialuronidasa] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 225 apariciones, 1 clic, puesto 15,0 · libre desde 2026-12-19 (mejorada el 28-nov)
-2. [mejorada 2026-12-23 · lista de 4 preguntas antes de la valoración, frase de relleno fuera] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 85 apariciones, 1 clic, puesto 19,0 · libre desde 2026-12-22 (mejorada el 1-dic)
-3. [mejorada 2026-12-25 · tabla 'qué ves / qué hacer' con guía Murray 2021 y FDA, enlace a hialuronidasa] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 48 apariciones, 1 clic, puesto 7,4 · libre desde 2026-12-23 (mejorada el 2-dic)
-4. [pendiente] / (inicio) · para Claude · 26 apariciones, 1 clic, puesto 17,6 · libre desde 2026-12-20 (título y bloque "En corto" del 29-nov)
-5. [pendiente] /precios · para Claude (build.py) · 21 apariciones, 1 clic, puesto 9,9 · libre desde 2026-12-28 (página creada el 7-dic)
+1. [pendiente] /blog/botox-y-acido-hialuronico-el-mismo-dia · blog · 129 apariciones, 1 clic, puesto 13,7 · libre desde 2027-01-12 (mejorada el 22-dic)
+2. [pendiente] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 126 apariciones, 1 clic, puesto 14,2 · libre desde 2027-01-13 (mejorada el 23-dic)
+3. [pendiente] /precios · para Claude (build.py) · 22 apariciones, 1 clic, puesto 9,8 · libre desde 2026-12-28 (página creada el 7-dic)
+4. [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 67 apariciones, 0 clics, puesto 7,9 · libre desde 2027-01-15 (mejorada el 25-dic)
+5. [pendiente] /microagujas · servicio (titulo= y desc= en datos.py) · 35 apariciones, 0 clics, puesto 9,3 · libre desde 2026-12-22 (último cambio 1-dic)
 
-Hoy (lunes) la rutina diaria no mejora; mañana martes ya están libres la 1 y la 4, y la 2 desde el 22-dic.
+Hoy (lunes) la rutina diaria no mejora; mañana martes están libres la 3 y la 5. Las 1, 2 y 4 se tocaron la semana pasada: esperar a su fecha.
 
-Salen sin clics pero no entran en la lista: /blog/bioestimuladores-cuando-se-ven-los-resultados (29 apar.; 8,6; libre desde 2026-12-28), /blog/cuanto-se-pela-la-piel-despues-de-un-peeling (24; 8,8), /microagujas (23; 12,8; servicio), /nosotros (15; 15,7) y /medicina-estetica (13; 12,4). /blog/cuando-volver-a-ponerse-botox ya no llega a la lista.
+Salen sin clics pero no entran en la lista: /armonizacion-facial (27 apar.; 11,9; cambió el 25-dic), /blog/dermapen-o-peeling-cual-elegir (26; 14,3), /limpieza-facial-medica (25; 11,3; cambió el 23-dic), /blog/bioestimuladores-cuando-se-ven-los-resultados (23; 9,5), /blog/cuanto-se-pela-la-piel-despues-de-un-peeling (22; 9,1), /nosotros (18; 14,4) y /tratamiento-de-ojeras (17; 10,6).
 
 ## Fusiones pendientes (las agrega Claude; la revisión de los lunes conserva esta sección)
 
@@ -71,28 +71,30 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 
 ## Pedir indexación (máximo 10; la tarea del navegador las pide y las marca)
 
-- [pendiente] /blog/que-son-los-bioestimuladores-de-colageno (Google no reconoce esta URL; publicada el 21-dic)
-- [pendiente] /blog/botox-para-hombres (Google no reconoce esta URL; sigue sin indexar desde el 16-nov)
-- [pendiente] /blog/que-es-el-melasma-y-por-que-aparece (rastreada, actualmente sin indexar)
-- [pendiente] /blog/cuanto-vale-1-ml-de-acido-hialuronico-en-pereira (descubierta, actualmente sin indexar; publicada el 7-dic)
-- [pendiente] /valoracion (cambió el 21-dic)
-- [pendiente] /bioestimuladores (cambió el 21-dic)
-- [pendiente] /blog/ (índice del blog, cambió el 21-dic)
-- [pendiente] /medicina-estetica (cambió el 17-dic)
-- [pendiente] /toxina-botulinica (cambió el 17-dic)
-- [pendiente] /hiperhidrosis (cambió el 17-dic)
+- [pendiente] /blog/que-es-un-skinbooster-y-para-que-sirve (Google no reconoce esta URL; publicada el 28-dic)
+- [pendiente] /blog/cuanto-vale-1-ml-de-acido-hialuronico-en-pereira (Google no reconoce esta URL; publicada el 7-dic)
+- [pendiente] /blog/botox-para-hombres (Google no reconoce esta URL; sigue así desde el 16-nov)
+- [pendiente] /skinboosters (cambió el 28-dic)
+- [pendiente] /blog/ (índice del blog, cambió el 28-dic)
+- [pendiente] /valoracion (cambió el 28-dic)
+- [pendiente] /armonizacion-facial (cambió el 25-dic)
+- [pendiente] /preguntas-frecuentes (cambió el 25-dic)
+- [pendiente] /peelings-medicos (cambió el 24-dic)
+- [pendiente] /limpieza-facial-medica (cambió el 23-dic)
 
 ## Aparte: lo vascular (la agencia no lo toca; queda anotado para Claude y Laura)
 
-- /eco-doppler-venoso · 103 apariciones, 0 clics, puesto 20,7 · /medicina-vascular · 94, puesto 66,8 · /varices · 93, puesto 65,1 · /aranitas-vasculares · 9, puesto 45,3
-- "escleroterapia en pereira": 51 apariciones, puesto 61,9, y "escleroterapia pereira precio": 18, puesto 68,6, repartidas entre 4 páginas vasculares (sin dueña clara; decide Claude)
+- /eco-doppler-venoso · 118 apariciones, 2 clics, puesto 14,0 · /varices · 96, puesto 40,9 · /medicina-vascular · 75, puesto 54,3 · /aranitas-vasculares · 15, 1 clic, puesto 25,1 · /cuperosis-y-rojeces · 5
+- "escleroterapia en pereira": 34 apariciones, puesto 50,6, y "escleroterapia pereira precio": 20, puesto 62,6, repartidas entre 4 páginas vasculares (el puesto mejoró frente a la semana pasada, de 62 a 51; decide Claude si hay dueña clara)
 
 ## Búsquedas sin dueña (solo se anotan; las decide Claude en una sesión de trabajo)
 
-- ninguna nueva de medicina estética. "melasma" (31 apar., puesto 48) y "melasma que es" (17, puesto 78) tienen dueña (/manchas-y-melasma y /blog/que-es-el-melasma-y-por-que-aparece, esta última aún sin indexar); "que es mejor sculptra o radiesse" (18, puesto 43) la cubre /blog/sculptra-o-radiesse; "manchas post acne" (15, puesto 18) la cubre /blog/manchas-que-deja-el-acne.
+- ninguna nueva. Sudoración de axilas ("hiperhidrosis axilar" 39 apar., puesto 58; "hipersudoracion en axilas" 18; "sudor en las axilas" 18) tiene dueña (/hiperhidrosis y /blog/que-es-la-hiperhidrosis-axilar, 140 apariciones, 0 clics, puesto 50) pero está lejos; "cuántas jeringas ácido hialurónico necesito" (14, puesto 14,8) y "1 ml de ácido hialurónico para qué alcanza" (12, puesto 8,2) las cubre /blog/cuanto-rinde-1-ml-de-acido-hialuronico; "melasma" y "melasma que es" tienen dueña (/manchas-y-melasma y /blog/que-es-el-melasma-y-por-que-aparece, ya en Google).
 
 ## Hecho (últimas 4 semanas)
 
+- [mejorada 2026-12-25 · tabla 'qué ves / qué hacer' con guía Murray 2021 y FDA, enlace a hialuronidasa] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · libre desde 2027-01-15
+- [mejorada 2026-12-23 · lista de 4 preguntas antes de la valoración, frase de relleno fuera] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · libre desde 2027-01-13
 - [mejorada 2026-12-22 · title '¿Bótox y ácido hialurónico el mismo día en Pereira?', descripción con el consenso de 2016, FAQ de hialuronidasa y enlace a blog/que-es-la-hialuronidasa-y-para-que-sirve; fusión con botox-o-acido-hialuronico NO hecha: el primero gana en todas las búsquedas y las intenciones difieren; volver a mirar] /blog/botox-y-acido-hialuronico-el-mismo-dia · libre desde 2027-01-12
 
 - [mejorada 2026-12-18 · actualización de artículo viejo: tabla AAD sobre exprimir puntos negros en casa con fuente y fecha, enlace a cicatrices-de-acne, sin cambios de title ni descripción] /blog/limpieza-facial-medica-o-de-spa · libre desde 2027-01-08
@@ -103,11 +105,5 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 - [mejorada 2026-12-02 · title nuevo, descripción, lista y FAQ] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · libre desde 2026-12-23
 - [mejorada 2026-12-04 · title, descripción y enlaces a skinboosters y microagujas] /blog/cuando-volver-a-ponerse-botox · libre desde 2026-12-25
 
-- [mejorada 2026-11-24 · title nuevo con 'en Pereira', descripción con el dato 3 a 5 sesiones cada 4 semanas y una frase de folleto cambiada] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne · libre desde 2026-12-15
-- [mejorada 2026-11-28 · title nuevo con 'en Pereira' (59 car.), descripción de 141 car. con el consenso de especialistas, frase nueva con enlaces a manchas-y-melasma y tratamiento-de-ojeras] /blog/botox-y-acido-hialuronico-el-mismo-dia · libre desde 2026-12-19
 
 
-- [enlaces 2026-11-17] /blog/cuanto-rinde-1-ml-de-acido-hialuronico, /blog/medicina-estetica-en-dosquebradas-y-santa-rosa-de-cabal → skinboosters (solo enlaces sobre palabras ya existentes; ninguna página libre hasta 2026-11-24)
-- [enlaces 2026-11-19] /blog/cuanto-se-pela-la-piel-despues-de-un-peeling, /blog/dermapen-cuantas-sesiones-cicatrices-de-acne → manchas-y-melasma (solo enlaces sobre palabras ya existentes; ninguna página libre hasta 2026-11-24)
-- [enlaces 2026-11-26] /blog/primera-vez-en-medicina-estetica → microagujas (solo enlace sobre la palabra ya existente; ninguna página libre hasta 2026-11-28; no había otra frase que pidiera un enlace a hiperhidrosis, ojeras o los demás)
-- [enlaces 2026-11-21] /blog/dermapen-cuantas-sesiones-cicatrices-de-acne → cicatrices-de-acne; /blog/cuanto-dura-el-botox → hiperhidrosis (solo enlaces sobre palabras ya existentes; ninguna página libre hasta 2026-11-24)
