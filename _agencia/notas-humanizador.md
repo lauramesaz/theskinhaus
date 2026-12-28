@@ -5,6 +5,10 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 ## Activas
 
+- 2026-12-28 · 1 Redactor (que-es-un-skinbooster-y-para-que-sirve) · Frase sin respaldo exacto en hechos.md: "El más común es de ácido hialurónico, y algunos lo combinan con vitaminas y aminoácidos" · Atribúyela a lo anotado: "Las revisiones hablan de ácido hialurónico; algunos productos lo combinan con vitaminas y aminoácidos."
+- 2026-12-28 · 1 Redactor (que-es-un-skinbooster-y-para-que-sirve) · Comparación sin respaldo con otras páginas en la entrada ("más cautela que muchas páginas de clínicas") y descripción/intro que enumeran lo mismo ("qué han medido… para quién no sirve" / "qué mejoran, qué no han demostrado… a quién no le sirve") · Di lo medido sin comparar: "lo que las revisiones han medido es más modesto de lo que sugiere el nombre", y da a la intro otro contenido.
+- 2026-12-28 · 1 Redactor (que-es-un-skinbooster-y-para-que-sirve) · Atribución de plantilla "Según los tiempos de nuestra web" y cierre de valoración largo y calcado ("nuestra médica estética, la Dra. … la mira en persona"), otra vez · Con tus palabras: "Planeamos una serie de 3 sesiones…" y "¿Y si no sabes si un skinbooster es lo que tu piel necesita?"
+
 - 2026-12-25 · 1 Redactor (morados-e-inflamacion-despues-del-acido-hialuronico, mejora) · Gancho de relleno sin respaldo: "La FDA agrega algo que casi nadie cuenta:" · Atribuye y di el dato: "La FDA también advierte que algunos efectos pueden aparecer semanas, meses o incluso años después."
 - 2026-12-25 · 1 Redactor (morados-e-inflamacion-despues-del-acido-hialuronico, mejora) · Muletilla que se defiende en vez de decir: "no es una ocurrencia nuestra" · Di la relación con la fuente: "La lista de arriba coincide con la guía clínica…"
 - 2026-12-25 · 1 Redactor (morados-e-inflamacion-despues-del-acido-hialuronico, mejora) · Párrafo nuevo de 6 líneas con dos ideas (señales y tiempos de la guía) en un solo bloque · Una idea por párrafo, como lo exige el manual (2 a 4 líneas).
