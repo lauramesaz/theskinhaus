@@ -16,7 +16,7 @@ Revisión del 28-dic-2026 con Search Console del 29-nov al 26-dic (la siguiente 
 2. [pendiente] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · blog · 126 apariciones, 1 clic, puesto 14,2 · libre desde 2027-01-13 (mejorada el 23-dic)
 3. [pendiente] /precios · para Claude (build.py) · 22 apariciones, 1 clic, puesto 9,8 · libre desde 2026-12-28 (página creada el 7-dic)
 4. [pendiente] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · blog · 67 apariciones, 0 clics, puesto 7,9 · libre desde 2027-01-15 (mejorada el 25-dic)
-5. [pendiente] /microagujas · servicio (titulo= y desc= en datos.py) · 35 apariciones, 0 clics, puesto 9,3 · libre desde 2026-12-22 (último cambio 1-dic)
+5. [mejorada 2026-12-29 · title 'Microagujas o dermapen en Pereira', descripción nueva de 147 car. con pregunta, datos de la ficha y 'sin acné activo'] /microagujas · servicio (titulo= y desc= en datos.py) · 35 apariciones, 0 clics, puesto 9,3 · libre desde 2026-12-22 (último cambio 1-dic)
 
 Hoy (lunes) la rutina diaria no mejora; mañana martes están libres la 3 y la 5. Las 1, 2 y 4 se tocaron la semana pasada: esperar a su fecha.
 
@@ -92,6 +92,8 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 - ninguna nueva. Sudoración de axilas ("hiperhidrosis axilar" 39 apar., puesto 58; "hipersudoracion en axilas" 18; "sudor en las axilas" 18) tiene dueña (/hiperhidrosis y /blog/que-es-la-hiperhidrosis-axilar, 140 apariciones, 0 clics, puesto 50) pero está lejos; "cuántas jeringas ácido hialurónico necesito" (14, puesto 14,8) y "1 ml de ácido hialurónico para qué alcanza" (12, puesto 8,2) las cubre /blog/cuanto-rinde-1-ml-de-acido-hialuronico; "melasma" y "melasma que es" tienen dueña (/manchas-y-melasma y /blog/que-es-el-melasma-y-por-que-aparece, ya en Google).
 
 ## Hecho (últimas 4 semanas)
+
+- [mejorada 2026-12-29 · title 'Microagujas o dermapen en Pereira' y descripción nueva (147 car.)] /microagujas · libre desde 2027-01-19
 
 - [mejorada 2026-12-25 · tabla 'qué ves / qué hacer' con guía Murray 2021 y FDA, enlace a hialuronidasa] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · libre desde 2027-01-15
 - [mejorada 2026-12-23 · lista de 4 preguntas antes de la valoración, frase de relleno fuera] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · libre desde 2027-01-13

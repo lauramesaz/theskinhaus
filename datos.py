@@ -258,8 +258,8 @@ SEO = {
              ("¿Cuáles son los tipos de peeling?", "Superficiales, medios y profundos, según hasta qué capa de la piel actúan. En la valoración elegimos el que conviene a tu piel.")]),
 
     "microagujas": dict(
-        titulo="Microagujas (dermapen) en Pereira · The Skin Haus",
-        desc="Microagujas o dermapen en Pereira para cicatrices de acné, poros y textura. De 3 a 5 sesiones cada 4 semanas, con anestesia tópica y rubor de 24 a 48 horas.",
+        titulo="Microagujas o dermapen en Pereira · The Skin Haus",
+        desc="¿Cicatrices de acné o poros que se notan? Microagujas en Pereira: 3 a 5 sesiones cada 4 semanas, 45 a 60 min y rubor de 24 a 48 h. Sin acné activo.",
         h1="Microagujas en Pereira <em>(dermapen)</em>",
         secciones=[
             ("Microagujas, dermapen o microneedling",
