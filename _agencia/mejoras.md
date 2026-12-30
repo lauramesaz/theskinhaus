@@ -106,6 +106,3 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 - [mejorada 2026-12-01 · descripción con "cuántas jeringas", FAQ nueva y enlaces] /blog/cuanto-rinde-1-ml-de-acido-hialuronico · libre desde 2026-12-22
 - [mejorada 2026-12-02 · title nuevo, descripción, lista y FAQ] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · libre desde 2026-12-23
 - [mejorada 2026-12-04 · title, descripción y enlaces a skinboosters y microagujas] /blog/cuando-volver-a-ponerse-botox · libre desde 2026-12-25
-
-
-
