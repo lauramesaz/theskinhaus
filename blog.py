@@ -60,7 +60,8 @@ def cargar():
 # la cabecera trae "madre": "<slug de servicio>"; si no la trae, es el primer tratamiento; si no hay, medicina-estetica.
 # La madre muestra la lista completa de sus artículos (lecturas) y cada artículo enlaza de vuelta a su madre.
 MADRE_GENERAL = "medicina-estetica"
-NOMBRE_MADRE = {"toxina-botulinica": "Bótox en Pereira", "medicina-estetica": "Medicina estética en Pereira"}
+NOMBRE_MADRE = {"toxina-botulinica": "Toxina botulínica en Pereira",   # 31-dic-2026 (T50): sin la marca
+                "medicina-estetica": "Medicina estética en Pereira"}
 
 
 def madre(a):
@@ -111,7 +112,7 @@ def lecturas(slug):
     lista = ""
     if hijos:
         lista = '\n  <p class="busquedas rev"><span>Todo lo que hemos escrito sobre %s (%d):</span> %s</p>' % (
-            B["NOMBRE_DE"].get(slug, "este tratamiento").lower() if slug != "toxina-botulinica" else "el bótox", len(hijos),
+            B["NOMBRE_DE"].get(slug, "este tratamiento").lower() if slug != "toxina-botulinica" else "la toxina botulínica", len(hijos),
             " · ".join('<a href="blog/%s">%s</a>' % (a["slug"], a["title"]) for a in hijos))
     return '''<section class="bloque" style="padding-top:0"><div class="caja">
   <div class="centro"><p class="ceja rev">Del blog</p><h2 class="rev" style="margin-top:22px">Para leer <em>antes de tu cita.</em></h2></div>

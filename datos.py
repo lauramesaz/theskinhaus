@@ -169,25 +169,25 @@ AREA = ["Pereira", "Dosquebradas", "Santa Rosa de Cabal", "La Virginia", "Cartag
 # secciones largas (h2, html) y preguntas reales de Google que se suman a las de la página.
 SEO = {
     "toxina-botulinica": dict(
-        titulo="Bótox en Pereira (toxina botulínica) · The Skin Haus",
-        desc="Bótox en Pereira con criterio médico: frente, entrecejo y patas de gallo en 20–30 minutos y sin incapacidad. Valoración en la Torre Médica Oval.",
-        h1="Bótox en Pereira <em>(toxina botulínica)</em>",
+        titulo="Toxina botulínica en Pereira · The Skin Haus",   # 31-dic-2026 (T50): sin la marca (Res. 1896/2023)
+        desc="Toxina botulínica en Pereira con criterio médico: frente, entrecejo y patas de gallo en 20–30 minutos y sin incapacidad. Valoración en la Torre Médica Oval.",
+        h1="Toxina botulínica <em>en Pereira</em>",
         secciones=[
-            ("¿Bótox y toxina botulínica son lo mismo?",
-             "<p>Sí, en lo esencial. Botox es el nombre comercial más conocido de la toxina botulínica tipo A, y por eso en Pereira casi todo el mundo dice “bótox”. Existen otras marcas con registro sanitario.</p>"
+            ("¿Por qué decimos toxina botulínica?",
+             "<p>Porque es el nombre del medicamento. Botox® es una marca registrada de toxina botulínica tipo A, y por eso en Pereira mucha gente lo llama así. Existen otras marcas con registro sanitario.</p>"
              "<p>Lo que de verdad importa no es el nombre de la caja: es que el producto tenga registro INVIMA, que lo aplique un médico y que la dosis se decida después de ver cómo se mueve tu cara. En la valoración te decimos qué producto usamos y por qué.</p>"),
-            ("Cómo es tu cita de bótox en Pereira",
+            ("Cómo es tu cita de toxina botulínica en Pereira",
              "<p>Primero conversamos y miramos tus gestos: cómo levantas las cejas, cómo frunces, cómo sonríes. Con eso decidimos dónde y cuánto. Luego limpiamos la piel y aplicamos con agujas muy finas, en pocos minutos.</p>"
              "<p>La cita completa toma de 20 a 30 minutos y vuelves a tu día de inmediato, así que cabe a la hora del almuerzo o al salir del trabajo. El efecto empieza a notarse entre el día 3 y el 7 y a las dos semanas te vemos en control.</p>"),
             ("Cuidados después de la aplicación",
              "<p>Las primeras horas evita acostarte, hacer ejercicio intenso y masajear la zona tratada. Si al día siguiente no ves nada, es normal: la toxina necesita unos días para actuar. Te damos las indicaciones por escrito.</p>"
-             "<p>Si quieres el detalle, lee <a href=\"blog/que-no-hacer-despues-del-botox\">qué no hacer después del bótox</a> y <a href=\"blog/cuanto-dura-el-botox\">cuánto dura el bótox</a>, mes a mes.</p>"),
-            ("Lo que el bótox no hace",
+             "<p>Si quieres el detalle, lee <a href=\"blog/que-no-hacer-despues-del-botox\">qué no hacer después de la aplicación</a> y <a href=\"blog/cuanto-dura-el-botox\">cuánto dura la toxina botulínica</a>, mes a mes.</p>"),
+            ("Lo que la toxina botulínica no hace",
              "<p>No rellena ni levanta: relaja. Las arrugas que se ven con la cara quieta, los surcos o la pérdida de volumen se trabajan mejor con <a href=\"acido-hialuronico\">ácido hialurónico</a> o <a href=\"bioestimuladores\">bioestimuladores</a>. Si es tu caso, te lo decimos en la valoración en vez de poner más toxina.</p>"),
         ],
-        faq=[("¿Cuánto vale una sesión de bótox en Pereira?", "Depende de las zonas que tratemos y de la cantidad de producto que necesita tu musculatura. Te damos el valor exacto en la valoración, antes de empezar, para que decidas con toda la información. Si estás comparando, lee <a href=\"blog/precio-del-botox-en-pereira\">cómo comparar el precio del bótox en Pereira</a>."),
-             ("¿Cuánto dura el efecto del bótox en la cara?", "Por lo general se repite cada 4 a 6 meses. Cuánto te dura a ti depende de tu musculatura, la zona tratada y tus hábitos."),
-             ("¿Qué diferencia hay entre bótox y toxina botulínica?", "Botox es una marca de toxina botulínica tipo A. Hay otras marcas con registro sanitario; lo importante es que el producto sea legal y lo aplique un médico.")]),
+        faq=[("¿Cuánto vale una sesión de toxina botulínica en Pereira?", "Depende de las zonas que tratemos y de la cantidad de producto que necesita tu musculatura. Te damos el valor exacto en la valoración, antes de empezar, para que decidas con toda la información. Si estás comparando, lee <a href=\"blog/precio-del-botox-en-pereira\">cómo comparar precios de toxina botulínica en Pereira</a>."),
+             ("¿Cuánto dura el efecto de la toxina botulínica en la cara?", "Por lo general se repite cada 4 a 6 meses. Cuánto te dura a ti depende de tu musculatura, la zona tratada y tus hábitos."),
+             ("¿Hay distintas marcas de toxina botulínica?", "Sí. Botox® es una marca registrada de toxina botulínica tipo A. Hay otras marcas con registro sanitario; lo importante es que el producto sea legal y lo aplique un médico.")]),
 
     "acido-hialuronico": dict(
         titulo="Ácido hialurónico en Pereira: labios, ojeras y pómulos",
@@ -370,7 +370,7 @@ BUSQUEDAS = [
          secciones=[
              ("Qué puede incluir una armonización facial",
               "<ul><li><strong><a href=\"acido-hialuronico\">Ácido hialurónico</a></strong> para pómulos, mentón, mandíbula o <a href=\"relleno-de-labios\">labios</a>.</li>"
-              "<li><strong><a href=\"toxina-botulinica\">Bótox</a></strong> para relajar líneas de expresión.</li>"
+              "<li><strong><a href=\"toxina-botulinica\">Toxina botulínica</a></strong> para relajar líneas de expresión.</li>"
               "<li><strong><a href=\"bioestimuladores\">Bioestimuladores</a></strong> para firmeza y calidad de piel.</li>"
               "<li><strong><a href=\"skinboosters\">Skinboosters</a></strong> para hidratación y luz.</li></ul>"
               "<p>No siempre hacen falta todos. Muchas veces dos cosas bien elegidas hacen más que cinco.</p>"),
@@ -385,12 +385,12 @@ BUSQUEDAS = [
          intro="Cuando el sudor de axilas o manos no depende del calor ni del ejercicio y te cambia la forma de vestirte o de saludar, la toxina botulínica puede reducirlo de forma temporal, actuando sobre la señal que activa las glándulas del sudor.",
          para=["Sudor excesivo en axilas que mancha la ropa", "Manos que sudan aunque no haga calor", "Quienes ya probaron antitranspirantes sin resultado"],
          como=("Una cita corta", "Una sesión; el efecto dura meses", "Vuelves a tu día de inmediato"),
-         faq=[("¿El bótox para el sudor duele?", "Son punciones muy finas y superficiales. En las manos la zona es más sensible; te explicamos antes cómo manejamos la molestia."),
-              ("¿Cuánto dura el efecto del bótox en las axilas?", "Varios meses. Cuando el sudor vuelve a aumentar, se repite. Te damos una referencia según la zona en la valoración."),
+         faq=[("¿Duele la toxina botulínica para el sudor?", "Son punciones muy finas y superficiales. En las manos la zona es más sensible; te explicamos antes cómo manejamos la molestia."),
+              ("¿Cuánto dura el efecto de la toxina botulínica en las axilas?", "Varios meses. Cuando el sudor vuelve a aumentar, se repite. Te damos una referencia según la zona en la valoración."),
               ("¿Dejo de sudar en todo el cuerpo?", "No. Solo disminuye el sudor en la zona tratada; el resto del cuerpo sigue regulando la temperatura normalmente.")],
-         titulo="Bótox para hiperhidrosis en Pereira · The Skin Haus",
+         titulo="Hiperhidrosis en Pereira: toxina botulínica para el sudor",   # 31-dic-2026 (T50): sin la marca
          h1="Hiperhidrosis: <em>tratamiento en Pereira</em>",   # 7-nov-2026: Pereira también en el título visible
-         desc="Bótox para la hiperhidrosis en Pereira: la toxina botulínica reduce el sudor excesivo de axilas y manos de forma temporal, en una cita corta y sin incapacidad.",
+         desc="Hiperhidrosis en Pereira: la toxina botulínica reduce el sudor excesivo de axilas y manos de forma temporal, en una cita corta y sin incapacidad.",
          secciones=[
              ("Cómo funciona",
               "<p>La <a href=\"toxina-botulinica\">toxina botulínica</a> se aplica con agujas muy finas en la piel de la zona que suda. Actúa sobre la señal nerviosa que activa las glándulas del sudor, y la sudoración en esa zona baja durante meses.</p>"
@@ -889,6 +889,119 @@ _ARM["secciones"] = [
      "<p>Si estás comparando cotizaciones, en <a href=\"blog/cuanto-cuesta-una-armonizacion-facial-en-pereira\">cuánto cuesta una armonización "
      "facial en Pereira</a> te explicamos qué debería traer cada una. Los valores que sí publicamos, tratamiento por tratamiento, están en "
      "<a href=\"precios\">precios</a>.</p>"),
+]
+
+# 31-dic-2026 (Search Console Colombia 2 a 29-dic): "acido hialuronico pereira" en puesto 10,0 (5 apariciones) cae en esta
+# página (la ficha /acido-hialuronico va en 43). Receta de _ARM (T45): title y H1 con la búsqueda, entrada que responde,
+# para quién sí y para quién no, qué esperar, qué puede pasar después y cuánto cuesta. Precio: el publicado en /precios
+# (PRECIOS_TRAT: "Ácido hialurónico en labios: $990.000") y la valoración ($150.000, se abona); ninguna otra cifra, ni ml.
+# Datos de salud: FDA (2 páginas + aviso de 2021 sobre plumas sin aguja), ASPS y AAD, abiertas el 31-dic-2026.
+# Las secciones y preguntas de ampliacion.py ("Tu primer relleno de labios…", "¿Dónde hacerme…?", "¿Cuántos ml…?")
+# pasaron aquí; la de los ml, sin la cifra de la revisión (no tenía enlace). La ficha madre es /acido-hialuronico.
+F_FDA_PLUMA = ("https://www.fda.gov/news-events/press-announcements/"
+               "la-fda-advierte-al-publico-y-los-profesionales-de-la-salud-que-no-utilicen-dispositivos-sin-aguja")  # FDA, 8-oct-2021 (español)
+F_INVIMA = "https://www.invima.gov.co/consulta-registros-sanitarios"                                       # INVIMA: consulta de registros
+_LAB = next(b for b in BUSQUEDAS if b["slug"] == "relleno-de-labios")
+_LAB["titulo"] = "Relleno de labios con ácido hialurónico en Pereira: $990.000"
+_LAB["h1"] = "Relleno de labios con ácido hialurónico <em>en Pereira</em>"
+_LAB["desc"] = ("¿Te da miedo que se note? El relleno de labios con ácido hialurónico en Pereira cuesta $990.000 y la valoración "
+                "se abona. Qué esperar y qué revisar antes.")
+_LAB["sub_hero"] = ("¿Quieres los labios más definidos, más hidratados o con un poco más de volumen? Se hace con ácido hialurónico, "
+                    "cuesta $990.000 y antes te valora en persona la Dra. Valeria Enciso, médica estética, en la Torre Médica Oval de Pereira.")
+_LAB["boton_hero"] = "Pide tu valoración por WhatsApp"
+_LAB["aviso_hero"] = "Valoración presencial en la Torre Médica Oval, consultorio 904, Pereira."
+_LAB["autor"] = "Texto: The Skin Haus · Actualizado el 31 de diciembre de 2026 · Fuentes consultadas el 31 de diciembre de 2026."
+_LAB["fecha"] = "2026-12-31"
+_LAB["about_ld"] = {"@type": "MedicalProcedure", "name": "Relleno de labios con ácido hialurónico",
+                    "description": "Aplicación de ácido hialurónico en los labios para definir el contorno, hidratar o dar un volumen "
+                                   "sutil, después de una valoración médica.",
+                    "bodyLocation": "Labios"}
+_LAB["faq"] = [
+    ("¿Cuánto cobran por un relleno de labios en Pereira?", "$990.000 el ácido hialurónico en labios. Si al valorarte vemos que "
+     "necesitas otra zona o más producto, te lo decimos antes de empezar, y los $150.000 de la valoración se descuentan de tu tratamiento."),
+    _LAB["faq"][1],   # ¿Cuánto dura el relleno de labios?
+    _LAB["faq"][2],   # ¿Se puede revertir?
+    ("¿Se va a notar que me hice algo?", "La idea es que se note que te ves bien, no qué te hiciste."),
+    ("¿Dónde hacerme un relleno de labios en Pereira?", "Con un médico, después de una valoración presencial y con un producto de ácido "
+     "hialurónico con registro INVIMA que puedas verificar. La " + _fte(F_FDA_CONS, "FDA") + " recomienda no comprar rellenos que se venden "
+     "directo al público ni inyectárselos uno mismo. En The Skin Haus te atendemos en la Torre Médica Oval de Pereira."),
+    ("¿Cuántos ml de ácido hialurónico se ponen en los labios?", "No hay una cantidad fija: depende de tu boca y de si buscas hidratar, "
+     "definir o dar volumen. Lo decidimos al verte. En "
+     "<a href=\"blog/cuanto-rinde-1-ml-de-acido-hialuronico\">cuánto rinde 1 ml de ácido hialurónico</a> te explicamos por qué."),
+    _LAB["faq"][4],   # ¿Y si lo que me preocupa es la piel alrededor de la boca? (misma pregunta: PREGUNTAS_7DIC)
+    ("¿Me lo puedo hacer si estoy embarazada o lactando?", "No es el momento. La " + _fte(F_FDA_REL, "FDA") + " dice que no se conoce la "
+     "seguridad de los rellenos durante el embarazo ni la lactancia. Si quieres, lo hablamos en la valoración y lo dejamos para después."),
+]
+_LAB["secciones"] = [
+    ("Relleno de labios natural en Pereira",
+     "<p>Si lo que te frena es el miedo a que se note, empecemos por ahí. Un relleno de labios no tiene que ser “más boca”. Puede ser solo "
+     "perfilar el borde, corregir una asimetría leve o devolver hidratación a unos labios que se ven secos.</p>"
+     "<p>Antes de poner producto miramos tu cara completa: la nariz, el mentón, cómo sonríes. La boca tiene que verse en armonía con todo lo "
+     "demás. Si lo que buscas es el rostro completo, lo planeamos como una <a href=\"armonizacion-facial\">armonización facial</a>; si quieres "
+     "saber qué más se hace con este producto, mira <a href=\"acido-hialuronico\">ácido hialurónico en Pereira</a>.</p>"
+     "<p>Un relleno es un procedimiento médico, no un tratamiento cosmético, según la " + _fte(F_FDA_REL, "FDA") + ".</p>"),
+    ("Hidratar, definir o dar volumen: qué esperar de cada uno",
+     "<p>Antes de hablar de cantidad, piensa qué quieres que cambie.</p>"
+     "<div class=\"tabla\"><table><thead><tr><th>Lo que buscas</th><th>Qué puedes esperar</th><th>Qué no esperar</th></tr></thead><tbody>"
+     "<tr><td><strong>Hidratar</strong></td><td>Mejor textura y menos líneas finas en el labio.</td><td>Que cambie el tamaño. Si es lo único "
+     "que quieres, lee <a href=\"blog/como-hidratar-los-labios-sin-agrandarlos\">cómo hidratar los labios sin agrandarlos</a>.</td></tr>"
+     "<tr><td><strong>Definir</strong></td><td>Un borde más nítido, o una asimetría leve más pareja.</td><td>Una boca más grande.</td></tr>"
+     "<tr><td><strong>Volumen sutil</strong></td><td>Un poco más de cuerpo, en poca cantidad.</td><td>Una boca distinta a la tuya.</td></tr>"
+     "</tbody></table></div>"
+     "<p>A veces es una mezcla de las tres.</p>"),
+    ("Para quién sí y para quién no",
+     "<ul><li><strong>Suele ser para ti</strong> si quieres un cambio pequeño y que se siga viendo como tu boca. La " + _fte(F_ASPS_CAND, "ASPS") + " "
+     "(la sociedad de cirujanos plásticos de Estados Unidos) describe como buen candidato a los rellenos a quien está sano, no fuma y tiene "
+     "metas realistas.</li>"
+     "<li><strong>Embarazo o lactancia: se aplaza.</strong> No se conoce la seguridad de los rellenos en esas etapas (" + _fte(F_FDA_REL, "FDA") + ").</li>"
+     "<li><strong>Labio inflamado o infectado: primero se maneja eso.</strong> La " + _fte(F_FDA_REL, "FDA") + " indica aplazar el relleno "
+     "hasta controlar la inflamación. Si te salen fuegos (herpes labial), cuéntalo antes (" + _fte(F_AAD_REL, "AAD") + ").</li>"
+     "<li><strong>Problemas de coagulación o alergias graves: dilo antes.</strong> La " + _fte(F_FDA_REL, "FDA") + " pide avisar si tienes "
+     "un trastorno de la coagulación, alergias graves o has tenido una reacción alérgica fuerte (anafilaxia), y también si tienes alergia a "
+     "la lidocaína.</li>"
+     "<li><strong>Medicamentos y suplementos: cuéntalos todos.</strong> La " + _fte(F_AAD_REL, "AAD") + " pide mencionar también los de venta "
+     "libre, como aspirina o ibuprofeno, los anticoagulantes como la warfarina y suplementos como vitamina E, ajo, jengibre o hierba de San "
+     "Juan, aunque hayas dejado de tomarlos hace un tiempo.</li>"
+     "<li><strong>Si buscas los labios de otra persona, no es para ti.</strong> Te decimos con franqueza qué le va a tu cara.</li></ul>"),
+    ("Cómo saber si te lo aplican con seguridad",
+     "<p>Antes de cualquier relleno de labios, en Pereira o donde sea, revisa estas cinco cosas:</p>"
+     "<ol><li><strong>Que te valore un médico en persona.</strong> Para la " + _fte(F_FDA_CONS, "FDA") + ", lo indicado es un profesional de "
+     "la salud con licencia y experiencia en rellenos.</li>"
+     "<li><strong>Que el producto tenga registro INVIMA.</strong> Pide el nombre y búscalo en la " + _fte(F_INVIMA, "consulta de registros del INVIMA") + ".</li>"
+     "<li><strong>Que la jeringa venga sellada y con su etiqueta.</strong> La " + _fte(F_FDA_CONS, "FDA") + " recomienda productos en "
+     "jeringas prellenadas o frascos sellados y bien etiquetados.</li>"
+     "<li><strong>Que sea con aguja o cánula, nunca con una «pluma» sin aguja.</strong> La " + _fte(F_FDA_PLUMA, "FDA advirtió en 2021") + " "
+     "que no se usen dispositivos sin aguja para inyectar rellenos de labios, porque se han reportado lesiones graves, algunas permanentes, en la piel, los labios y los ojos.</li>"
+     "<li><strong>Que no sea un relleno comprado por internet ni que te lo pongas tú.</strong> Pueden ser falsos o estar contaminados "
+     "(" + _fte(F_FDA_CONS, "FDA") + ").</li></ol>"
+     "<p>Puedes hacernos estas mismas preguntas en la valoración. El paso a paso para verificar al médico está en "
+     "<a href=\"blog/como-elegir-medico-estetico-en-pereira\">cómo elegir médico estético en Pereira</a>.</p>"),
+    ("Tu primer relleno de labios, paso a paso",
+     "<p>Primero miramos tu boca en reposo, al hablar y al sonreír, porque el labio cambia mucho con el movimiento. Luego decidimos contigo "
+     "qué cambiar.</p>"
+     "<p>La aplicación toma de 30 a 45 minutos. Al salir, los labios pueden verse más grandes de lo que van a quedar: la inflamación leve dura "
+     "de 24 a 72 horas. No los juzgues el primer día.</p>"
+     "<p>Empezamos con poca cantidad. Si cuando baja la inflamación sientes que faltó un poco, se completa después. Quitar también se puede, "
+     "con <a href=\"blog/que-es-la-hialuronidasa-y-para-que-sirve\">hialuronidasa</a>, pero preferimos no necesitarlo.</p>"),
+    ("Lo que puede pasar después",
+     "<ul><li><strong>Lo frecuente.</strong> Moretones, hinchazón, enrojecimiento, dolor o picazón donde se inyectó. Suelen aparecer pronto "
+     "y muchas veces se van en días o semanas (" + _fte(F_FDA_CONS, "FDA") + "). Más detalle en "
+     "<a href=\"blog/morados-e-inflamacion-despues-del-acido-hialuronico\">morados e inflamación después del ácido hialurónico</a>.</li>"
+     "<li><strong>Lo serio.</strong> El riesgo más importante es que el relleno entre a un vaso sanguíneo por accidente. Puede causar muerte "
+     "de la piel, un derrame cerebral o ceguera, y el daño puede ser permanente (" + _fte(F_FDA_CONS, "FDA") + ").</li>"
+     "<li><strong>Cuándo no esperar.</strong> Si la piel cerca de la zona se pone blanca, gris o azulada, si el dolor es fuera de lo normal "
+     "o si notas cambios en la visión, la " + _fte(F_FDA_REL, "FDA") + " pide atención médica inmediata. Llámanos o ve a "
+     "urgencias en ese momento. No esperes a ver si se pasa.</li>"
+     "<li><strong>No es para siempre.</strong> Según la " + _fte(F_FDA_CONS, "FDA") + ", el efecto de la mayoría de los rellenos aprobados es temporal. "
+     "Cuánto te dura a ti lo explicamos en <a href=\"blog/cuanto-dura-el-relleno-de-labios\">cuánto dura el relleno de labios</a>.</li></ul>"),
+    ("Antes de un evento",
+     "<p>Si tienes una fecha importante, agenda con por lo menos dos semanas de margen: además de la inflamación, a veces aparece un "
+     "pequeño morado. Y si es tu primera vez, dale más tiempo.</p>"),
+    ("Cuánto cuesta el relleno de labios en Pereira",
+     "<p>El ácido hialurónico en labios cuesta <strong>$990.000</strong>, el mismo valor de <a href=\"precios\">precios</a>, y la "
+     "valoración se abona a ese valor.</p>"
+     "<p>Si estás comparando, en <a href=\"blog/precio-del-relleno-de-labios-en-pereira\">precio del relleno de labios en Pereira</a> "
+     "explicamos qué trae el valor y qué preguntar antes de pagar.</p>"),
 ]
 
 # página de valoración

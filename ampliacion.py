@@ -34,8 +34,8 @@ POR_SLUG["hiperhidrosis"]["secciones"] += [
 ]
 POR_SLUG["hiperhidrosis"]["faq"] += [
     ("¿Dónde tratan la hiperhidrosis en Pereira?", "En The Skin Haus, en la Torre Médica Oval de Pereira. La valoración es presencial y atendemos a pacientes de toda el área: Dosquebradas, Santa Rosa de Cabal, La Virginia y Cartago."),
-    ("¿El bótox sirve para cualquier tipo de sudor?", "No. Está pensado para el sudor excesivo de axilas o manos que no depende del calor ni del ejercicio. Si el sudor es en todo el cuerpo, empezó de repente o viene con otros síntomas, primero hay que revisar la causa."),
-    ("¿Puedo ir a trabajar después del bótox en las axilas?", "Sí. Vuelves a tu día de inmediato. Las indicaciones para las primeras horas te las damos por escrito."),
+    ("¿La toxina botulínica sirve para cualquier tipo de sudor?", "No. Está pensada para el sudor excesivo de axilas o manos que no depende del calor ni del ejercicio. Si el sudor es en todo el cuerpo, empezó de repente o viene con otros síntomas, primero hay que revisar la causa."),
+    ("¿Puedo ir a trabajar después de la aplicación en las axilas?", "Sí. Vuelves a tu día de inmediato. Las indicaciones para las primeras horas te las damos por escrito."),
 ]
 
 
@@ -88,38 +88,29 @@ POR_SLUG["tratamiento-de-ojeras"]["faq"] += [
 
 # ================================================================== toxina botulínica (bótox)
 SEO["toxina-botulinica"]["secciones"] += [
-    ("Dónde hacerte el bótox en Pereira: lo que conviene revisar",
+    ("Dónde aplicarte toxina botulínica en Pereira: lo que conviene revisar",
      '<p>Más que el sitio, mira quién te inyecta y con qué. Cuatro cosas lo dicen casi todo:</p>'
      '<ul><li><strong>Que lo aplique un médico.</strong> Pide su nombre completo y búscalo en el <a href="' + RETHUS + '"' + FUERA + '>RETHUS</a>, la consulta pública del Ministerio de Salud.</li>'
      '<li><strong>Que el producto tenga registro INVIMA.</strong> En 2025 el INVIMA alertó sobre un producto vendido como toxina botulínica sin registro sanitario y con etiquetas en otro idioma.</li>'
      '<li><strong>Que sea en un lugar de salud.</strong> Los CDC de Estados Unidos investigaron casos de efectos adversos ligados a toxina falsificada o a inyecciones aplicadas por personas sin licencia o en lugares que no son de salud, como casas o spas. Su recomendación: inyectarse solo con profesionales con licencia y entrenamiento, en lugares de salud habilitados.</li>'
      '<li><strong>Que haya control.</strong> Hacia las dos semanas el efecto se ve completo, y ese es el momento de revisar.</li></ul>'
      '<p>Puedes hacernos estas mismas preguntas en la Torre Médica Oval. El paso a paso para verificar está en <a href="blog/como-elegir-medico-estetico-en-pereira">cómo elegir médico estético en Pereira</a>.</p>'),
-    ("Si es tu primera vez con bótox",
+    ("Si es tu primera vez con toxina botulínica",
      '<p>Quizá te preocupa quedar con la cara “congelada”. Por eso en la primera aplicación preferimos quedarnos cortos y completar en el control, cuando ya vimos cómo responde tu musculatura.</p>'
      '<p>Tampoco hace falta tratar todo a la vez. Frente, entrecejo y patas de gallo son zonas distintas, y en la valoración decidimos contigo por cuál empezar.</p>'
      '<p>Y elige bien la fecha: para la foto del grado, agenda por lo menos dos semanas antes.</p>'),
 ]
 SEO["toxina-botulinica"]["faq"] += [
-    ("¿Dónde hacerme el bótox en Pereira?", "Donde lo aplique un médico, con un producto con registro INVIMA que puedas verificar, después de una valoración presencial y con control a las dos semanas. En The Skin Haus te atendemos en la Torre Médica Oval de Pereira, también si vienes de Dosquebradas, Santa Rosa de Cabal, La Virginia o Cartago."),
-    ("¿A qué edad se puede empezar con bótox?", "No hay una edad fija. El bótox sirve para suavizar líneas de expresión que ya se marcan y también para prevenir que se marquen más. Cuándo tiene sentido empezar en tu caso lo definimos en la valoración, viendo cómo se mueve tu cara."),
-    ("¿Hay retoque después del bótox?", "Si hace falta, sí. Hacia las dos semanas te vemos en control, cuando el efecto ya se ve completo, y ahí completamos lo que se haya quedado corto. Ese control es el que nos deja ser prudentes la primera vez."),
-    ("¿Qué pasa si dejo de aplicarme bótox?", "El efecto es temporal. Si no lo repites, se va pasando con los meses y el músculo vuelve a moverse como antes, así que las líneas se marcan otra vez al gesticular. Por lo general se repite cada 4 a 6 meses, y en cada ciclo decides si sigues."),
+    ("¿Dónde aplicarme toxina botulínica en Pereira?", "Donde lo aplique un médico, con un producto con registro INVIMA que puedas verificar, después de una valoración presencial y con control a las dos semanas. En The Skin Haus te atendemos en la Torre Médica Oval de Pereira, también si vienes de Dosquebradas, Santa Rosa de Cabal, La Virginia o Cartago."),
+    ("¿A qué edad se puede empezar con toxina botulínica?", "No hay una edad fija. La toxina botulínica sirve para suavizar líneas de expresión que ya se marcan y también para prevenir que se marquen más. Cuándo tiene sentido empezar en tu caso lo definimos en la valoración, viendo cómo se mueve tu cara."),
+    ("¿Hay retoque después de la toxina botulínica?", "Si hace falta, sí. Hacia las dos semanas te vemos en control, cuando el efecto ya se ve completo, y ahí completamos lo que se haya quedado corto. Ese control es el que nos deja ser prudentes la primera vez."),
+    ("¿Qué pasa si dejo de aplicarme toxina botulínica?", "El efecto es temporal. Si no lo repites, se va pasando con los meses y el músculo vuelve a moverse como antes, así que las líneas se marcan otra vez al gesticular. Por lo general se repite cada 4 a 6 meses, y en cada ciclo decides si sigues."),
 ]
 
 
 # ================================================================== relleno de labios
-POR_SLUG["relleno-de-labios"]["secciones"] += [
-    ("Tu primer relleno de labios, paso a paso",
-     '<p>Primero miramos tu boca en reposo, al hablar y al sonreír, porque el labio cambia mucho con el movimiento. Luego decidimos contigo si buscamos definir, hidratar o dar un poco de volumen.</p>'
-     '<p>La aplicación toma de 30 a 45 minutos. Al salir, los labios pueden verse más grandes de lo que van a quedar: la inflamación leve dura de 24 a 72 horas.</p>'
-     '<p>No los juzgues el primer día.</p>'
-     '<p>Empezamos con poca cantidad. Si cuando baja la inflamación sientes que faltó un poco, se completa después. Quitar también se puede, con hialuronidasa, pero preferimos no necesitarlo.</p>'),
-]
-POR_SLUG["relleno-de-labios"]["faq"] += [
-    ("¿Dónde hacerme un relleno de labios en Pereira?", "Con un médico, después de una valoración presencial y con un producto de ácido hialurónico con registro INVIMA que puedas verificar. La FDA de Estados Unidos recomienda no comprar rellenos por internet ni inyectárselos uno mismo. En The Skin Haus te atendemos en la Torre Médica Oval de Pereira."),
-    ("¿Cuántos ml de ácido hialurónico se ponen en los labios?", "Depende de tu boca y de lo que buscas. En una revisión de estudios sobre aumento de labios, la mayoría de protocolos usó de 1 a 2 ml por sesión, pero no es una receta. Si lo que quieres es hidratar o definir, la conversación cambia. Lo decidimos al verte."),
-]
+# 31-dic-2026: las secciones y preguntas de relleno de labios pasaron a datos.py (bloque _LAB), con sus fuentes.
+# No volver a sumarlas aquí.
 
 
 # ================================================================== ácido hialurónico

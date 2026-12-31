@@ -9,7 +9,8 @@
 # hasta el 30-nov (relleno de labios y los 2 artículos de ácido hialurónico): ver _agencia/mejoras.md.
 
 EN_CORTO_FECHA = "2026-11-29"          # fecha visible "Actualizado" y dateModified de las páginas con bloque
-EN_CORTO_FECHA_DE = {"armonizacion-facial": "2026-12-25"}   # 25-dic-2026 (T45): páginas cuyo bloque se revisó después
+EN_CORTO_FECHA_DE = {"armonizacion-facial": "2026-12-25",
+                     "toxina-botulinica": "2026-12-31"}   # 31-dic-2026 (T50): bloque sin la marca   # 25-dic-2026 (T45): páginas cuyo bloque se revisó después
 
 EN_CORTO = {
     "index": (
@@ -25,11 +26,11 @@ EN_CORTO = {
         'pérdida de volumen con ácido hialurónico, firmeza con bioestimuladores, y calidad de piel, manchas y cicatrices de acné '
         'con skinboosters, peelings y microagujas. Todo empieza con una valoración presencial, sin compromiso de hacerte ningún tratamiento.'),
     "toxina-botulinica": (
-        'En The Skin Haus, en la Torre Médica Oval de Pereira, el bótox (toxina botulínica) se usa para suavizar las líneas de expresión '
+        'En The Skin Haus, en la Torre Médica Oval de Pereira, la toxina botulínica se usa para suavizar las líneas de expresión '
         'de la frente, el entrecejo y las patas de gallo; te valora la <a class="subrayado" href="dra-valeria-enciso">Dra. Valeria Enciso</a>, '
         'médica estética. La cita toma de 20 a 30 minutos y vuelves a tu día de inmediato. El efecto se ve completo hacia las dos semanas, '
         'cuando hacemos control, y por lo general se repite cada 4 a 6 meses. El valor depende de las zonas y se da en la valoración; '
-        'si estás comparando, lee <a class="subrayado" href="blog/precio-del-botox-en-pereira">cómo comparar el precio del bótox en Pereira</a>.'),
+        'si estás comparando, lee <a class="subrayado" href="blog/precio-del-botox-en-pereira">cómo comparar precios de toxina botulínica en Pereira</a>.'),
     "acido-hialuronico": (
         'En The Skin Haus, en la Torre Médica Oval de Pereira, usamos ácido hialurónico para devolver soporte, contorno o hidratación en '
         'labios, ojeras, pómulos, mentón o mandíbula; te valora la <a class="subrayado" href="dra-valeria-enciso">Dra. Valeria Enciso</a>, '
@@ -62,7 +63,7 @@ EN_CORTO = {
 PREGUNTA_DE = {
     "index": "¿Qué es The Skin Haus y dónde queda?",
     "medicina-estetica": "¿Dónde hacerse medicina estética en Pereira?",
-    "toxina-botulinica": "¿Dónde ponerse bótox en Pereira y cómo es?",
+    "toxina-botulinica": "¿Dónde aplicarse toxina botulínica en Pereira y cómo es?",
     "acido-hialuronico": "¿Dónde ponerse ácido hialurónico en Pereira y cuánto dura?",
     "armonizacion-facial": "¿Cómo es una armonización facial en Pereira?",
     "nosotros": "¿Qué es The Skin Haus?",
@@ -78,5 +79,5 @@ FAQ_NUEVAS = {
 
 # Subtítulo de la sección de preguntas (bótox: "bótox en Pereira" también en el h2, pendiente del 13-nov).
 FAQ_H2 = {
-    "toxina-botulinica": "Preguntas sobre el <em>bótox en Pereira.</em>",
+    "toxina-botulinica": "Preguntas sobre la <em>toxina botulínica en Pereira.</em>",   # 31-dic-2026 (T50): sin la marca
 }

@@ -1370,7 +1370,7 @@ def llms_full(plano):
     estética, tomados tal cual de lo que publica la web (datos.py y ampliacion.py). Lo vascular solo va con su enlace."""
     lin = ["# %s · versión larga para buscadores con IA" % MARCA, "",
            "> %s" % plano(EN_CORTO["nosotros"]), "",
-           "Actualizado: %s. Fuente: lo publicado en %s. El valor de cada tratamiento se da en la valoración (no se publican precios)." % (EN_CORTO_FECHA, DOMINIO), "",
+           "Actualizado: %s. Fuente: lo publicado en %s. Los valores publicados están en %s/precios; el de cada caso se confirma en la valoración." % (EN_CORTO_FECHA, DOMINIO, DOMINIO), "",
            "## La clínica",
            "- Nombre: %s (se escribe «Haus»)." % MARCA,
            "- Qué es: clínica de medicina estética en %s, Risaralda, Colombia. Una sola sede." % CIUDAD,
