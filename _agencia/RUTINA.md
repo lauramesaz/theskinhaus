@@ -192,3 +192,6 @@ aprobó y si hubo algún problema.
 
 ## Lecciones del plan SEO (revisión diaria)
 - 2026-12-22 · En la mejora de botox-y-acido-hialuronico-el-mismo-dia el title y el H1 quedaron con «Bótox». Ya pasó antes en 11 títulos del blog. Regla (Res. 1896/2023): «bótox/botox» NUNCA va en title, H1, H2, descripción, alt ni botones; se escribe «toxina botulínica». La URL vieja se deja. Antes de publicar: `grep -i "b[óo]tox"` sobre title, h1 y descripción de la cabecera JSON debe dar 0.
+
+## Lecciones del plan SEO (revisión del 1-ene-2027)
+- **La marca «Bótox/Botox» (2.ª vez, 30-dic y 1-ene):** al mejorar un artículo de toxina botulínica, la marca NO va en title, H1, H2, preguntas frecuentes (visibles y del FAQPage), anclas de enlaces ni botones, aunque la URL la lleve. Solo puede quedar como información en el cuerpo o en una respuesta («Botox® es una marca de toxina botulínica»). Nunca escribir que usamos la marca «para que nos encuentren». Antes de publicar: `grep -ni "b[oó]tox"` sobre el artículo y revisar cada línea.
