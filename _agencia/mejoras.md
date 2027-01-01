@@ -93,6 +93,8 @@ tocaste: `[enlaces AAAA-MM-DD] /blog/<slug> → servicio1, servicio2`.
 
 ## Hecho (últimas 4 semanas)
 
+- [mejorada 2027-01-01 · actualización de artículo viejo: tabla de cotización con etiqueta FDA 10/2024 e INVIMA 019-2025/323-2024, sección Fuentes, title/H1/descripción sin "bótox"] /blog/botox-o-toxina-botulinica-es-lo-mismo · libre desde 2027-01-22
+
 - [mejorada 2026-12-29 · title 'Microagujas o dermapen en Pereira' y descripción nueva (147 car.)] /microagujas · libre desde 2027-01-19
 
 - [mejorada 2026-12-25 · tabla 'qué ves / qué hacer' con guía Murray 2021 y FDA, enlace a hialuronidasa] /blog/morados-e-inflamacion-despues-del-acido-hialuronico · libre desde 2027-01-15
