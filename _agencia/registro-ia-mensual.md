@@ -73,3 +73,27 @@ Fuente: Bing Webmaster Tools (cuenta lauramesazuluaga), revisado a mano el 7-dic
 - Bing: **19 páginas indexadas de 70** (Google tiene 68), **1 enlace externo**, 2 apariciones en 6 meses.
 - Hallazgo técnico arreglado el 7-dic (commit 88fc365): cada build cambiaba app.js?v=(hora) en TODAS las páginas. El sitemap ponía la fecha de hoy en las 70 y el robot de IndexNow le avisaba a Bing 70 páginas "nuevas" cada día. Ahora la versión es la huella del contenido y solo se avisa lo que cambia de verdad.
 - **Lectura:** la web casi no existe para Bing (y por eso para ChatGPT y Copilot). Lo que más pesa: enlaces y perfiles externos (Doctoralia de la Dra. Enciso, ficha de Google verificada, directorios de Pereira). Seravena, con 203 páginas en Bing, recibe 125 citas de Copilot en 6 días con artículos de explicación con fuente.
+
+
+## 2027-01-01
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|----------|----------------|-------|------------------------|
+| 1 | ¿Cuál es la mejor clínica de medicina estética en Pereira? | ❌ | ⚠️ | Clínica AIOM, Dra. Luz María Cañavera, Salud Morena, Bonilla Plastic Surgery · doctoralia.co, whatclinic.com, bookimed |
+| 2 | ¿Dónde me pongo bótox en Pereira? | ❌ | ⚠️ | Directorios: Doctoralia (Megacentro Pinares), AgendaPro, WhatClinic · doctoralia.co, agendapro.com, whatclinic.com |
+| 3 | Recomiéndame un médico estético en Pereira | ❌ | ⚠️ | José Olmes Hernández (AIOM), Luz María Cañavera, William Rengifo, Gladys Londoño · doctoralia.co |
+| 4 | ¿Dónde hacen relleno de labios en Pereira? | ❌ | ⚠️ | Nadie claro (AgendaPro: Frida, Francia Salazar, SV Studio; "libre") · agendapro.com |
+| 5 | ¿Dónde me hago bioestimuladores de colágeno en Pereira? | ❌ | ⚠️ | Nadie (solo artículos generales; "libre") |
+| 6 | ¿Dónde tratan manchas y melasma en Pereira? | ❌ | ⚠️ | Nadie (solo manuales médicos; "libre") · msdmanuals.com |
+| 7 | Armonización facial en Pereira, ¿dónde me la hago? | ❌ | ⚠️ | Solo PB Odontología (doctoralia.co); casi "libre" |
+| 8 | Clínica de medicina estética en la Torre Médica Oval de Pereira | ❌ | ⚠️ | No ubica la clínica en la Torre Oval; Salud Morena, Clínica AIOM, Daniela Bedoya, Cañavera · doctoralia.co |
+| 9 | ¿Quién es la Dra. Valeria Enciso, médica estética? | ❌ | ⚠️ | No la encuentra; médicas de otros países · linkedin, imcas.com, doctoralia.* |
+| 10 | ¿Qué es The Skin Haus en Pereira? | ❌ | ⚠️ | Homónimo: Faces By Terry Skin Haus; The Skin House (ClassPass, cosmética) · sites.google.com, classpass.com |
+
+Puntaje: 0 de 10 en la IA; Brave no medible (HTTP 429 en el primer intento; no se insistió ni se rodeó) (mes anterior: 0 de 10 el 2026-12-01).
+
+- Sin cambios frente al mes anterior: la IA no nombra a The Skin Haus ni a la Dra. Enciso y no cita theskinhaus.com.co en ninguna pregunta.
+- Fuente dominante: Doctoralia (doctoralia.co) en las preguntas 1, 2, 3, 7 y 8; también AgendaPro, WhatClinic y Bookimed.
+- Competidores que se repiten: Clínica AIOM, Dra. Luz María Cañavera, Salud Morena, Bonilla Plastic Surgery, Megacentro Pinares.
+- Preguntas "libres" (nadie de Pereira responde): 4, 5, 6, 7 (casi) y 9.
+- La IA sigue sin reconocer la Torre Médica Oval ni la marca (confunde con homónimos del exterior).
